@@ -1,0 +1,7 @@
+{
+  "label": "KME Ops",
+  "updated": "2026-11-30T08:00:00",
+  "items": [
+    { "name": "Example status row", "value": "wire scripts to write ops/*.json", "pct": null }
+  ]
+}

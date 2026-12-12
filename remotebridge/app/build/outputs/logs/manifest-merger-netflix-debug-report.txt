@@ -1,0 +1,109 @@
+-- Merging decision tree log ---
+manifest
+ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\main\AndroidManifest.xml:1:1-27:12
+MERGED from D:\Windsurf-Data\Clock\remotebridge\app\src\main\AndroidManifest.xml:1:1-27:12
+INJECTED from D:\Windsurf-Data\Clock\remotebridge\app\src\netflix\AndroidManifest.xml:1:1-17:12
+INJECTED from D:\Windsurf-Data\Clock\remotebridge\app\src\netflix\AndroidManifest.xml:1:1-17:12
+INJECTED from D:\Windsurf-Data\Clock\remotebridge\app\src\netflix\AndroidManifest.xml:1:1-17:12
+	package
+		INJECTED from D:\Windsurf-Data\Clock\remotebridge\app\src\netflix\AndroidManifest.xml
+	android:versionName
+		INJECTED from D:\Windsurf-Data\Clock\remotebridge\app\src\netflix\AndroidManifest.xml
+	android:versionCode
+		INJECTED from D:\Windsurf-Data\Clock\remotebridge\app\src\netflix\AndroidManifest.xml
+	xmlns:android
+		ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\main\AndroidManifest.xml:1:11-69
+uses-permission#android.permission.INTERNET
+ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\main\AndroidManifest.xml:3:5-66
+	android:name
+		ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\main\AndroidManifest.xml:3:22-64
+queries
+ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\main\AndroidManifest.xml:5:5-12:15
+package#com.google.android.youtube.tv
+ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\main\AndroidManifest.xml:6:9-64
+	android:name
+		ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\main\AndroidManifest.xml:6:18-62
+package#com.shadeed.shafaktv
+ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\main\AndroidManifest.xml:7:9-55
+	android:name
+		ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\main\AndroidManifest.xml:7:18-53
+package#com.amazon.amazonvideo.livingroom
+ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\main\AndroidManifest.xml:8:9-68
+	android:name
+		ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\main\AndroidManifest.xml:8:18-66
+intent#action:name:com.mitv.gallery.action.SHOW_SCREENSAVER
+ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\main\AndroidManifest.xml:9:9-11:18
+action#com.mitv.gallery.action.SHOW_SCREENSAVER
+ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\main\AndroidManifest.xml:10:13-78
+	android:name
+		ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\main\AndroidManifest.xml:10:21-76
+application
+ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\main\AndroidManifest.xml:14:5-26:19
+MERGED from D:\Windsurf-Data\Clock\remotebridge\app\src\main\AndroidManifest.xml:14:5-26:19
+MERGED from D:\Windsurf-Data\Clock\remotebridge\app\src\main\AndroidManifest.xml:14:5-26:19
+INJECTED from D:\Windsurf-Data\Clock\remotebridge\app\src\netflix\AndroidManifest.xml:2:5-16:19
+	android:extractNativeLibs
+		INJECTED from D:\Windsurf-Data\Clock\remotebridge\app\src\netflix\AndroidManifest.xml
+	android:label
+		ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\netflix\AndroidManifest.xml:2:18-47
+	android:usesCleartextTraffic
+		ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\main\AndroidManifest.xml:14:18-53
+		ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\main\AndroidManifest.xml:14:18-53
+service#com.prayerclock.remotebridge.ForwardService
+ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\main\AndroidManifest.xml:15:9-25:19
+	android:exported
+		ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\main\AndroidManifest.xml:18:13-36
+	android:permission
+		ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\main\AndroidManifest.xml:17:13-79
+	android:name
+		ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\main\AndroidManifest.xml:16:13-43
+intent-filter#action:name:android.accessibilityservice.AccessibilityService
+ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\main\AndroidManifest.xml:19:13-21:29
+action#android.accessibilityservice.AccessibilityService
+ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\main\AndroidManifest.xml:20:17-92
+	android:name
+		ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\main\AndroidManifest.xml:20:25-89
+meta-data#android.accessibilityservice
+ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\main\AndroidManifest.xml:22:13-24:59
+	android:resource
+		ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\main\AndroidManifest.xml:24:17-56
+	android:name
+		ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\main\AndroidManifest.xml:23:17-60
+activity#com.prayerclock.remotebridge.NetflixActivity
+ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\netflix\AndroidManifest.xml:3:9-15:20
+	android:excludeFromRecents
+		ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\netflix\AndroidManifest.xml:7:13-46
+	android:noHistory
+		ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\netflix\AndroidManifest.xml:8:13-37
+	android:exported
+		ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\netflix\AndroidManifest.xml:5:13-36
+	android:theme
+		ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\netflix\AndroidManifest.xml:6:13-59
+	android:name
+		ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\netflix\AndroidManifest.xml:4:13-72
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:scheme:nflx
+ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\netflix\AndroidManifest.xml:9:13-14:29
+action#android.intent.action.VIEW
+ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\netflix\AndroidManifest.xml:10:17-69
+	android:name
+		ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\netflix\AndroidManifest.xml:10:25-66
+category#android.intent.category.DEFAULT
+ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\netflix\AndroidManifest.xml:11:17-76
+	android:name
+		ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\netflix\AndroidManifest.xml:11:27-73
+category#android.intent.category.BROWSABLE
+ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\netflix\AndroidManifest.xml:12:17-78
+	android:name
+		ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\netflix\AndroidManifest.xml:12:27-75
+data
+ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\netflix\AndroidManifest.xml:13:17-47
+	android:scheme
+		ADDED from D:\Windsurf-Data\Clock\remotebridge\app\src\netflix\AndroidManifest.xml:13:23-44
+uses-sdk
+INJECTED from D:\Windsurf-Data\Clock\remotebridge\app\src\netflix\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from D:\Windsurf-Data\Clock\remotebridge\app\src\netflix\AndroidManifest.xml
+INJECTED from D:\Windsurf-Data\Clock\remotebridge\app\src\netflix\AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from D:\Windsurf-Data\Clock\remotebridge\app\src\netflix\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from D:\Windsurf-Data\Clock\remotebridge\app\src\netflix\AndroidManifest.xml

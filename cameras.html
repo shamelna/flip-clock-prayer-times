@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Living Room Cameras</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #0a0a0a; color: #eee; font-family: system-ui, sans-serif; min-height: 100vh; display: flex; flex-direction: column; }
+  header { padding: 14px 20px; display: flex; align-items: center; border-bottom: 1px solid #222; }
+  header > * + * { margin-left: 14px; } /* flex gap unsupported on iOS 12 */
+  header h1 { font-size: 18px; font-weight: 600; letter-spacing: 0.5px; }
+  header a { color: #888; font-size: 13px; text-decoration: none; display: inline-block; padding: 8px 4px; }
+  header a:hover { color: #fff; }
+  .grid { flex: 1; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); grid-gap: 16px; gap: 16px; padding: 16px; }
+  .cam { background: #141414; border: 1px solid #262626; border-radius: 10px; overflow: hidden; display: flex; flex-direction: column; }
+  .cam-head { display: flex; align-items: center; padding: 10px 14px; font-size: 14px; }
+  .cam-head > * + * { margin-left: 8px; }
+  .dot { width: 9px; height: 9px; border-radius: 50%; background: #e74c3c; transition: background .3s; }
+  .dot.live { background: #2ecc71; box-shadow: 0 0 6px #2ecc71aa; }
+  .cam-head .meta { margin-left: auto; color: #999; font-size: 12px; }
+  .feed { position: relative; background: #000; aspect-ratio: 4/3; }
+  .feed img { width: 100%; height: 100%; object-fit: contain; display: block; }
+  .feed .offline { position: absolute; inset: 0; display: none; align-items: center; justify-content: center; color: #999; font-size: 13px; flex-direction: column; }
+  .feed .offline > * + * { margin-top: 6px; }
+  .feed.down .offline { display: flex; }
+  .feed.down img { visibility: hidden; }
+  .cam-controls { display: flex; padding: 10px 14px; border-top: 1px solid #222; align-items: center; }
+  .cam-controls > * + * { margin-left: 8px; }
+  .cam-controls button { background: #1e1e1e; color: #ddd; border: 1px solid #333; border-radius: 6px; padding: 10px 14px; font-size: 13px; cursor: pointer; }
+  .cam-controls button:hover { background: #2a2a2a; }
+  .cam-controls button:disabled { opacity: .4; cursor: default; }
+  .cam-controls .mode { margin-left: auto; color: #888; font-size: 12px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Living Room Cameras</h1>
+  <a href="/index.html">Clock app</a>
+  <a href="/dashboard.html">Deck</a>
+</header>
+<div class="grid" id="grid"></div>
+<script>
+var CAMS = [
+  { name: 'living-up',   host: '192.168.0.34' },
+  { name: 'living-down', host: '192.168.0.126' }
+];
+var RETRY_MS = 5000;
+
+CAMS.forEach(function (cam) {
+  var wrap = document.createElement('div');
+  wrap.className = 'cam';
+  wrap.innerHTML =
+    '<div class="cam-head"><span class="dot"></span><strong>' + cam.name + '</strong>' +
+    '<span class="meta">' + cam.host + ':4747</span></div>' +
+    '<div class="feed down"><img alt="' + cam.name + '">' +
+    '<div class="offline"><div>stream offline</div><div>retrying…</div></div></div>' +
+    '<div class="cam-controls">' +
+    '<button data-act="on">Show camera</button>' +
+    '<button data-act="off">Back to clock</button>' +
+    '<span class="mode">checking…</span></div>';
+  document.getElementById('grid').appendChild(wrap);
+
+  var modeEl = wrap.querySelector('.mode');
+  var btns = wrap.querySelectorAll('.cam-controls button');
+  function setBusy(b) { btns.forEach(function (x) { x.disabled = b; }); }
+  function poll() {
+    fetch('/api/cam/' + cam.name + '/status').then(function (r) { return r.json(); }).then(function (j) {
+      if (j.ok) modeEl.textContent = j.mode + (j.lock && j.lock !== 'NONE' ? ' · ' + j.lock.toLowerCase() : '');
+      else modeEl.textContent = 'unreachable';
+    }).catch(function () { modeEl.textContent = 'unreachable'; });
+  }
+  btns.forEach(function (btn) {
+    btn.onclick = function () {
+      setBusy(true); modeEl.textContent = 'flipping…';
+      fetch('/api/cam/' + cam.name + '/' + btn.dataset.act)
+        .then(function (r) { return r.json(); })
+        .then(function (j) {
+          modeEl.textContent = j.ok ? j.mode : ('error: ' + (j.error || 'failed'));
+          setBusy(false); poll();
+        })
+        .catch(function () { modeEl.textContent = 'error'; setBusy(false); });
+    };
+  });
+  poll(); setInterval(poll, 10000);
+
+  var img = wrap.querySelector('img');
+  var dot = wrap.querySelector('.dot');
+  var feed = wrap.querySelector('.feed');
+  var url = 'http://' + cam.host + ':4747/video';
+  var stallTimer = null;
+  var lastBytes = Date.now();
+
+  function arm() {
+    clearTimeout(stallTimer);
+    stallTimer = setTimeout(down, 12000); // no data in 12s = stalled
+  }
+  function up() { dot.classList.add('live'); feed.classList.remove('down'); arm(); }
+  function down() {
+    dot.classList.remove('live'); feed.classList.add('down');
+    setTimeout(function () { img.src = url + '?r=' + Date.now(); }, RETRY_MS);
+  }
+  img.onload = up;
+  img.onerror = down;
+  // MJPEG never fires onload again after first frame; treat first byte as live
+  img.src = url;
+});
+</script>
+</body>
+</html>

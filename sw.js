@@ -1,7 +1,7 @@
 // ══════════════════════════════════════════════════════
 // CACHE VERSION — Increment this on every deploy
 // ══════════════════════════════════════════════════════
-const CACHE_VERSION = 19;
+const CACHE_VERSION = 22;
 const CACHE = `flip-clock-v${CACHE_VERSION}`;
 
 const ASSETS = [
@@ -12,7 +12,10 @@ const ASSETS = [
   '/magpie 1.mp3',
   '/takbirat.m4a',
   '/Azkar.mp3',
-  '/icon-192.svg'
+  '/alarm-clean.mp3',
+  '/icon-192.svg',
+  '/icon-512.svg',
+  '/icon-512.png'
 ];
 
 self.addEventListener('install', e => {

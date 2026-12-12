@@ -1,0 +1,9 @@
+com.prayerclock.remotebridge.app-amazon-0 D:\Windsurf-Data\Clock\remotebridge\app\build\generated\res\pngs\amazon\debug
+com.prayerclock.remotebridge.app-amazon-1 D:\Windsurf-Data\Clock\remotebridge\app\build\generated\res\resValues\amazon\debug
+com.prayerclock.remotebridge.app-packageAmazonDebugResources-2 D:\Windsurf-Data\Clock\remotebridge\app\build\intermediates\incremental\amazonDebug\packageAmazonDebugResources\merged.dir
+com.prayerclock.remotebridge.app-packageAmazonDebugResources-3 D:\Windsurf-Data\Clock\remotebridge\app\build\intermediates\incremental\amazonDebug\packageAmazonDebugResources\stripped.dir
+com.prayerclock.remotebridge.app-amazonDebug-4 D:\Windsurf-Data\Clock\remotebridge\app\build\intermediates\merged_res\amazonDebug\mergeAmazonDebugResources
+com.prayerclock.remotebridge.app-amazon-5 D:\Windsurf-Data\Clock\remotebridge\app\src\amazon\res
+com.prayerclock.remotebridge.app-amazonDebug-6 D:\Windsurf-Data\Clock\remotebridge\app\src\amazonDebug\res
+com.prayerclock.remotebridge.app-debug-7 D:\Windsurf-Data\Clock\remotebridge\app\src\debug\res
+com.prayerclock.remotebridge.app-main-8 D:\Windsurf-Data\Clock\remotebridge\app\src\main\res

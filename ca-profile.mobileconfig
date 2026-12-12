@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>PayloadType</key><string>Configuration</string>
+<key>PayloadVersion</key><integer>1</integer>
+<key>PayloadIdentifier</key><string>com.prayerclock.ca</string>
+<key>PayloadUUID</key><string>CA701234-5678-4ABC-9DEF-0123456789AB</string>
+<key>PayloadDisplayName</key><string>Clock LAN CA</string>
+<key>PayloadDescription</key><string>Trusts the local clock server cert for https dashboard + mic recording</string>
+<key>PayloadContent</key><array><dict>
+  <key>PayloadType</key><string>com.apple.security.root</string>
+  <key>PayloadIdentifier</key><string>com.prayerclock.ca.root</string>
+  <key>PayloadUUID</key><string>CB701234-5678-4ABC-9DEF-0123456789AC</string>
+  <key>PayloadVersion</key><integer>1</integer>
+  <key>PayloadCertificateFileName</key><string>remote-ca.crt</string>
+  <key>PayloadContent</key><data>LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSURKekNDQWcrZ0F3SUJBZ0lVVHQ5QWJSRGZ3VDR6VmtDVGlITlUra094Skg0d0RRWUpLb1pJaHZjTkFRRUwKQlFBd0d6RVpNQmNHQTFVRUF3d1FWR0ZpYkdWMElGSmxiVzkwWlNCRFFUQWVGdzB5TmpFeE1qWXlNRFE1TWpKYQpGdzB6TmpFeE1qTXlNRFE1TWpKYU1Cc3hHVEFYQmdOVkJBTU1FRlJoWW14bGRDQlNaVzF2ZEdVZ1EwRXdnZ0VpCk1BMEdDU3FHU0liM0RRRUJBUVVBQTRJQkR3QXdnZ0VLQW9JQkFRRGF1ZldpRlB3bGNpQXVqRHA1UURNYTZRNXQKUEJackxqZUVJYWVzbDBYNXV0b3laMDRmcnpVUHp0Z2lYQ0daTy9qemJzTzM0Q0o4a2Z3bVFmU2ZuaGpnNGE0UQpyNTJlcGhZc091eGp3S1l6NXpJUEEyck1DM1l4blBPZStCRWRZRXU4M3VHRk5GcHZWL2NGQUV0dGRPRVJsTk5GCitGMDhHOFFNd3Y0cGFQSS9LYmoyTXVuS0UxdEZPTmlNbk94dFhwTnNtS3NKUUFPUXgrWWMxWnJWTFlITmZvVUwKUHFYL29vQWVYODZ6WUMvYlpFbzRUMXA2aWJFTWlzV3JaTUt2QUxBVGdIdmdpWEY5aHRCdHRobEpJTXI0NkRNUwphME9lRm8rWjZObWwzUlo2VEUvWEw4aVFFWEw4bDRPVUFSS3dqNjBReVVHc25BdER1Y3BodFlTNGxLeGJBZ01CCkFBR2pZekJoTUIwR0ExVWREZ1FXQkJRZDJFeWVhQ0VUUUxRZTNkd1FsVkVRejNPcklEQWZCZ05WSFNNRUdEQVcKZ0JRZDJFeWVhQ0VUUUxRZTNkd1FsVkVRejNPcklEQVBCZ05WSFJNQkFmOEVCVEFEQVFIL01BNEdBMVVkRHdFQgovd1FFQXdJQkJqQU5CZ2txaGtpRzl3MEJBUXNGQUFPQ0FRRUFKSDQzYmFJNGV1WGVOUjg2ZDBGUEFiK1VjUGpYCkdOcWxHWjM2YTJHVnlzbTdocjVreXhhNGRLUytoTmlWdTZqR2xsSzlOU0t0dVRrS1YvZnFvMlQzeUtuWTMwTE0KbWFqUURETDE4dXpUUFRYeVNIazVaZU8vSHoyczFHSGNjaHNDQ293cGJndWk5RFNzRUhmcVhFVllKb2hveGUwUgp4bHNsREZsTWsrZXREY0U2T0ZkSFlBdHRaSXliOW1nZFZrMXJncnhBMHlsRUhMSnJyNXJrdFpxOVFkVVk3dmdqCnZwYko0T3lqVC9ZOTVvTGFYV2VIdnc1a2dvZXNONFZPUlZyY1RENDhQQWs1aEtoVjNpV01rTjYyTDNCVS91UEIKYWo2NmFmYWhTM2xnYTB1RG5zbytmU2YyR2NoeTArcXpjb2ZDSFJOQmU3S3IvMFY5c2V6Z1RuVHdzdz09Ci0tLS0tRU5EIENFUlRJRklDQVRFLS0tLS0K</data>
+</dict></array>
+</dict></plist>

@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Deck">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#e9f0f8">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest-deck.json">
+<link rel="apple-touch-icon" href="apple-touch-icon-deck.png">
+<title>Desk Deck</title>
+<style>
+  /* KME themes — light: 'light' #e9f0f8 canvas / navy ink; dark: navy system */
+  :root, body.light {
+    --ground:#e9f0f8; --tile:#ffffff; --tedge:#d5e1ed;
+    --ink:#12385b; --ink-soft:#3f6488; --ink-mute:#7f9bb4;
+    --blue:#017bb5; --blue-tint:#e1eff8; --steel:#2c5c86; --steel-tint:#e6edf4;
+    --red:#de1738; --red-tint:#fbe3e8;
+    --dot:rgba(18,56,91,.075); --tick:#b9cede; --rowline:#e6eef5; --barbg:#dce8f1;
+    --shadow:0 2px 0 rgba(18,56,91,.05), 0 12px 26px rgba(18,56,91,.08);
+    --shadow-press:0 1px 0 rgba(18,56,91,.05), 0 4px 10px rgba(18,56,91,.10);
+    --tilebg:linear-gradient(#ffffff, #f5f9fc);
+    --onbg:linear-gradient(#fff2f4,#fbdde3); --onedge:#f0b6c1;
+    --pgdot:#c0d2e2;
+  }
+  body.dark {
+    --ground:#12385b; --tile:#183c60; --tedge:#2c5c86;
+    --ink:#ffffff; --ink-soft:#aac8e0; --ink-mute:#8cbede;
+    --blue:#017bb5; --blue-tint:#14334f; --steel:#78b9e1; --steel-tint:#14334f;
+    --red:#de1738; --red-tint:#2c1120;
+    --dot:#1e4870; --tick:#2c5c86; --rowline:#1e4870; --barbg:#0c2842;
+    --shadow:0 2px 0 rgba(6,20,34,.5), 0 12px 26px rgba(6,20,34,.35);
+    --shadow-press:0 1px 0 rgba(6,20,34,.5), 0 4px 10px rgba(6,20,34,.4);
+    --tilebg:linear-gradient(#1b4066, #163a5d);
+    --onbg:linear-gradient(#3a1220,#2c1120); --onedge:#7a2438;
+    --pgdot:#2c5c86;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  html,body { height:100%; }
+  body {
+    background:var(--ground);
+    background-image:radial-gradient(var(--dot) 1.2px, transparent 1.3px);
+    background-size:26px 26px;
+    color:var(--ink); font-family:Arial,"Liberation Sans",Helvetica,sans-serif;
+    display:flex; flex-direction:column; overflow:hidden;
+  }
+
+  .vh { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+  #grid { flex:1; display:grid; grid-gap:14px; gap:14px; padding:14px; overflow-y:auto;
+          grid-template-columns:repeat(auto-fill,minmax(150px,1fr));
+          grid-auto-rows:minmax(min-content,auto);
+          grid-auto-flow:dense; align-content:start; }
+
+  /* ------- shared tile surfaces ------- */
+  .panel, .key {
+    background:var(--tilebg);
+    border:1px solid var(--tedge); border-radius:20px;
+    box-shadow:var(--shadow);
+  }
+  .panel { grid-column:span 2; padding:16px; min-height:148px; }
+  .ph { display:flex; align-items:center; margin-bottom:12px; }
+  .ph > * + * { margin-left:9px; } /* flex gap unsupported on iOS 12 */
+  .ph h2 { font-size:11px; letter-spacing:.16em; text-transform:uppercase; color:var(--ink-mute); font-weight:700; }
+  .ic { width:34px; height:34px; border-radius:11px; display:grid; place-items:center; flex:0 0 34px; }
+  .ic svg { width:19px; height:19px; }
+  .ph .ic { width:28px; height:28px; border-radius:9px; flex-basis:28px; }
+  .ph .ic svg { width:16px; height:16px; }
+  .a-blue .ic { background:var(--blue-tint); color:var(--blue); }
+  .a-steel .ic { background:var(--steel-tint); color:var(--steel); }
+  .a-red .ic { background:var(--red-tint); color:var(--red); }
+  .a-green .ic { background:#e2f3ea; color:#1e7a4a; }
+  .a-amber .ic { background:#fdf3e0; color:#b06a00; }
+  body.dark .a-blue .ic { color:#4fa8d8; }
+  body.dark .a-steel .ic { color:#78b9e1; }
+  body.dark .a-red .ic { color:#ff7a8a; }
+  body.dark .a-green .ic { background:#123a2a; color:#4cc98a; }
+  body.dark .a-amber .ic { background:#3a2a10; color:#e8a53c; }
+
+  /* ------- stream-deck keys ------- */
+  .key {
+    display:flex; flex-direction:column; align-items:center; justify-content:center;
+    padding:16px 10px; min-height:150px; cursor:pointer;
+    user-select:none; -webkit-user-select:none;
+    transition:transform .09s ease, box-shadow .09s ease;
+  }
+  .key .ic { width:54px; height:54px; border-radius:16px; }
+  .key .ic svg { width:28px; height:28px; }
+  .key > * + * { margin-top:12px; } /* was flex gap — iOS 12 */
+  .key .lab { font-size:11px; font-weight:700; letter-spacing:.09em; text-transform:uppercase;
+              color:var(--ink-soft); text-align:center; line-height:1.3; }
+  .key .sub { font-size:11px; color:var(--ink-mute); margin-top:6px; font-variant-numeric:tabular-nums; }
+  .key:active, .key.flash { transform:translateY(2px) scale(.96); box-shadow:var(--shadow-press); }
+  .key.rec-on, .key.on { background:var(--onbg); border-color:var(--onedge); }
+  .key.rec-on .ic, .key.on .ic { background:var(--red); color:#fff; }
+  .key.rec-on .lab, .key.on .lab { color:var(--red); }
+  .key .lab { font-size:11px; }
+  .key .bigsub { font-size:30px; font-weight:700; color:var(--ink); margin:8px 0 -4px; font-variant-numeric:tabular-nums; line-height:1; }
+
+  /* page dots */
+  #pager { display:flex; justify-content:center; align-items:center; padding:4px 0 10px; }
+  #pager > * + * { margin-left:9px; } /* was flex gap — iOS 12 */
+  #pager .pg { width:8px; height:8px; border-radius:50%; background:var(--pgdot); cursor:pointer; }
+  #pager .pg.cur { background:var(--blue); transform:scale(1.25); }
+  #pager .pgname { font-size:10px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-mute); margin-right:10px; }
+
+  /* clock tile */
+  .clocktile .big { font-size:58px; font-weight:700; line-height:1; letter-spacing:.02em; color:var(--ink); }
+  .clocktile .big .sec { font-size:26px; color:var(--ink-mute); font-weight:400; }
+  .clocktile .date { color:var(--ink-soft); font-size:14px; margin-top:8px; }
+  .clocktile .hijri { color:var(--blue); font-size:13px; margin-top:3px; }
+
+  /* prayer tile */
+  .chip { display:inline-block; background:var(--blue); color:#fff; font-size:11px; font-weight:700;
+          letter-spacing:.12em; padding:5px 12px; border-radius:9999px; margin-bottom:10px; }
+  .ptile .now { font-size:26px; font-weight:700; color:var(--ink); }
+  .ptile .next { margin-top:10px; color:var(--ink-soft); font-size:13px; }
+  .ptile .cd  { font-size:38px; font-weight:700; color:var(--ink); margin-top:2px; font-variant-numeric:tabular-nums; }
+  .ptile .at  { color:var(--ink-mute); font-size:12px; margin-top:6px; }
+
+  /* tasks / meetings rows — capped body so long lists scroll inside the tile */
+  .listbody { max-height:230px; overflow-y:auto; margin:0 -6px; }
+  .task { display:flex; align-items:flex-start; padding:10px 6px; border-bottom:1px solid var(--rowline); }
+  .task > * + * { margin-left:10px; } /* was flex gap — iOS 12 */
+  .task:last-child { border-bottom:0; }
+  .task .tick { flex:0 0 24px; height:24px; border:2px solid var(--tick); border-radius:8px; margin-top:-2px; }
+  .task.done .tick { background:var(--blue); border-color:var(--blue); }
+  .task .tt { flex:1; font-size:14px; line-height:1.25; color:var(--ink); }
+  .task .tt small { display:block; color:var(--ink-mute); font-size:11px; margin-top:2px; }
+  .task.overdue .tt small { color:var(--red); }
+  .task.done .tt { color:var(--ink-mute); text-decoration:line-through; }
+
+  /* status / ops */
+  .stat { display:flex; justify-content:space-between; align-items:baseline; padding:8px 4px; border-bottom:1px solid var(--rowline); font-size:13px; color:var(--ink-soft); }
+  .stat:last-child { border-bottom:0; }
+  .stat > span:first-child { min-width:0; margin-right:12px; } /* was flex gap — iOS 12 */
+  .stat .v { font-weight:700; font-size:16px; color:var(--ink); flex-shrink:0; }
+  .bar { height:5px; background:var(--barbg); border-radius:3px; margin-top:5px; overflow:hidden; }
+  .bar > i { display:block; height:100%; background:var(--blue); }
+
+  .empty { color:var(--ink-mute); font-size:12px; padding:10px 2px; opacity:.8; }
+  #toast { position:fixed; left:50%; bottom:18px; transform:translateX(-50%); background:var(--ink);
+           color:#fff; padding:8px 16px; border-radius:9999px; font-size:13px;
+           opacity:0; transition:opacity .25s; pointer-events:none; box-shadow:0 8px 20px rgba(18,56,91,.25); }
+  #dot { position:fixed; top:8px; right:10px; width:9px; height:9px; border-radius:50%; background:var(--blue); z-index:9; }
+  #dot.bad { background:var(--red); }
+</style>
+</head>
+<body>
+<div id="dot"></div>
+<h1 class="vh">Desk Deck</h1>
+<div id="grid" tabindex="0"></div>
+<div id="pager" style="display:none"></div>
+<div id="toast"></div>
+
+<script>
+var CFG = null, grid = document.getElementById('grid'), toastEl = document.getElementById('toast'), dot = document.getElementById('dot');
+
+// self-heal: the deck uses no service worker — unregister any stale one
+// (an old sw-remote.js cached /api/* calls and silently killed every button)
+if ('serviceWorker' in navigator) navigator.serviceWorker.getRegistrations()
+  .then(function (rs) { rs.forEach(function (r) { r.unregister(); }); });
+
+// theme — light (KME) / dark (navy), persisted per-device
+try { document.body.className = localStorage.getItem('deck-theme') || 'light'; } catch (e) { document.body.className = 'light'; }
+function toggleTheme() {
+  var dark = document.body.className === 'dark';
+  document.body.className = dark ? 'light' : 'dark';
+  try { localStorage.setItem('deck-theme', document.body.className); } catch (e) {}
+  toast(dark ? 'Light theme' : 'Dark theme');
+}
+
+// iOS: WebAudio ctx must be created/resumed inside a real gesture or it stays
+// 'suspended' — remote buzz/say evals reuse window.__rcCtx (same as index.html).
+function unlockRc() {
+  try {
+    if (!window.__rcCtx) { var AC = window.AudioContext || window.webkitAudioContext; if (AC) window.__rcCtx = new AC(); }
+    if (window.__rcCtx && window.__rcCtx.state !== 'running') window.__rcCtx.resume();
+  } catch (e) {}
+}
+document.addEventListener('click', unlockRc);
+document.addEventListener('touchstart', unlockRc);
+
+function toast(m) { toastEl.textContent = m; toastEl.style.opacity = 1; setTimeout(function(){ toastEl.style.opacity = 0; }, 1400); }
+function api(p, opts) {
+  return fetch(p, opts).then(function (r) { return r.json(); }).then(function (j) {
+    if (!j.ok) throw new Error(j.error || 'api error'); return j;
+  });
+}
+function apiPost(p, body) {
+  return api(p, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body || {}) });
+}
+function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (cls === 'listbody') e.tabIndex = 0; if (text != null) e.textContent = text; return e; }
+function pad(n) { return String(n).padStart(2, '0'); }
+
+// ---------- inline stroke icon set (stream-deck key glyphs) ----------
+var ICONS = {
+  clock:  '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/>',
+  moon:   '<path d="M20 13.5A8 8 0 1 1 10.5 4a6.5 6.5 0 0 0 9.5 9.5z"/>',
+  cal:    '<rect x="4" y="5.5" width="16" height="15" rx="2.5"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4"/>',
+  checks: '<path d="M4 6.5l2 2 3.5-3.5M4 13l2 2 3.5-3.5M4 19.5l2 2 3.5-3.5M13.5 7h7M13.5 13.5h7M13.5 20h7"/>',
+  prev:   '<path d="M6 5.5v13M18 6l-8 6 8 6z"/>',
+  play:   '<path d="M8 5.5l11 6.5-11 6.5z"/>',
+  next:   '<path d="M18 5.5v13M6 6l8 6-8 6z"/>',
+  voldn:  '<path d="M4 9.5v5h3.5L13 19V5L7.5 9.5z"/>',
+  volup:  '<path d="M4 9.5v5h3.5L13 19V5L7.5 9.5z"/><path d="M16.5 9a4.5 4.5 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/>',
+  mute:   '<path d="M4 9.5v5h3.5L13 19V5L7.5 9.5z"/><path d="M16.5 9.5l5 5M21.5 9.5l-5 5"/>',
+  lock:   '<rect x="5.5" y="10.5" width="13" height="9.5" rx="2"/><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3"/>',
+  monitor:'<rect x="3.5" y="4.5" width="17" height="12" rx="2"/><path d="M9 20.5h6M12 16.5v4"/>',
+  phone:  '<rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M10.5 5.5h3"/>',
+  video:  '<rect x="3.5" y="6.5" width="12" height="11" rx="2.5"/><path d="M15.5 10.5l5-3v9l-5-3"/>',
+  mic:    '<rect x="9" y="3.5" width="6" height="10" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3"/>',
+  chart:  '<path d="M4 20h16M7 16v-5M12 16V8M17 16v-8"/>',
+  sun:    '<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5 5l1.8 1.8M17.2 17.2L19 19M19 5l-1.8 1.8M6.8 17.2L5 19"/>',
+  plug:   '<path d="M9 2.5v5.5M15 2.5v5.5M7 8h10v3a5 5 0 0 1-10 0z"/><path d="M12 16v5.5"/>'
+};
+var ICON_FALLBACK = { prev:'prev', playpause:'play', next:'next', voldown:'voldn', volup:'volup', mute:'mute',
+  'mute-pc':'mute', 'lock-pc':'lock', 'open-remote':'phone', 'open-cams':'video' };
+function icon(name) {
+  var p = ICONS[name] || ICONS.monitor;
+  return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">' + p + '</svg>';
+}
+function ph(iconName, accent, title) {
+  var h = el('div', 'ph a-' + accent);
+  var ic = el('div', 'ic'); ic.innerHTML = icon(iconName);
+  h.appendChild(ic); h.appendChild(el('h2', null, title));
+  return h;
+}
+function key(iconName, accent, label, sub, onTap, opts) {
+  opts = opts || {};
+  var k = el('div', 'key a-' + (accent || 'blue'));
+  var ic = el('div', 'ic'); ic.innerHTML = icon(iconName);
+  k.appendChild(ic); k.appendChild(el('div', 'lab', label));
+  if (opts.big) k.appendChild(el('div', 'bigsub', '—'));
+  else if (sub) k.appendChild(el('div', 'sub', sub));
+  function fire() {
+    k.classList.add('flash'); setTimeout(function () { k.classList.remove('flash'); }, 160);
+    if (onTap) onTap(k);
+  }
+  if (opts.hold) {
+    // press-and-hold repeats the action (volume ramping); single tap still fires once
+    var rep = null, downAt = 0;
+    function start(e) {
+      if (e.cancelable && e.type === 'touchstart') e.preventDefault();
+      downAt = Date.now(); fire();
+      rep = setInterval(fire, 140);
+    }
+    function end() { if (rep) { clearInterval(rep); rep = null; } }
+    k.addEventListener('touchstart', start); k.addEventListener('mousedown', start);
+    k.addEventListener('touchend', end); k.addEventListener('touchcancel', end);
+    k.addEventListener('mouseup', end); k.addEventListener('mouseleave', end);
+    k.addEventListener('click', function () {}); // swallow synthetic click after touch
+  } else {
+    k.addEventListener('click', fire);
+  }
+  return k;
+}
+
+// ---------- clock tile ----------
+var clockTileEl = null;
+function buildClock(p) {
+  var panel = el('div', 'panel clocktile');
+  panel.appendChild(ph('clock', 'blue', 'Now'));
+  var big = el('div', 'big'), date = el('div', 'date'), hijri = el('div', 'hijri');
+  clockTileEl = { big: big, date: date, hijri: hijri };
+  panel.appendChild(big); panel.appendChild(date); panel.appendChild(hijri);
+  return panel;
+}
+var HIJRI = '';
+function tickClock() {
+  if (!clockTileEl) return;
+  var d = new Date();
+  clockTileEl.big.innerHTML = pad(d.getHours()) + ':' + pad(d.getMinutes()) + ' <span class="sec">' + pad(d.getSeconds()) + '</span>';
+  clockTileEl.date.textContent = d.toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+  if (HIJRI) clockTileEl.hijri.textContent = HIJRI;
+}
+
+// ---------- prayer tile (aladhan, MWL method 3 — same as index.html) ----------
+var PT = null, prayerTileEl = null;
+var PORDER = ['Fajr', 'Sunrise', 'Dhuhr', 'Asr', 'Maghrib', 'Isha'];
+function hm(s) { var p = String(s).split(':'); return (+p[0]) * 60 + (+p[1]); }
+function fetchPrayers() {
+  var g = (CFG && CFG.geo) || { lat: -37.8136, lng: 144.9631 };
+  var d = new Date();
+  return fetch('https://api.aladhan.com/v1/timings/' + d.getDate() + '-' + (d.getMonth() + 1) + '-' + d.getFullYear() +
+    '?latitude=' + g.lat + '&longitude=' + g.lng + '&method=3')
+    .then(function (r) { return r.json(); }).then(function (j) {
+      if (j.code === 200) {
+        var t = j.data.timings;
+        PT = { Fajr: hm(t.Fajr), Sunrise: hm(t.Sunrise), Dhuhr: hm(t.Dhuhr), Asr: hm(t.Asr), Maghrib: hm(t.Maghrib), Isha: hm(t.Isha) };
+        var h = j.data.date && j.data.date.hijri;
+        if (h) HIJRI = h.day + ' ' + h.month.en + ' ' + h.year;
+      }
+    }).catch(function () {});
+}
+function buildPrayer(p) {
+  var panel = el('div', 'panel ptile');
+  panel.appendChild(ph('moon', 'steel', p.title || 'Prayer'));
+  var chip = el('div', 'chip', 'NOW'), now = el('div', 'now', '—'), nxt = el('div', 'next'), cd = el('div', 'cd'), at = el('div', 'at');
+  prayerTileEl = { now: now, nxt: nxt, cd: cd, at: at, chip: chip };
+  panel.appendChild(chip); panel.appendChild(now); panel.appendChild(nxt); panel.appendChild(cd); panel.appendChild(at);
+  return panel;
+}
+function tickPrayer() {
+  if (!prayerTileEl || !PT) return;
+  var d = new Date(), now = d.getHours() * 60 + d.getMinutes() + d.getSeconds() / 60;
+  var cur = null, nxtName = null, nxtMin = null;
+  for (var i = 0; i < PORDER.length; i++) {
+    var n = PORDER[i];
+    if (PT[n] <= now) cur = n;
+    else { nxtName = n; nxtMin = PT[n]; break; }
+  }
+  if (!nxtName) { nxtName = 'Fajr'; nxtMin = PT.Fajr + 1440; cur = cur || 'Isha'; }
+  var left = nxtMin - now, lh = Math.floor(left / 60), lm = Math.floor(left % 60), ls = Math.floor((left * 60) % 60);
+  prayerTileEl.now.textContent = cur;
+  prayerTileEl.chip.textContent = 'NOW · ' + cur.toUpperCase();
+  prayerTileEl.nxt.textContent = 'Next: ' + nxtName + (nxtName === 'Fajr' && cur === 'Isha' ? ' (tomorrow)' : '');
+  prayerTileEl.cd.textContent = pad(lh) + ':' + pad(lm) + ':' + pad(ls);
+  var atM = nxtMin % 1440;
+  prayerTileEl.at.textContent = 'at ' + Math.floor(atM / 60) + ':' + pad(Math.floor(atM % 60));
+}
+
+// ---------- media keys → stream-deck key tiles ----------
+var stateKeys = []; // {el, prop} — keys lit by /api/dash/state
+function buildMedia(p) {
+  return (p.keys || []).map(function (k) {
+    var ic = k.icon || ICON_FALLBACK[k.key] || 'monitor';
+    var node = key(ic, k.accent || 'blue', k.label, null, function () {
+      api('/api/pc/media?key=' + encodeURIComponent(k.key)).then(function () { toast(k.label); })
+        .catch(function (e) { toast('ERR ' + e.message); });
+    }, { hold: !!k.hold });
+    if (k.state) stateKeys.push({ el: node, prop: k.state });
+    return node;
+  });
+}
+
+// ---------- workflow buttons → stream-deck key tiles ----------
+var curAudio = null;
+function buildButtons(p) {
+  return (p.buttons || []).map(function (btn) {
+    var ic = btn.icon || ICON_FALLBACK[btn.id] || 'monitor';
+    var tap = null;
+    if (btn.theme) tap = toggleTheme;
+    else if (btn.nav) tap = function () { location.href = btn.nav; };
+    else if (btn.dev) tap = function () {
+      var qs = Object.keys(btn.params || {}).map(function (k) { return k + '=' + encodeURIComponent(btn.params[k]); }).join('&');
+      api('/api/dev/' + btn.dev + '/' + btn.act + (qs ? '?' + qs : ''))
+        .then(function () { toast(btn.label); })
+        .catch(function (e) { toast('ERR ' + e.message); });
+    };
+    else if (btn.audio) tap = function (k) {
+      if (curAudio && !curAudio.paused) { curAudio.pause(); curAudio = null; k.classList.remove('on'); toast('Stopped'); return; }
+      curAudio = new Audio(btn.audio);
+      curAudio.onended = function () { k.classList.remove('on'); curAudio = null; };
+      curAudio.play().then(function () { k.classList.add('on'); }).catch(function (e) { toast('ERR ' + e.message); });
+    };
+    else tap = function () {
+      apiPost('/api/dash/run', { id: btn.id }).then(function (r) { toast(btn.label + ' — ' + (r.ran || 'ok')); })
+        .catch(function (e) { toast('ERR ' + e.message); });
+    };
+    var node = key(ic, btn.accent || 'steel', btn.label, btn.sub || null, tap);
+    if (btn.state) stateKeys.push({ el: node, prop: btn.state });
+    return node;
+  });
+}
+
+// ---------- tasks (planner hub) ----------
+var tasksPanelEl = null, tasksPanelCfg = null;
+function buildTasks(p) {
+  tasksPanelCfg = p;
+  var panel = el('div', 'panel'); panel.appendChild(ph('checks', 'blue', p.title || 'Tasks'));
+  tasksPanelEl = el('div', 'listbody'); panel.appendChild(tasksPanelEl); return panel;
+}
+function renderTasks(items) {
+  if (!tasksPanelEl) return;
+  tasksPanelEl.innerHTML = '';
+  if (!items.length) { tasksPanelEl.appendChild(el('div', 'empty', 'All clear.')); return; }
+  items.forEach(function (t) {
+    var row = el('div', 'task' + (t.overdue ? ' overdue' : ''));
+    var tick = el('div', 'tick'), tt = el('div', 'tt', t.title);
+    var meta = [t.bucket || t.plan || '', t.due || ''].join(' · ');
+    if (meta.replace(/ · /g, '').trim()) tt.appendChild(el('small', null, meta));
+    row.appendChild(tick); row.appendChild(tt);
+    row.addEventListener('click', function () {
+      if (row.classList.contains('done')) return;
+      row.classList.add('done');
+      apiPost('/api/dash/task-done', { id: t.id }).then(function () { toast('Done: ' + t.title.slice(0, 30)); })
+        .catch(function (e) { row.classList.remove('done'); toast('ERR ' + e.message); });
+    });
+    tasksPanelEl.appendChild(row);
+  });
+}
+
+// ---------- meetings ----------
+var eventsPanelEl = null, eventsPanelCfg = null;
+function fmtDay(t) { var d = new Date(t), now = new Date(); var same = d.toDateString() === now.toDateString(); var tm = new Date(t + 86400000).toDateString() === now.toDateString(); return same ? 'Today' : (tm ? 'Tmrw' : d.toLocaleDateString(undefined, { weekday: 'short' })); }
+function fmtTime(t) { return new Date(t).toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' }); }
+function buildEvents(p) {
+  eventsPanelCfg = p;
+  var panel = el('div', 'panel'); panel.appendChild(ph('cal', 'steel', p.title || 'Meetings'));
+  eventsPanelEl = el('div', 'listbody'); panel.appendChild(eventsPanelEl); return panel;
+}
+function renderEvents(items) {
+  if (!eventsPanelEl) return;
+  eventsPanelEl.innerHTML = '';
+  if (!items.length) { eventsPanelEl.appendChild(el('div', 'empty', 'No meetings — or calendar.icalUrl not set.')); return; }
+  items.forEach(function (e) {
+    var row = el('div', 'task');
+    var when = el('div');
+    when.style.cssText = 'flex:0 0 64px;font-size:11px;color:var(--ink-mute);line-height:1.3';
+    when.innerHTML = (e.allday ? 'ALL DAY' : fmtTime(e.start)) + '<br>' + fmtDay(e.start);
+    var tt = el('div', 'tt', e.summary);
+    var meta = e.location ? e.location.slice(0, 40) : '';
+    if (meta) tt.appendChild(el('small', null, meta));
+    row.appendChild(when); row.appendChild(tt);
+    if (e.link) row.addEventListener('click', function () { window.open(e.link, '_blank'); });
+    eventsPanelEl.appendChild(row);
+  });
+}
+
+// ---------- voice note recorder (local mic first, PC mic fallback) ----------
+var lr = null;
+function encodeWav(f32, sr) {
+  var n = f32.length, buf = new ArrayBuffer(44 + n * 2), v = new DataView(buf);
+  function wstr(o, s) { for (var i = 0; i < s.length; i++) v.setUint8(o + i, s.charCodeAt(i)); }
+  wstr(0, 'RIFF'); v.setUint32(4, 36 + n * 2, true); wstr(8, 'WAVE'); wstr(12, 'fmt ');
+  v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true);
+  v.setUint32(24, sr, true); v.setUint32(28, sr * 2, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true);
+  wstr(36, 'data'); v.setUint32(40, n * 2, true);
+  for (var i = 0; i < n; i++) { var s = Math.max(-1, Math.min(1, f32[i])); v.setInt16(44 + i * 2, s < 0 ? s * 32768 : s * 32767, true); }
+  return buf;
+}
+function localRecStart() {
+  if (!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia)) return Promise.resolve(false);
+  return navigator.mediaDevices.getUserMedia({ audio: true }).then(function (stream) {
+    var AC = window.AudioContext || window.webkitAudioContext;
+    var ctx = new AC(), src = ctx.createMediaStreamSource(stream), proc = ctx.createScriptProcessor(4096, 1, 1), chunks = [];
+    proc.onaudioprocess = function (e) { chunks.push(e.inputBuffer.getChannelData(0).slice(0)); };
+    src.connect(proc); proc.connect(ctx.destination);
+    lr = { stream: stream, ctx: ctx, proc: proc, chunks: chunks, sr: ctx.sampleRate, startedAt: Date.now() };
+    return true;
+  }).catch(function () { return false; });
+}
+function localRecStop() {
+  var l = lr; lr = null; if (!l) return null;
+  try { l.stream.getTracks().forEach(function (t) { t.stop(); }); l.proc.disconnect(); l.ctx.close(); } catch (e) {}
+  var len = 0; l.chunks.forEach(function (c) { len += c.length; });
+  var buf = new Float32Array(len), o = 0;
+  l.chunks.forEach(function (c) { buf.set(c, o); o += c.length; });
+  return encodeWav(buf, l.sr);
+}
+function buildRecord(p) {
+  var remote = false, timer = null, elapsedBase = 0;
+  var b = key('mic', 'red', p.title || 'REC', 'save to Inbox', function () {});
+  var lab = b.querySelector('.sub'), labText = b.querySelector('.lab');
+  function setState(on) {
+    if (on) {
+      b.classList.add('rec-on'); elapsedBase = Date.now();
+      labText.textContent = 'STOP';
+      if (!timer) timer = setInterval(function () {
+        if (remote) api('/api/pc/rec').then(function (j) {
+          if (j.recording) lab.textContent = j.elapsed + 's'; else setState(false);
+        }).catch(function () {});
+        else lab.textContent = Math.round((Date.now() - elapsedBase) / 1000) + 's';
+      }, 1000);
+      lab.textContent = '0s';
+    } else {
+      b.classList.remove('rec-on'); labText.textContent = p.title || 'REC'; lab.textContent = 'save to Inbox';
+      if (timer) { clearInterval(timer); timer = null; }
+    }
+  }
+  api('/api/pc/rec').then(function (j) { if (j.recording) { remote = true; setState(true); } }).catch(function () {});
+  b.addEventListener('click', function () {
+    if (lr || remote) {
+      if (lr) {
+        var wav = localRecStop(); setState(false);
+        if (!wav) return;
+        fetch('/api/pc/rec-upload', { method: 'POST', headers: { 'Content-Type': 'audio/wav' }, body: wav })
+          .then(function (r) { return r.json(); }).then(function (j) {
+            if (j.saved) { lab.textContent = j.saved; toast('Saved ' + j.saved); }
+            else toast('ERR ' + (j.error || 'upload failed'));
+          }).catch(function (e) { toast('ERR ' + e.message); });
+      } else {
+        apiPost('/api/pc/rec', { action: 'stop' }).then(function (r) {
+          remote = false; setState(false);
+          if (r.saved) { lab.textContent = r.saved; toast('Saved ' + r.saved); }
+        }).catch(function (e) { toast('ERR ' + e.message); });
+      }
+    } else {
+      localRecStart().then(function (ok) {
+        if (ok) { remote = false; setState(true); toast('Recording on this device'); }
+        else apiPost('/api/pc/rec', { action: 'start' }).then(function () {
+          remote = true; setState(true); toast('Recording on PC mic');
+        }).catch(function (e) { toast('ERR ' + e.message); });
+      });
+    }
+  });
+  return b;
+}
+
+// ---------- status panels (ops/*.json) ----------
+var statusPanels = [];
+function buildStatus(p) {
+  var panel = el('div', 'panel'); panel.appendChild(ph('chart', 'steel', p.title || 'Status'));
+  var body = el('div', 'listbody'); panel.appendChild(body);
+  statusPanels.push({ el: body, files: p.files || [] });
+  return panel;
+}
+function renderStatus(ops) {
+  statusPanels.forEach(function (sp) {
+    sp.el.innerHTML = '';
+    var any = false;
+    sp.files.forEach(function (f) {
+      var d = ops[f]; if (!d) return;
+      any = true;
+      if (d.label) sp.el.appendChild(el('div', 'empty', d.label + (d.updated ? ' — ' + d.updated : '')));
+      (d.items || []).forEach(function (it) {
+        var row = el('div', 'stat');
+        row.appendChild(el('span', null, it.name));
+        row.appendChild(el('span', 'v', String(it.value != null ? it.value : '')));
+        if (it.url) { row.style.cursor = 'pointer'; row.addEventListener('click', function () { location.href = it.url; }); }
+        sp.el.appendChild(row);
+        if (it.pct != null) { var bar = el('div', 'bar'); var i = el('i'); i.style.width = Math.max(0, Math.min(100, it.pct)) + '%'; bar.appendChild(i); sp.el.appendChild(bar); }
+      });
+    });
+    if (!any) sp.el.appendChild(el('div', 'empty', 'No data — scripts write ops/*.json'));
+  });
+}
+
+// ---------- next-meeting countdown key ----------
+var EVENTS = [], nextMeetEl = null, nextMeetCfg = null, buzzedFor = null;
+function buildNextMeet(p) {
+  nextMeetCfg = p;
+  var k = key('cal', 'steel', p.title || 'Next', null, function () {
+    if (nextMeetEl && nextMeetEl.link) location.href = nextMeetEl.link;
+  }, { big: true });
+  nextMeetEl = { key: k, big: k.querySelector('.bigsub'), lab: k.querySelector('.lab'), link: null };
+  return k;
+}
+function tickNext() {
+  if (!nextMeetEl) return;
+  var now = Date.now(), nxt = null;
+  EVENTS.forEach(function (e) { if (!e.allday && e.start > now && (!nxt || e.start < nxt.start)) nxt = e; });
+  var k = nextMeetEl.key;
+  if (!nxt) { nextMeetEl.big.textContent = '—'; nextMeetEl.lab.textContent = 'No meetings'; k.classList.remove('on'); nextMeetEl.link = null; return; }
+  var mins = Math.max(0, Math.round((nxt.start - now) / 60000));
+  var warn = nextMeetCfg.warnMin || 5;
+  nextMeetEl.big.textContent = mins >= 60 ? Math.floor(mins / 60) + 'h' + pad(mins % 60) : mins + 'm';
+  nextMeetEl.lab.textContent = nxt.summary.slice(0, 22);
+  nextMeetEl.link = nxt.link || null;
+  if (mins <= warn) {
+    k.classList.add('on');
+    if (buzzedFor !== nxt.start && nextMeetCfg.buzz !== false) {
+      buzzedFor = nxt.start;
+      fetch('/api/dev/all/buzz?tone=chime').catch(function () {});
+    }
+  } else k.classList.remove('on');
+}
+
+// ---------- now playing tile ----------
+var npEl = null;
+function buildNowPlaying(p) {
+  var panel = el('div', 'panel'); panel.appendChild(ph('play', 'green', p.title || 'Now playing'));
+  var t = el('div'), a = el('div'), s = el('div', 'empty', 'Nothing playing');
+  t.style.cssText = 'font-size:16px;font-weight:700;color:var(--ink);line-height:1.25';
+  a.style.cssText = 'font-size:13px;color:var(--ink-soft);margin-top:3px';
+  panel.appendChild(t); panel.appendChild(a); panel.appendChild(s);
+  panel.addEventListener('click', function () {
+    api('/api/pc/media?key=playpause').then(function () { toast('Play/Pause'); pollNp(); }).catch(function () {});
+  });
+  npEl = { t: t, a: a, s: s };
+  return panel;
+}
+function pollNp() {
+  if (!npEl) return;
+  api('/api/dash/nowplaying').then(function (j) {
+    var n = j.now || {};
+    if (n.status === 'none' || (!n.title && !n.artist)) { npEl.t.textContent = 'Nothing playing'; npEl.a.textContent = ''; npEl.s.textContent = 'tap for play/pause'; return; }
+    npEl.t.textContent = n.title || '—';
+    npEl.a.textContent = n.artist || (n.app || '').split('.')[0];
+    npEl.s.textContent = n.status + ' — tap for play/pause';
+  }).catch(function () {});
+}
+
+// ---------- toggle-key live state ----------
+function pollState() {
+  if (!stateKeys.length) return;
+  api('/api/dash/state').then(function (j) {
+    stateKeys.forEach(function (sk) { sk.el.classList.toggle('on', !!j[sk.prop]); });
+  }).catch(function () {});
+}
+
+// ---------- polling ----------
+function pollTasks() {
+  if (!tasksPanelCfg) return;
+  api('/api/dash/tasks?due=' + encodeURIComponent(tasksPanelCfg.due || 'duenow') +
+      '&limit=' + (tasksPanelCfg.limit || 8))
+    .then(function (j) { renderTasks(j.items || []); dot.classList.remove('bad'); })
+    .catch(function () { dot.classList.add('bad'); });
+}
+function pollData() {
+  api('/api/dash/data').then(function (j) { renderStatus(j.ops || {}); }).catch(function () {});
+}
+function pollEvents() {
+  if (!eventsPanelCfg && !nextMeetEl) return;
+  var days = (eventsPanelCfg && eventsPanelCfg.days) || 3;
+  api('/api/dash/events?days=' + days)
+    .then(function (j) { EVENTS = j.events || []; renderEvents(EVENTS); if (!j.ok && j.error) toast(j.error); })
+    .catch(function () {});
+}
+
+// ---------- pages (deck profiles) ----------
+var PAGES = [], curPage = 0, pagerEl = document.getElementById('pager');
+function buildPanel(p) {
+  var node = null;
+  if (p.type === 'clock') node = buildClock(p);
+  else if (p.type === 'prayer') node = buildPrayer(p);
+  else if (p.type === 'media') node = buildMedia(p);
+  else if (p.type === 'buttons') node = buildButtons(p);
+  else if (p.type === 'tasks') node = buildTasks(p);
+  else if (p.type === 'events') node = buildEvents(p);
+  else if (p.type === 'record') node = buildRecord(p);
+  else if (p.type === 'status') node = buildStatus(p);
+  else if (p.type === 'nextmeet') node = buildNextMeet(p);
+  else if (p.type === 'nowplaying') node = buildNowPlaying(p);
+  if (node) [].concat(node).forEach(function (n) { grid.appendChild(n); });
+}
+function renderPager() {
+  pagerEl.innerHTML = '';
+  if (PAGES.length < 2) { pagerEl.style.display = 'none'; return; }
+  pagerEl.style.display = 'flex';
+  PAGES.forEach(function (pg, i) {
+    if (i === curPage && pg.name) pagerEl.appendChild(el('div', 'pgname', pg.name));
+    var d = el('div', 'pg' + (i === curPage ? ' cur' : ''));
+    d.addEventListener('click', function () { buildPage(i); });
+    pagerEl.appendChild(d);
+  });
+}
+function buildPage(i) {
+  if (i < 0 || i >= PAGES.length) return;
+  curPage = i;
+  grid.innerHTML = '';
+  clockTileEl = prayerTileEl = tasksPanelEl = eventsPanelEl = npEl = nextMeetEl = null;
+  tasksPanelCfg = eventsPanelCfg = nextMeetCfg = null;
+  statusPanels = []; stateKeys = [];
+  (PAGES[i].panels || []).forEach(buildPanel);
+  renderPager();
+  pollTasks(); pollData(); pollEvents(); pollNp(); pollState();
+  tickClock(); tickPrayer(); tickNext();
+}
+// swipe between pages
+var swX = null;
+document.addEventListener('touchstart', function (e) { if (e.touches.length === 1) swX = e.touches[0].clientX; });
+document.addEventListener('touchend', function (e) {
+  if (swX == null || PAGES.length < 2) return;
+  var dx = e.changedTouches[0].clientX - swX; swX = null;
+  if (Math.abs(dx) > 70) buildPage(curPage + (dx < 0 ? 1 : -1));
+});
+
+api('/api/dash/config').then(function (j) {
+  CFG = j.config;
+  document.title = CFG.title || 'Desk Deck';
+  PAGES = (CFG.pages && CFG.pages.length) ? CFG.pages : [{ name: '', panels: CFG.panels || [] }];
+  buildPage(0);
+  fetchPrayers();
+  setInterval(function () { tickClock(); tickPrayer(); tickNext(); }, 1000);
+  var ms = CFG.pollMs || 30000;
+  setInterval(pollTasks, ms);
+  setInterval(pollData, ms);
+  setInterval(pollNp, ms);
+  setInterval(pollState, ms);
+  setInterval(pollEvents, ms * 2);
+  setInterval(fetchPrayers, 30 * 60 * 1000);
+}).catch(function (e) { grid.appendChild(el('div', 'empty', 'config failed: ' + e.message)); });
+</script>
+</body>
+</html>

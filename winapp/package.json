@@ -1,0 +1,18 @@
+{
+  "name": "flip-clock",
+  "version": "1.0.0",
+  "description": "Prayer flip clock - desktop build",
+  "main": "main.js",
+  "devDependencies": {
+    "electron": "^33.4.11",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.prayerclock.flipclock",
+    "productName": "FlipClock",
+    "asar": true,
+    "win": {
+      "target": "portable"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>FullScreen</key>
+			<true/>
+			<key>IgnoreManifestScope</key>
+			<true/>
+			<key>IsRemovable</key>
+			<true/>
+			<key>Label</key>
+			<string>Desk Deck</string>
+			<key>PayloadIdentifier</key>
+			<string>com.prayerclock.deck.http</string>
+			<key>PayloadType</key>
+			<string>com.apple.webClip.managed</string>
+			<key>PayloadUUID</key>
+			<string>7B423EE3-E642-47AF-AB50-8FBB52303791</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+			<key>Precomposed</key>
+			<true/>
+			<key>URL</key>
+			<string>http://192.168.0.96:8787/dashboard.html</string>
+		</dict>
+	</array>
+	<key>PayloadDescription</key>
+	<string>Desk Deck dashboard on the LAN HTTP origin</string>
+	<key>PayloadDisplayName</key>
+	<string>Desk Deck (HTTP)</string>
+	<key>PayloadIdentifier</key>
+	<string>com.prayerclock.deck.http.profile</string>
+	<key>PayloadOrganization</key>
+	<string>Kaizen Academy</string>
+	<key>PayloadRemovalDisallowed</key>
+	<false/>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>828BF9FA-AFF5-4860-BEAE-BFB694AD91F2</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+</dict>
+</plist>

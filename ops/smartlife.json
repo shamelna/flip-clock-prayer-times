@@ -1,0 +1,133 @@
+{
+ "label": "Smart Life",
+ "updated": "2026-12-12 17:33",
+ "summary": "10/14 online",
+ "items": [
+  {
+   "id": "bfb189263863f57f81e0ug",
+   "name": "Bedroom",
+   "category": "wnykq",
+   "sub": false,
+   "online": true,
+   "switch": null,
+   "status": ""
+  },
+  {
+   "id": "bfcd55743b1428262bwunr",
+   "name": "Fan",
+   "category": "cz",
+   "sub": false,
+   "online": true,
+   "switch": true,
+   "status": "switch_1=on · relay_status=last · overcharge_switch=off · light_mode=relay · child_lock=off"
+  },
+  {
+   "id": "bff3d7dvyhq9a5n0",
+   "name": "Fingerbot Plus",
+   "category": "kg",
+   "sub": false,
+   "online": true,
+   "switch": true,
+   "status": "switch_1=on"
+  },
+  {
+   "id": "bff2392eb4k9uvio",
+   "name": "Heater",
+   "category": "kg",
+   "sub": false,
+   "online": true,
+   "switch": false,
+   "status": "switch_1=off"
+  },
+  {
+   "id": "bf35e806f179e3f0d02331",
+   "name": "Leen Heater",
+   "category": "cz",
+   "sub": false,
+   "online": true,
+   "switch": false,
+   "status": "switch_1=off · relay_status=last · overcharge_switch=off · light_mode=relay · child_lock=off"
+  },
+  {
+   "id": "bfc11792aa88ad2294vheu",
+   "name": "Living",
+   "category": "wnykq",
+   "sub": false,
+   "online": true,
+   "switch": null,
+   "status": ""
+  },
+  {
+   "id": "bfc882f38039a2a913bpva",
+   "name": "Living Upstairs",
+   "category": "wnykq",
+   "sub": false,
+   "online": true,
+   "switch": null,
+   "status": ""
+  },
+  {
+   "id": "bfcbfe5ee73f24af7bph72",
+   "name": "Mailbox",
+   "category": "pir",
+   "sub": false,
+   "online": true,
+   "switch": null,
+   "status": "pir=none · battery_percentage=40 · pir_sensitivity=low · pir_time=30s"
+  },
+  {
+   "id": "bf73894d8d551fb18c43ma",
+   "name": "Ring Light",
+   "category": "cz",
+   "sub": false,
+   "online": true,
+   "switch": false,
+   "status": "switch_1=off · relay_status=last · overcharge_switch=off · light_mode=relay · child_lock=off"
+  },
+  {
+   "id": "bffb72237923675f785zok",
+   "name": "SL60D Plus",
+   "category": "sd",
+   "sub": false,
+   "online": true,
+   "switch": true,
+   "status": "power_go=off · pause=off · switch_charge=on · mode=chargego · status=charge_done"
+  },
+  {
+   "id": "bff06f8e607332abe8m1z2",
+   "name": "Air",
+   "category": "infrared_ac",
+   "sub": true,
+   "online": false,
+   "switch": null,
+   "status": ""
+  },
+  {
+   "id": "bf1fdf047d283da2f8rruz",
+   "name": "Carrier bedroom",
+   "category": "infrared_ac",
+   "sub": true,
+   "online": false,
+   "switch": null,
+   "status": ""
+  },
+  {
+   "id": "bf13846a79c2353adcypd8",
+   "name": "TCL TV",
+   "category": "infrared_tv",
+   "sub": true,
+   "online": false,
+   "switch": null,
+   "status": ""
+  },
+  {
+   "id": "bf96c14067f350ba8aorsd",
+   "name": "TV",
+   "category": "infrared_tv",
+   "sub": true,
+   "online": false,
+   "switch": null,
+   "status": ""
+  }
+ ]
+}

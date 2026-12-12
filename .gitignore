@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+
+# Firebase
+.firebase/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Runtime
+.env
+.env.local
+/certs/remote-ca.key
+/certs/remote.key
+/dist-exe/FlipClock-win32-ia32/FlipClock.exe
+/dist-exe/FlipClock-win32-ia32/resources/app.asar
+/dist-exe/FlipClock-win32-x64/FlipClock.exe
+/dist-exe/FlipClock-win32-x64/resources/app.asar
+/dist/FlipClock_patched.apk
+/dist/FlipClock_real.apk
+/dist/FlipClock_screensaver.apk
+/dist/app.apk
+/keylog-77.txt
+/supervision-keybag.pem
+/tmp/rec-1796266816048.wav
+/tmp/rec-1796418253313.wav
+/webapkify/app/build/outputs/apk/debug/FlipClock-debug.apk
+/winapp/dist/FlipClock 1.0.0.exe
+/winapp/dist/win-ia32-unpacked/FlipClock.exe
+/winapp/dist/win-ia32-unpacked/resources/app.asar

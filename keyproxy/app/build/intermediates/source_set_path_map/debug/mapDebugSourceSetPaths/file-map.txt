@@ -1,0 +1,7 @@
+com.keyproxy.remotebutton.app-pngs-0 D:\Windsurf-Data\Clock\keyproxy\app\build\generated\res\pngs\debug
+com.keyproxy.remotebutton.app-resValues-1 D:\Windsurf-Data\Clock\keyproxy\app\build\generated\res\resValues\debug
+com.keyproxy.remotebutton.app-packageDebugResources-2 D:\Windsurf-Data\Clock\keyproxy\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.keyproxy.remotebutton.app-packageDebugResources-3 D:\Windsurf-Data\Clock\keyproxy\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.keyproxy.remotebutton.app-debug-4 D:\Windsurf-Data\Clock\keyproxy\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.keyproxy.remotebutton.app-debug-5 D:\Windsurf-Data\Clock\keyproxy\app\src\debug\res
+com.keyproxy.remotebutton.app-main-6 D:\Windsurf-Data\Clock\keyproxy\app\src\main\res

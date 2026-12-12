@@ -1,0 +1,10 @@
+#Thu Nov 26 15:56:07 AEDT 2026
+base.2=D\:\\Windsurf-Data\\Clock\\keyproxy\\app\\build\\intermediates\\dex\\primeDebug\\mergeProjectDexPrimeDebug\\7\\classes.dex
+path.2=7/classes.dex
+base.1=D\:\\Windsurf-Data\\Clock\\keyproxy\\app\\build\\intermediates\\dex\\primeDebug\\mergeProjectDexPrimeDebug\\15\\classes.dex
+path.1=15/classes.dex
+base.0=D\:\\Windsurf-Data\\Clock\\keyproxy\\app\\build\\intermediates\\dex\\primeDebug\\mergeProjectDexPrimeDebug\\0\\classes.dex
+renamed.2=classes3.dex
+renamed.1=classes2.dex
+renamed.0=classes.dex
+path.0=0/classes.dex

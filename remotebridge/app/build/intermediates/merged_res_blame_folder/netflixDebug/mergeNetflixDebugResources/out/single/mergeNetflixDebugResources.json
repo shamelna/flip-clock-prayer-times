@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "C:\\Users\\eng_a\\.gradle\\daemon\\8.9\\com.prayerclock.remotebridge.app-netflixDebug-4:\\xml_forward_service.xml.flat",
+        "source": "C:\\Users\\eng_a\\.gradle\\daemon\\8.9\\com.prayerclock.remotebridge.app-main-6:\\xml\\forward_service.xml"
+    },
+    {
+        "merged": "com.prayerclock.remotebridge.app-netflixDebug-4:/xml_forward_service.xml.flat",
+        "source": "com.prayerclock.remotebridge.app-main-6:/xml/forward_service.xml"
+    }
+]

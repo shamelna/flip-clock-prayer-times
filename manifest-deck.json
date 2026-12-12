@@ -1,0 +1,17 @@
+{
+  "name": "Desk Deck",
+  "short_name": "Deck",
+  "description": "KME desk dashboard — clock, prayer, planner, media keys and workflow triggers.",
+  "start_url": "./dashboard.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "theme_color": "#e9f0f8",
+  "background_color": "#e9f0f8",
+  "icons": [
+    { "src": "icon-deck-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-deck-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-deck-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icon-deck-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

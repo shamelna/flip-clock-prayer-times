@@ -1,0 +1,26 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.keyproxy.app-primeDebug-4:/values_values.arsc.flat",
+            "map": [
+                {
+                    "source": "D:\\Windsurf-Data\\Clock\\keyproxy\\app\\build\\generated\\res\\resValues\\prime\\debug\\values\\gradleResValues.xml",
+                    "from": {
+                        "startLines": "6",
+                        "startColumns": "4",
+                        "startOffsets": "165",
+                        "endColumns": "67",
+                        "endOffsets": "228"
+                    },
+                    "to": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "67",
+                        "endOffsets": "118"
+                    }
+                }
+            ]
+        }
+    ]
+}

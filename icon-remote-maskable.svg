@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Tablet Remote icon, maskable">
+  <rect width="512" height="512" fill="#0b0d10"/>
+  <g transform="translate(30,105.5) scale(0.7)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="176" y="150" width="150" height="240" rx="28" stroke="#e8ecf1" stroke-width="20"/>
+    <line x1="237" y1="348" x2="275" y2="348" stroke="#e8ecf1" stroke-width="20"/>
+    <path d="M348 127 A50 50 0 0 1 383 162" stroke="#4da3ff" stroke-width="20"/>
+    <path d="M360 83 A95 95 0 0 1 427 150" stroke="#4da3ff" stroke-width="20" opacity=".7"/>
+    <path d="M371 40 A140 140 0 0 1 470 139" stroke="#4da3ff" stroke-width="20" opacity=".4"/>
+  </g>
+</svg>

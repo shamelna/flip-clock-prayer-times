@@ -1,0 +1,13 @@
+{
+  "name": "Flip Clock",
+  "packageId": "com.prayerclock.flipclock",
+  "version": "1.0.0",
+  "entry": "index.html",
+  "orientation": "landscape",
+  "statusBar": false,
+  "permissions": ["ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION", "WAKE_LOCK", "ACCESS_NETWORK_STATE"],
+  "icon": {
+    "src": "icon-512.png",
+    "background": "#0a0a0a"
+  }
+}

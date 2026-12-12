@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>PayloadCertificateFileName</key>
+			<string>remote-ca.crt</string>
+			<key>PayloadContent</key>
+			<data>
+			LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSURKekNDQWcr
+			Z0F3SUJBZ0lVVHQ5QWJSRGZ3VDR6VmtDVGlITlUra094Skg0d0RR
+			WUpLb1pJaHZjTkFRRUwKQlFBd0d6RVpNQmNHQTFVRUF3d1FWR0Zp
+			YkdWMElGSmxiVzkwWlNCRFFUQWVGdzB5TmpFeE1qWXlNRFE1TWpK
+			YQpGdzB6TmpFeE1qTXlNRFE1TWpKYU1Cc3hHVEFYQmdOVkJBTU1F
+			RlJoWW14bGRDQlNaVzF2ZEdVZ1EwRXdnZ0VpCk1BMEdDU3FHU0li
+			M0RRRUJBUVVBQTRJQkR3QXdnZ0VLQW9JQkFRRGF1ZldpRlB3bGNp
+			QXVqRHA1UURNYTZRNXQKUEJackxqZUVJYWVzbDBYNXV0b3laMDRm
+			cnpVUHp0Z2lYQ0daTy9qemJzTzM0Q0o4a2Z3bVFmU2ZuaGpnNGE0
+			UQpyNTJlcGhZc091eGp3S1l6NXpJUEEyck1DM1l4blBPZStCRWRZ
+			RXU4M3VHRk5GcHZWL2NGQUV0dGRPRVJsTk5GCitGMDhHOFFNd3Y0
+			cGFQSS9LYmoyTXVuS0UxdEZPTmlNbk94dFhwTnNtS3NKUUFPUXgr
+			WWMxWnJWTFlITmZvVUwKUHFYL29vQWVYODZ6WUMvYlpFbzRUMXA2
+			aWJFTWlzV3JaTUt2QUxBVGdIdmdpWEY5aHRCdHRobEpJTXI0NkRN
+			UwphME9lRm8rWjZObWwzUlo2VEUvWEw4aVFFWEw4bDRPVUFSS3dq
+			NjBReVVHc25BdER1Y3BodFlTNGxLeGJBZ01CCkFBR2pZekJoTUIw
+			R0ExVWREZ1FXQkJRZDJFeWVhQ0VUUUxRZTNkd1FsVkVRejNPcklE
+			QWZCZ05WSFNNRUdEQVcKZ0JRZDJFeWVhQ0VUUUxRZTNkd1FsVkVR
+			ejNPcklEQVBCZ05WSFJNQkFmOEVCVEFEQVFIL01BNEdBMVVkRHdF
+			Qgovd1FFQXdJQkJqQU5CZ2txaGtpRzl3MEJBUXNGQUFPQ0FRRUFK
+			SDQzYmFJNGV1WGVOUjg2ZDBGUEFiK1VjUGpYCkdOcWxHWjM2YTJH
+			VnlzbTdocjVreXhhNGRLUytoTmlWdTZqR2xsSzlOU0t0dVRrS1Yv
+			ZnFvMlQzeUtuWTMwTE0KbWFqUURETDE4dXpUUFRYeVNIazVaZU8v
+			SHoyczFHSGNjaHNDQ293cGJndWk5RFNzRUhmcVhFVllKb2hveGUw
+			Ugp4bHNsREZsTWsrZXREY0U2T0ZkSFlBdHRaSXliOW1nZFZrMXJn
+			cnhBMHlsRUhMSnJyNXJrdFpxOVFkVVk3dmdqCnZwYko0T3lqVC9Z
+			OTVvTGFYV2VIdnc1a2dvZXNONFZPUlZyY1RENDhQQWs1aEtoVjNp
+			V01rTjYyTDNCVS91UEIKYWo2NmFmYWhTM2xnYTB1RG5zbytmU2Yy
+			R2NoeTArcXpjb2ZDSFJOQmU3S3IvMFY5c2V6Z1RuVHdzdz09Ci0t
+			LS0tRU5EIENFUlRJRklDQVRFLS0tLS0K
+			</data>
+			<key>PayloadDescription</key>
+			<string>Tablet Remote root CA for Clock deck HTTPS</string>
+			<key>PayloadDisplayName</key>
+			<string>Tablet Remote CA</string>
+			<key>PayloadIdentifier</key>
+			<string>com.clock.remote.ca.cert</string>
+			<key>PayloadOrganization</key>
+			<string>Clock</string>
+			<key>PayloadType</key>
+			<string>com.apple.security.root</string>
+			<key>PayloadUUID</key>
+			<string>472EBA3A-8AE2-470E-8B03-F42B4C8B53DF</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+		</dict>
+	</array>
+	<key>PayloadDescription</key>
+	<string>Trusts the Clock remote HTTPS CA on this device</string>
+	<key>PayloadDisplayName</key>
+	<string>Clock Remote CA</string>
+	<key>PayloadIdentifier</key>
+	<string>com.clock.remote.ca.profile</string>
+	<key>PayloadOrganization</key>
+	<string>Clock</string>
+	<key>PayloadRemovalDisallowed</key>
+	<false/>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>34D741E3-EBB4-4C83-9DCB-C738B91522E7</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+</dict>
+</plist>

@@ -1,0 +1,9 @@
+com.keyproxy.app-netflix-0 D:\Windsurf-Data\Clock\keyproxy\app\build\generated\res\pngs\netflix\debug
+com.keyproxy.app-netflix-1 D:\Windsurf-Data\Clock\keyproxy\app\build\generated\res\resValues\netflix\debug
+com.keyproxy.app-packageNetflixDebugResources-2 D:\Windsurf-Data\Clock\keyproxy\app\build\intermediates\incremental\netflixDebug\packageNetflixDebugResources\merged.dir
+com.keyproxy.app-packageNetflixDebugResources-3 D:\Windsurf-Data\Clock\keyproxy\app\build\intermediates\incremental\netflixDebug\packageNetflixDebugResources\stripped.dir
+com.keyproxy.app-netflixDebug-4 D:\Windsurf-Data\Clock\keyproxy\app\build\intermediates\merged_res\netflixDebug\mergeNetflixDebugResources
+com.keyproxy.app-debug-5 D:\Windsurf-Data\Clock\keyproxy\app\src\debug\res
+com.keyproxy.app-main-6 D:\Windsurf-Data\Clock\keyproxy\app\src\main\res
+com.keyproxy.app-netflix-7 D:\Windsurf-Data\Clock\keyproxy\app\src\netflix\res
+com.keyproxy.app-netflixDebug-8 D:\Windsurf-Data\Clock\keyproxy\app\src\netflixDebug\res

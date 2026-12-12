@@ -1,0 +1,332 @@
+[
+ {
+  "page": "localhost-8787-cameras-html 360 light",
+  "check": "craft checks",
+  "status": "PASS",
+  "detail": "nothing flagged"
+ },
+ {
+  "page": "localhost-8787-cameras-html 360 light",
+  "check": "lab LCP <= 2.5s",
+  "status": "PASS",
+  "detail": "32 ms on this machine (field data on a mid phone will be slower)"
+ },
+ {
+  "page": "localhost-8787-cameras-html 360 light",
+  "check": "lab CLS <= 0.1",
+  "status": "PASS",
+  "detail": "0.000"
+ },
+ {
+  "page": "localhost-8787-cameras-html 360 light",
+  "check": "horizontal overflow",
+  "status": "PASS",
+  "detail": "none"
+ },
+ {
+  "page": "localhost-8787-cameras-html 360 light",
+  "check": "primary nav labels stay one line",
+  "status": "PASS",
+  "detail": "none wrapped"
+ },
+ {
+  "page": "localhost-8787-cameras-html 360 light",
+  "check": "full-bleed bands span the phone viewport",
+  "status": "PASS",
+  "detail": "all .band/.full sections span edge to edge"
+ },
+ {
+  "page": "localhost-8787-cameras-html 360 light",
+  "check": "in-flow figure captions clear media",
+  "status": "PASS",
+  "detail": "no overlap"
+ },
+ {
+  "page": "localhost-8787-cameras-html 360 light",
+  "check": "console/page errors",
+  "status": "WARN",
+  "detail": "Failed to load resource: net::ERR_CONNECTION_REFUSED | Failed to load resource: net::ERR_CONNECTION_REFUSED"
+ },
+ {
+  "page": "localhost-8787-cameras-html 360 light",
+  "check": "axe serious/critical",
+  "status": "PASS",
+  "detail": "0 violations"
+ },
+ {
+  "page": "localhost-8787-cameras-html 360 light",
+  "check": "tap targets >= 24px",
+  "status": "PASS",
+  "detail": "ok"
+ },
+ {
+  "page": "localhost-8787-cameras-html 360 light",
+  "check": "tap targets >= 44px (house rule)",
+  "status": "WARN",
+  "detail": "Clock app 65x33; Deck 36x33; Show camera 109x37; Back to clock 107x37; Show camera 109x37; Back to clock 107x37"
+ },
+ {
+  "page": "localhost-8787-cameras-html 360 dark",
+  "check": "horizontal overflow",
+  "status": "PASS",
+  "detail": "none"
+ },
+ {
+  "page": "localhost-8787-cameras-html 360 dark",
+  "check": "primary nav labels stay one line",
+  "status": "PASS",
+  "detail": "none wrapped"
+ },
+ {
+  "page": "localhost-8787-cameras-html 360 dark",
+  "check": "full-bleed bands span the phone viewport",
+  "status": "PASS",
+  "detail": "all .band/.full sections span edge to edge"
+ },
+ {
+  "page": "localhost-8787-cameras-html 360 dark",
+  "check": "in-flow figure captions clear media",
+  "status": "PASS",
+  "detail": "no overlap"
+ },
+ {
+  "page": "localhost-8787-cameras-html 360 dark",
+  "check": "console/page errors",
+  "status": "WARN",
+  "detail": "Failed to load resource: net::ERR_CONNECTION_REFUSED | Failed to load resource: net::ERR_CONNECTION_REFUSED"
+ },
+ {
+  "page": "localhost-8787-cameras-html 360 dark",
+  "check": "axe serious/critical",
+  "status": "PASS",
+  "detail": "0 violations"
+ },
+ {
+  "page": "localhost-8787-cameras-html 390 light",
+  "check": "craft checks",
+  "status": "PASS",
+  "detail": "nothing flagged"
+ },
+ {
+  "page": "localhost-8787-cameras-html 390 light",
+  "check": "lab LCP <= 2.5s",
+  "status": "PASS",
+  "detail": "40 ms on this machine (field data on a mid phone will be slower)"
+ },
+ {
+  "page": "localhost-8787-cameras-html 390 light",
+  "check": "lab CLS <= 0.1",
+  "status": "PASS",
+  "detail": "0.000"
+ },
+ {
+  "page": "localhost-8787-cameras-html 390 light",
+  "check": "horizontal overflow",
+  "status": "PASS",
+  "detail": "none"
+ },
+ {
+  "page": "localhost-8787-cameras-html 390 light",
+  "check": "primary nav labels stay one line",
+  "status": "PASS",
+  "detail": "none wrapped"
+ },
+ {
+  "page": "localhost-8787-cameras-html 390 light",
+  "check": "full-bleed bands span the phone viewport",
+  "status": "PASS",
+  "detail": "all .band/.full sections span edge to edge"
+ },
+ {
+  "page": "localhost-8787-cameras-html 390 light",
+  "check": "in-flow figure captions clear media",
+  "status": "PASS",
+  "detail": "no overlap"
+ },
+ {
+  "page": "localhost-8787-cameras-html 390 light",
+  "check": "console/page errors",
+  "status": "WARN",
+  "detail": "Failed to load resource: net::ERR_CONNECTION_REFUSED | Failed to load resource: net::ERR_CONNECTION_REFUSED"
+ },
+ {
+  "page": "localhost-8787-cameras-html 390 light",
+  "check": "axe serious/critical",
+  "status": "PASS",
+  "detail": "0 violations"
+ },
+ {
+  "page": "localhost-8787-cameras-html 390 light",
+  "check": "tap targets >= 24px",
+  "status": "PASS",
+  "detail": "ok"
+ },
+ {
+  "page": "localhost-8787-cameras-html 390 light",
+  "check": "tap targets >= 44px (house rule)",
+  "status": "WARN",
+  "detail": "Clock app 65x33; Deck 36x33; Show camera 109x37; Back to clock 107x37; Show camera 109x37; Back to clock 107x37"
+ },
+ {
+  "page": "localhost-8787-cameras-html 390 dark",
+  "check": "horizontal overflow",
+  "status": "PASS",
+  "detail": "none"
+ },
+ {
+  "page": "localhost-8787-cameras-html 390 dark",
+  "check": "primary nav labels stay one line",
+  "status": "PASS",
+  "detail": "none wrapped"
+ },
+ {
+  "page": "localhost-8787-cameras-html 390 dark",
+  "check": "full-bleed bands span the phone viewport",
+  "status": "PASS",
+  "detail": "all .band/.full sections span edge to edge"
+ },
+ {
+  "page": "localhost-8787-cameras-html 390 dark",
+  "check": "in-flow figure captions clear media",
+  "status": "PASS",
+  "detail": "no overlap"
+ },
+ {
+  "page": "localhost-8787-cameras-html 390 dark",
+  "check": "console/page errors",
+  "status": "WARN",
+  "detail": "Failed to load resource: net::ERR_CONNECTION_REFUSED | Failed to load resource: net::ERR_CONNECTION_REFUSED"
+ },
+ {
+  "page": "localhost-8787-cameras-html 390 dark",
+  "check": "axe serious/critical",
+  "status": "PASS",
+  "detail": "0 violations"
+ },
+ {
+  "page": "localhost-8787-cameras-html 768 light",
+  "check": "horizontal overflow",
+  "status": "PASS",
+  "detail": "none"
+ },
+ {
+  "page": "localhost-8787-cameras-html 768 light",
+  "check": "console/page errors",
+  "status": "WARN",
+  "detail": "Failed to load resource: net::ERR_CONNECTION_REFUSED | Failed to load resource: net::ERR_CONNECTION_REFUSED"
+ },
+ {
+  "page": "localhost-8787-cameras-html 768 light",
+  "check": "axe serious/critical",
+  "status": "PASS",
+  "detail": "0 violations"
+ },
+ {
+  "page": "localhost-8787-cameras-html 768 light",
+  "check": "tap targets >= 24px",
+  "status": "PASS",
+  "detail": "ok"
+ },
+ {
+  "page": "localhost-8787-cameras-html 768 light",
+  "check": "tap targets >= 44px (house rule)",
+  "status": "WARN",
+  "detail": "Clock app 65x33; Deck 36x33; Show camera 109x37; Back to clock 107x37; Show camera 109x37; Back to clock 107x37"
+ },
+ {
+  "page": "localhost-8787-cameras-html 768 dark",
+  "check": "horizontal overflow",
+  "status": "PASS",
+  "detail": "none"
+ },
+ {
+  "page": "localhost-8787-cameras-html 768 dark",
+  "check": "console/page errors",
+  "status": "WARN",
+  "detail": "Failed to load resource: net::ERR_CONNECTION_REFUSED | Failed to load resource: net::ERR_CONNECTION_REFUSED"
+ },
+ {
+  "page": "localhost-8787-cameras-html 768 dark",
+  "check": "axe serious/critical",
+  "status": "PASS",
+  "detail": "0 violations"
+ },
+ {
+  "page": "localhost-8787-cameras-html 1440 light",
+  "check": "craft checks",
+  "status": "PASS",
+  "detail": "nothing flagged"
+ },
+ {
+  "page": "localhost-8787-cameras-html 1440 light",
+  "check": "lab LCP <= 2.5s",
+  "status": "PASS",
+  "detail": "28 ms on this machine (field data on a mid phone will be slower)"
+ },
+ {
+  "page": "localhost-8787-cameras-html 1440 light",
+  "check": "lab CLS <= 0.1",
+  "status": "PASS",
+  "detail": "0.000"
+ },
+ {
+  "page": "localhost-8787-cameras-html 1440 light",
+  "check": "horizontal overflow",
+  "status": "PASS",
+  "detail": "none"
+ },
+ {
+  "page": "localhost-8787-cameras-html 1440 light",
+  "check": "console/page errors",
+  "status": "WARN",
+  "detail": "Failed to load resource: net::ERR_CONNECTION_REFUSED | Failed to load resource: net::ERR_CONNECTION_REFUSED"
+ },
+ {
+  "page": "localhost-8787-cameras-html 1440 light",
+  "check": "axe serious/critical",
+  "status": "PASS",
+  "detail": "0 violations"
+ },
+ {
+  "page": "localhost-8787-cameras-html 1440 light",
+  "check": "tap targets >= 24px",
+  "status": "PASS",
+  "detail": "ok"
+ },
+ {
+  "page": "localhost-8787-cameras-html 1440 light",
+  "check": "html lang",
+  "status": "PASS",
+  "detail": "en"
+ },
+ {
+  "page": "localhost-8787-cameras-html 1440 light",
+  "check": "visible focus ring",
+  "status": "PASS",
+  "detail": "first 12 Tab stops show a ring"
+ },
+ {
+  "page": "localhost-8787-cameras-html 1440 dark",
+  "check": "horizontal overflow",
+  "status": "PASS",
+  "detail": "none"
+ },
+ {
+  "page": "localhost-8787-cameras-html 1440 dark",
+  "check": "console/page errors",
+  "status": "WARN",
+  "detail": "Failed to load resource: net::ERR_CONNECTION_REFUSED | Failed to load resource: net::ERR_CONNECTION_REFUSED"
+ },
+ {
+  "page": "localhost-8787-cameras-html 1440 dark",
+  "check": "axe serious/critical",
+  "status": "PASS",
+  "detail": "0 violations"
+ },
+ {
+  "page": "localhost-8787-cameras-html reduced-motion",
+  "check": "honours prefers-reduced-motion",
+  "status": "PASS",
+  "detail": "no long animations running"
+ }
+]

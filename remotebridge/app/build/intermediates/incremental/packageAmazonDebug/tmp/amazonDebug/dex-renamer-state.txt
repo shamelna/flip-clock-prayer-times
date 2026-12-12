@@ -1,0 +1,7 @@
+#Thu Nov 26 09:09:06 AEDT 2026
+base.1=D\:\\Windsurf-Data\\Clock\\remotebridge\\app\\build\\intermediates\\dex\\amazonDebug\\mergeProjectDexAmazonDebug\\15\\classes.dex
+path.1=15/classes.dex
+base.0=D\:\\Windsurf-Data\\Clock\\remotebridge\\app\\build\\intermediates\\dex\\amazonDebug\\mergeProjectDexAmazonDebug\\0\\classes.dex
+renamed.1=classes2.dex
+renamed.0=classes.dex
+path.0=0/classes.dex

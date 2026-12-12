@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" role="img" aria-label="Flip Clock icon">
+  <rect width="192" height="192" fill="#0a0a0a"/>
+
+  <g transform="translate(24, 36)">
+    <rect x="0" y="0" width="64" height="120" rx="8" fill="#1a1a1a"/>
+    <rect x="0" y="0" width="64" height="60" rx="8" fill="#222"/>
+    <rect x="0" y="60" width="64" height="60" rx="8" fill="#1a1a1a"/>
+    <line x1="0" y1="60" x2="64" y2="60" stroke="#0a0a0a" stroke-width="3"/>
+    <text x="32" y="70" font-family="Bebas Neue, sans-serif" font-weight="bold" font-size="72" fill="#e6e6e6" text-anchor="middle" dominant-baseline="middle">1</text>
+  </g>
+
+  <g transform="translate(104, 36)">
+    <rect x="0" y="0" width="64" height="120" rx="8" fill="#1a1a1a"/>
+    <rect x="0" y="0" width="64" height="60" rx="8" fill="#222"/>
+    <rect x="0" y="60" width="64" height="60" rx="8" fill="#1a1a1a"/>
+    <line x1="0" y1="60" x2="64" y2="60" stroke="#0a0a0a" stroke-width="3"/>
+    <text x="32" y="70" font-family="Bebas Neue, sans-serif" font-weight="bold" font-size="72" fill="#e6e6e6" text-anchor="middle" dominant-baseline="middle">2</text>
+  </g>
+</svg>

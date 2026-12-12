@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>PayloadContent</key>
+    <array>
+        <dict>
+            <key>PayloadType</key><string>com.apple.webClip.managed</string>
+            <key>PayloadVersion</key><integer>1</integer>
+            <key>PayloadIdentifier</key><string>com.prayerclock.deck.webclip</string>
+            <key>PayloadUUID</key><string>86bd1e22-fcf5-482d-90a9-83a9c09da2bb</string>
+            <key>PayloadDisplayName</key><string>Desk Deck</string>
+            <key>URL</key><string>https://192.168.0.96:8789/dashboard.html</string>
+            <key>Label</key><string>Desk Deck</string>
+            <key>Icon</key><data>iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAD7UlEQVR4nO3dPW4bRxyHYcrwBRSfwHDFXoVTp/EZYnc+l7ogZ1CTOk16VkFqF4ZdukxhQNYHf+TuzNC7O/M8raChV/PqvzQh7Fx9+vptd2H7dx8v/RJjOtzdXnT9qwvFIYgOQmkchyZ6qqRNHJrospLaOGTRcSIval5YGetXs0eFk0MWI4yQksmhjC0q2LV5k0MWQ42QGZNDGX2Yvo9T41BGTybu5qQ4lNGfKXt6Pg5l9Orszp6JQxl9O72/p+JQxghO7HKMQxnjSHtd9fE5fTseh7ExmqM7fiQOZYxp/2zf3VaInsZhbIxs/3j3H8WhDPYPGnBbIfoRh7HBkxJMDiJxcC4O9xQe+t6DyUEkDk7+gbF7CkeZHETiIBIH0dUvb9/nrzI0k4NIHETiIBIHkTiIxEH0crecz3//MfdbXv36oclLf/nt97nfcv3Xn1u/6m18zlHwA2r1wyrIolUiC171Zm4rlT+jmhUqy9hVrLDgVW8mjlZXWLBOfRnF6yx41TW8IWUdcbQNf9ZqrcZGwWoLXnUlk4NIHETiIBIHkTiIxEEkDiJxEImDSBxE4iASB5E4iMRBJA4icRCJg0gcROIgEgeROIjEQSQOInEQiYNIHETiIBIHkTiIxEEkDtYRR9unWs1ardXj3gpWW/CqK5kcrCaOVuEXrNNqeFzPX2fBq97Y5Ki/wuIV6vu4Ll1hwave5HkrHlI70VgPqWUTvCElEgeROIjEQSQOInEQiYNIHETiIBIHkTiIxEEkDiJxEImDSBxEgx5X/s9//879lpvXb5q8tL8EW+/B3QVZtErEceWrPri7soxdxQqOK1/1wd31ZRSv47hyejPKceWtxkbBao4rp0PiIBIHkTiIxEEkDiJxEImDSBxE4iASB5E4iMRBJA4icRCJg0gcROIgEgeROIjEQSQOInEQiYNIHETiIBIHkTiIxEEkDiJxsBv9uPJWj3srWM1x5XRooOPKWw2Pm/nrOK58Awd31/dxU7qC48rn8ZDaicZ6SC2b4A0pkTiIxEEkDiJxEImD6MXh7jZ/laGZHETiIBIHJ+PwtoPnDne3JgeRODgXhzsLD33vweQgEgcT4nBn4UkJJgfRozgMDw4PGng6OfQxssPj3XdbIToSh+ExpsOzfT8+OfQxmqM77rZCFOMwPMaR9vrU5NDHCE7s8pnbij76dnp/z7/n0Eevzu7spDek+ujPlD2d+r8VffRk4m7O+K+sPvowfR+vPn39Nnf1/buP8/9JLG/ur3fJh2BGyBYV7FrJ5LhnhGxC8S9z1cfnRsj61exR1eS4Z4SsUP2vbps47qlkcQ3HeeM47qlk93Nd4hb/P0oBUeDeYf78AAAAAElFTkSuQmCC</data>
+            <key>IsRemovable</key><false/>
+            <key>FullScreen</key><true/>
+            <key>Precomposed</key><true/>
+            <key>IgnoreManifestScope</key><true/>
+        </dict>
+    </array>
+    <key>PayloadDisplayName</key><string>Desk Deck</string>
+    <key>PayloadIdentifier</key><string>com.prayerclock.deck</string>
+    <key>PayloadType</key><string>Configuration</string>
+    <key>PayloadUUID</key><string>98a3f1f7-68a6-46c2-a325-50fd90ba45e3</string>
+    <key>PayloadVersion</key><integer>1</integer>
+    <key>PayloadDescription</key><string>Adds the Desk Deck fullscreen web app to the Home Screen</string>
+    <key>PayloadOrganization</key><string>Kaizen Academy</string>
+    <key>PayloadRemovalDisallowed</key><false/>
+</dict>
+</plist>

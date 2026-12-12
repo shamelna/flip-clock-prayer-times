@@ -1,0 +1,9 @@
+com.keyproxy.app-prime-0 D:\Windsurf-Data\Clock\keyproxy\app\build\generated\res\pngs\prime\debug
+com.keyproxy.app-prime-1 D:\Windsurf-Data\Clock\keyproxy\app\build\generated\res\resValues\prime\debug
+com.keyproxy.app-packagePrimeDebugResources-2 D:\Windsurf-Data\Clock\keyproxy\app\build\intermediates\incremental\primeDebug\packagePrimeDebugResources\merged.dir
+com.keyproxy.app-packagePrimeDebugResources-3 D:\Windsurf-Data\Clock\keyproxy\app\build\intermediates\incremental\primeDebug\packagePrimeDebugResources\stripped.dir
+com.keyproxy.app-primeDebug-4 D:\Windsurf-Data\Clock\keyproxy\app\build\intermediates\merged_res\primeDebug\mergePrimeDebugResources
+com.keyproxy.app-debug-5 D:\Windsurf-Data\Clock\keyproxy\app\src\debug\res
+com.keyproxy.app-main-6 D:\Windsurf-Data\Clock\keyproxy\app\src\main\res
+com.keyproxy.app-prime-7 D:\Windsurf-Data\Clock\keyproxy\app\src\prime\res
+com.keyproxy.app-primeDebug-8 D:\Windsurf-Data\Clock\keyproxy\app\src\primeDebug\res

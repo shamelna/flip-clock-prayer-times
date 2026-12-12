@@ -1,0 +1,85 @@
+{
+  "title": "Desk Deck",
+  "pollMs": 30000,
+  "calendar": { "msUser": "learn@kaizenacademy.com.au", "icalUrl": "" },
+  "rec": { "device": "HyperX" },
+  "geo": { "lat": -37.8136, "lng": 144.9631 },
+  "pages": [
+    {
+      "name": "Desk",
+      "panels": [
+        { "type": "clock" },
+        { "type": "prayer", "title": "Prayer" },
+        { "type": "nextmeet", "title": "Next", "warnMin": 5 },
+        { "type": "nowplaying", "title": "Now playing" },
+        { "type": "tasks", "title": "Planner — due now", "due": "duenow", "limit": 6 },
+        { "type": "events", "title": "Meetings", "days": 3 },
+        {
+          "type": "media",
+          "keys": [
+            { "key": "next",      "label": "Next" },
+            { "key": "playpause", "label": "Play" },
+            { "key": "prev",      "label": "Prev" },
+            { "key": "voldown",   "label": "Vol -", "hold": true },
+            { "key": "volup",     "label": "Vol +", "hold": true },
+            { "key": "mute",      "label": "Mute", "state": "muted" }
+          ]
+        },
+        {
+          "type": "buttons",
+          "title": "Smart Life",
+          "buttons": [
+            { "id": "tuya-fan",  "label": "Fan",  "icon": "plug", "accent": "green", "tuya": { "dev": "bfcd55743b1428262bwunr", "toggle": "switch_1" } },
+            { "id": "tuya-ring", "label": "Ring", "icon": "plug", "tuya": { "dev": "bf73894d8d551fb18c43ma", "toggle": "switch_1" } }
+          ]
+        },
+        { "type": "record", "title": "REC" },
+        {
+          "type": "buttons",
+          "buttons": [
+            { "id": "adhan",     "label": "Adhan",       "icon": "moon",  "accent": "green", "audio": "/takbirat.m4a" },
+            { "id": "azkar",     "label": "Azkar",       "icon": "moon",  "accent": "green", "audio": "/Azkar.m4a" },
+            { "id": "ping",      "label": "Ping clocks", "icon": "phone", "accent": "amber", "dev": "all", "act": "buzz", "params": { "tone": "chime" } },
+            { "id": "remote-ui", "label": "Remote",      "icon": "phone", "nav": "/remote.html" },
+            { "id": "cams-ui",   "label": "Cameras",     "icon": "video", "nav": "/cameras.html" },
+            { "id": "theme",     "label": "Theme",       "icon": "sun",   "accent": "amber", "theme": true },
+            { "id": "away",      "label": "Away",        "icon": "lock",  "accent": "red",   "action": "away" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ops",
+      "panels": [
+        { "type": "status", "title": "KME Ops", "files": ["kme-ops", "sessions"] },
+        { "type": "status", "title": "Kit", "files": ["kit"] },
+        { "type": "status", "title": "Teachable", "files": ["teachable"] },
+        { "type": "status", "title": "LinkedIn", "files": ["linkedin"] },
+        { "type": "status", "title": "Smart Life", "files": ["smartlife"] },
+        { "type": "status", "title": "Devin sessions", "files": ["devin-sessions"] },
+        { "type": "clock" },
+        { "type": "prayer", "title": "Prayer" },
+        {
+          "type": "buttons",
+          "title": "Smart Life",
+          "buttons": [
+            { "id": "tuya-leen", "label": "Leen",    "icon": "plug", "tuya": { "dev": "bf35e806f179e3f0d02331", "toggle": "switch_1" } },
+            { "id": "tuya-fbp",  "label": "FB Plus", "icon": "plug", "tuya": { "dev": "bff3d7dvyhq9a5n0", "toggle": "switch_1" } },
+            { "id": "tuya-heat", "label": "Heater",  "icon": "plug", "accent": "red",   "tuya": { "dev": "bff2392eb4k9uvio", "toggle": "switch_1" } }
+          ]
+        },
+        {
+          "type": "buttons",
+          "title": "Workflows",
+          "buttons": [
+            { "id": "mute-pc",     "label": "Mute PC",      "icon": "mute",    "media": "mute", "state": "muted" },
+            { "id": "lock-pc",     "label": "Lock PC",      "icon": "lock",    "cmd": "rundll32.exe user32.dll,LockWorkStation" },
+            { "id": "open-remote", "label": "Remote (PC)",  "icon": "monitor", "cmd": "cmd /c start http://192.168.0.96:8787/remote.html" },
+            { "id": "open-cams",   "label": "Cameras (PC)", "icon": "video",   "cmd": "cmd /c start http://192.168.0.96:8787/cameras.html" }
+          ]
+        },
+        { "type": "record", "title": "REC" }
+      ]
+    }
+  ]
+}

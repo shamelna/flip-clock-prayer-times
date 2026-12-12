@@ -1,0 +1,1572 @@
+[
+    {
+        "isApplication": false,
+        "name": "CloudKeychainProxy",
+        "pid": 144,
+        "realAppName": "/System/Library/Frameworks/Security.framework/CloudKeychainProxy.bundle/CloudKeychainProxy",
+        "startDate": "2026-12-07 21:53:56.237016+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "photoanalysisd",
+        "pid": 288,
+        "realAppName": "/System/Library/PrivateFrameworks/PhotoAnalysis.framework/Support/photoanalysisd",
+        "startDate": "2026-12-07 22:16:21.874503+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "SpringBoard",
+        "pid": 49,
+        "realAppName": "/System/Library/CoreServices/SpringBoard.app/SpringBoard",
+        "startDate": "2026-12-07 21:53:33.890993+00:00"
+    },
+    {
+        "foregroundRunning": true,
+        "isApplication": false,
+        "name": "com.apple.WebKit.Networking",
+        "pid": 193,
+        "realAppName": "/System/Library/Frameworks/WebKit.framework/XPCServices/com.apple.WebKit.Networking.xpc/com.apple.WebKit.Networking",
+        "startDate": "2026-12-07 21:54:27.471549+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "mobileactivationd",
+        "pid": 98,
+        "realAppName": "/usr/libexec/mobileactivationd",
+        "startDate": "2026-12-07 21:53:37.514186+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "diagnosticextensionsd",
+        "pid": 242,
+        "realAppName": "/usr/libexec/diagnosticextensionsd",
+        "startDate": "2026-12-07 21:59:14.740479+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "oscard",
+        "pid": 147,
+        "realAppName": "/usr/libexec/oscard",
+        "startDate": "2026-12-07 21:53:58.229570+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "MTLCompilerService",
+        "pid": 291,
+        "realAppName": "/System/Library/Frameworks/Metal.framework/XPCServices/MTLCompilerService.xpc/MTLCompilerService",
+        "startDate": "2026-12-07 22:16:24.128426+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "wirelessproxd",
+        "pid": 52,
+        "realAppName": "/usr/sbin/wirelessproxd",
+        "startDate": "2026-12-07 21:53:33.895236+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "MTLCompilerService",
+        "pid": 196,
+        "realAppName": "/System/Library/Frameworks/Metal.framework/XPCServices/MTLCompilerService.xpc/MTLCompilerService",
+        "startDate": "2026-12-07 21:54:28.169385+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "pkd",
+        "pid": 101,
+        "realAppName": "/usr/libexec/pkd",
+        "startDate": "2026-12-07 21:53:38.427962+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "siriknowledged",
+        "pid": 245,
+        "realAppName": "/usr/libexec/siriknowledged",
+        "startDate": "2026-12-07 21:59:22.690173+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "bookassetd",
+        "pid": 150,
+        "realAppName": "/System/Library/PrivateFrameworks/BookLibrary.framework/Support/bookassetd",
+        "startDate": "2026-12-07 21:53:58.532658+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "timed",
+        "pid": 55,
+        "realAppName": "/usr/libexec/timed",
+        "startDate": "2026-12-07 21:53:33.900328+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "ProtectedCloudKeySyncing",
+        "pid": 199,
+        "realAppName": "/System/Library/PrivateFrameworks/ProtectedCloudStorage.framework/Helpers/ProtectedCloudKeySyncing",
+        "startDate": "2026-12-07 21:54:39.962022+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "contextstored",
+        "pid": 104,
+        "realAppName": "/System/Library/PrivateFrameworks/CoreDuetContext.framework/Resources/contextstored",
+        "startDate": "2026-12-07 21:53:38.842726+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "contactsd",
+        "pid": 153,
+        "realAppName": "/System/Library/Frameworks/Contacts.framework/Support/contactsd",
+        "startDate": "2026-12-07 21:54:00.556388+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "imagent",
+        "pid": 58,
+        "realAppName": "/System/Library/PrivateFrameworks/IMCore.framework/imagent.app/imagent",
+        "startDate": "2026-12-07 21:53:33.904201+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "accountsd",
+        "pid": 107,
+        "realAppName": "/System/Library/Frameworks/Accounts.framework/accountsd",
+        "startDate": "2026-12-07 21:53:39.722768+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "BlueTool",
+        "pid": 156,
+        "realAppName": "/usr/sbin/BlueTool",
+        "startDate": "2026-12-07 21:54:01.440284+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "mobilewatchdog",
+        "pid": 61,
+        "realAppName": "/usr/libexec/mobilewatchdog",
+        "startDate": "2026-12-07 21:53:33.908067+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "ScreenshotService",
+        "pid": 205,
+        "realAppName": "/System/Library/PrivateFrameworks/ClassroomKit.framework/XPCServices/ScreenshotService.xpc/ScreenshotService",
+        "startDate": "2026-12-07 21:54:43.227222+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "geod",
+        "pid": 110,
+        "realAppName": "/System/Library/PrivateFrameworks/GeoServices.framework/geod",
+        "startDate": "2026-12-07 21:53:40.517645+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "UsageTrackingAgent",
+        "pid": 254,
+        "realAppName": "/System/Library/PrivateFrameworks/UsageTracking.framework/UsageTrackingAgent",
+        "startDate": "2026-12-07 22:02:44.573885+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "pipelined",
+        "pid": 159,
+        "realAppName": "/usr/libexec/pipelined",
+        "startDate": "2026-12-07 21:54:02.917186+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "com.apple.WebKit.Networking",
+        "pid": 303,
+        "realAppName": "/System/Library/Frameworks/WebKit.framework/XPCServices/com.apple.WebKit.Networking.xpc/com.apple.WebKit.Networking",
+        "startDate": "2026-12-07 22:27:37.628330+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "CommCenterMobileHelper",
+        "pid": 208,
+        "realAppName": "/System/Library/Frameworks/CoreTelephony.framework/Support/CommCenterMobileHelper",
+        "startDate": "2026-12-07 21:54:43.962272+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "MTLCompilerService",
+        "pid": 306,
+        "realAppName": "/System/Library/Frameworks/Metal.framework/XPCServices/MTLCompilerService.xpc/MTLCompilerService",
+        "startDate": "2026-12-07 22:27:38.497569+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "navd",
+        "pid": 67,
+        "realAppName": "/System/Library/PrivateFrameworks/MapsSupport.framework/navd",
+        "startDate": "2026-12-07 21:53:33.916501+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "online-auth-agent",
+        "pid": 211,
+        "realAppName": "/usr/libexec/online-auth-agent",
+        "startDate": "2026-12-07 21:54:44.435164+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "callservicesd",
+        "pid": 116,
+        "realAppName": "/System/Library/PrivateFrameworks/TelephonyUtilities.framework/callservicesd",
+        "startDate": "2026-12-07 21:53:41.134672+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "assistantd",
+        "pid": 21,
+        "realAppName": "/System/Library/PrivateFrameworks/AssistantServices.framework/assistantd",
+        "startDate": "2026-12-07 21:53:33.851742+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "tipsd",
+        "pid": 165,
+        "realAppName": "/usr/libexec/tipsd",
+        "startDate": "2026-12-07 21:54:09.429507+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "com.apple.accessibility.mediaaccessibilityd",
+        "pid": 309,
+        "realAppName": "/System/Library/Frameworks/MediaAccessibility.framework/XPCServices/com.apple.accessibility.mediaaccessibilityd.xpc/com.apple.accessibility.mediaaccessibilityd",
+        "startDate": "2026-12-07 22:28:23.696202+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "rapportd",
+        "pid": 70,
+        "realAppName": "/usr/libexec/rapportd",
+        "startDate": "2026-12-07 21:53:33.920066+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "siriactionsd",
+        "pid": 214,
+        "realAppName": "/System/Library/PrivateFrameworks/VoiceShortcuts.framework/siriactionsd",
+        "startDate": "2026-12-07 21:54:44.477948+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "medialibraryd",
+        "pid": 119,
+        "realAppName": "/System/Library/PrivateFrameworks/MusicLibrary.framework/Support/medialibraryd",
+        "startDate": "2026-12-07 21:53:41.495832+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "geocorrectiond",
+        "pid": 263,
+        "realAppName": "/System/Library/PrivateFrameworks/MapsSupport.framework/geocorrectiond",
+        "startDate": "2026-12-07 22:12:55.863187+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "coreauthd",
+        "pid": 24,
+        "realAppName": "/System/Library/Frameworks/LocalAuthentication.framework/Support/coreauthd",
+        "startDate": "2026-12-07 21:53:33.856642+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "remotemanagementd",
+        "pid": 168,
+        "realAppName": "/System/Library/PrivateFrameworks/RemoteManagement.framework/Daemons/remotemanagementd",
+        "startDate": "2026-12-07 21:54:10.278339+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "afcd",
+        "pid": 312,
+        "realAppName": "/usr/libexec/afcd",
+        "startDate": "2026-12-07 22:29:33.712739+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "TVRemoteConnectionService",
+        "pid": 217,
+        "realAppName": "/System/Library/PrivateFrameworks/TVRemoteCore.framework/Support/TVRemoteConnectionService",
+        "startDate": "2026-12-07 21:54:44.492194+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "rtcreportingd",
+        "pid": 122,
+        "realAppName": "/usr/libexec/rtcreportingd",
+        "startDate": "2026-12-07 21:53:42.962808+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "com.apple.quicklook.ThumbnailsAgent",
+        "pid": 266,
+        "realAppName": "/System/Library/PrivateFrameworks/QuickLookThumbnailing.framework/Support/com.apple.quicklook.ThumbnailsAgent",
+        "startDate": "2026-12-07 22:13:31.181356+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "coresymbolicationd",
+        "pid": 171,
+        "realAppName": "/System/Library/PrivateFrameworks/CoreSymbolication.framework/coresymbolicationd",
+        "startDate": "2026-12-07 21:54:10.593079+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "voicememod",
+        "pid": 315,
+        "realAppName": "/System/Library/PrivateFrameworks/VoiceMemos.framework/Support/voicememod",
+        "startDate": "2026-12-07 22:29:35.616227+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "cfprefsd",
+        "pid": 76,
+        "realAppName": "/usr/sbin/cfprefsd",
+        "startDate": "2026-12-07 21:53:34.112548+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "SafariBookmarksSyncAgent",
+        "pid": 220,
+        "realAppName": "/System/Library/CoreServices/SafariSupport.bundle/SafariBookmarksSyncAgent",
+        "startDate": "2026-12-07 21:54:47.836966+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "voiced",
+        "pid": 125,
+        "realAppName": "/System/Library/PrivateFrameworks/VoiceServices.framework/Support/voiced",
+        "startDate": "2026-12-07 21:53:43.086386+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "CacheDeleteAppContainerCaches",
+        "pid": 269,
+        "realAppName": "/System/Library/CoreServices/CacheDeleteAppContainerCaches",
+        "startDate": "2026-12-07 22:13:47.931507+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "configd",
+        "pid": 30,
+        "realAppName": "/usr/libexec/configd",
+        "startDate": "2026-12-07 21:53:33.864101+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "findmydeviced",
+        "pid": 174,
+        "realAppName": "/usr/libexec/findmydeviced",
+        "startDate": "2026-12-07 21:54:11.165046+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "lsd",
+        "pid": 79,
+        "realAppName": "/usr/libexec/lsd",
+        "startDate": "2026-12-07 21:53:35.187985+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "cloudphotod",
+        "pid": 223,
+        "realAppName": "/System/Library/PrivateFrameworks/CloudPhotoLibrary.framework/Support/cloudphotod",
+        "startDate": "2026-12-07 21:54:55.228536+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "useractivityd",
+        "pid": 128,
+        "realAppName": "/System/Library/PrivateFrameworks/UserActivity.framework/Agents/useractivityd",
+        "startDate": "2026-12-07 21:53:44.252185+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "powerd",
+        "pid": 33,
+        "realAppName": "/System/Library/CoreServices/powerd.bundle/powerd",
+        "startDate": "2026-12-07 21:53:33.867993+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "heartbeatd",
+        "pid": 177,
+        "realAppName": "/usr/libexec/heartbeatd",
+        "startDate": "2026-12-07 21:54:11.666882+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "dmd",
+        "pid": 82,
+        "realAppName": "/usr/libexec/dmd",
+        "startDate": "2026-12-07 21:53:35.287443+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "fileproviderd",
+        "pid": 226,
+        "realAppName": "/System/Library/Frameworks/FileProvider.framework/Support/fileproviderd",
+        "startDate": "2026-12-07 21:54:57.911075+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "softwareupdateservicesd",
+        "pid": 131,
+        "realAppName": "/System/Library/PrivateFrameworks/SoftwareUpdateServices.framework/Support/softwareupdateservicesd",
+        "startDate": "2026-12-07 21:53:47.977876+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "kbd",
+        "pid": 275,
+        "realAppName": "/System/Library/TextInput/kbd",
+        "startDate": "2026-12-07 22:13:56.127474+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "AssetCacheLocatorService",
+        "pid": 180,
+        "realAppName": "/System/Library/PrivateFrameworks/AssetCacheServices.framework/XPCServices/AssetCacheLocatorService.xpc/AssetCacheLocatorService",
+        "startDate": "2026-12-07 21:54:13.214522+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "com.apple.WebKit.Networking",
+        "pid": 324,
+        "realAppName": "/System/Library/Frameworks/WebKit.framework/XPCServices/com.apple.WebKit.Networking.xpc/com.apple.WebKit.Networking",
+        "startDate": "2026-12-07 22:34:34.909091+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "MobileGestaltHelper",
+        "pid": 85,
+        "realAppName": "/usr/libexec/MobileGestaltHelper",
+        "startDate": "2026-12-07 21:53:35.690120+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "duetexpertd",
+        "pid": 229,
+        "realAppName": "/usr/libexec/duetexpertd",
+        "startDate": "2026-12-07 21:55:11.434590+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "MTLCompilerService",
+        "pid": 327,
+        "realAppName": "/System/Library/Frameworks/Metal.framework/XPCServices/MTLCompilerService.xpc/MTLCompilerService",
+        "startDate": "2026-12-07 22:34:57.903663+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "mobileassetd",
+        "pid": 88,
+        "realAppName": "/usr/libexec/mobileassetd",
+        "startDate": "2026-12-07 21:53:35.941602+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "networkserviceproxy",
+        "pid": 137,
+        "realAppName": "/usr/libexec/networkserviceproxy",
+        "startDate": "2026-12-07 21:53:52.185908+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "mmaintenanced",
+        "pid": 281,
+        "realAppName": "/usr/libexec/mmaintenanced",
+        "startDate": "2026-12-07 22:15:49.694455+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "ReportMemoryException",
+        "pid": 330,
+        "realAppName": "/usr/libexec/ReportMemoryException",
+        "startDate": "2026-12-07 22:34:58.426599+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "profiled",
+        "pid": 91,
+        "realAppName": "/System/Library/PrivateFrameworks/ManagedConfiguration.framework/Support/profiled",
+        "startDate": "2026-12-07 21:53:36.383558+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "suggestd",
+        "pid": 140,
+        "realAppName": "/System/Library/PrivateFrameworks/CoreSuggestions.framework/suggestd",
+        "startDate": "2026-12-07 21:53:52.692044+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "softwareupdated",
+        "pid": 45,
+        "realAppName": "/System/Library/PrivateFrameworks/MobileSoftwareUpdate.framework/Support/softwareupdated",
+        "startDate": "2026-12-07 21:53:33.884961+00:00"
+    },
+    {
+        "isApplication": true,
+        "name": "SafariViewService",
+        "pid": 189,
+        "realAppName": "/Applications/SafariViewService.app/SafariViewService",
+        "startDate": "2026-12-07 21:54:26.604630+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "MTLCompilerService",
+        "pid": 94,
+        "realAppName": "/System/Library/Frameworks/Metal.framework/XPCServices/MTLCompilerService.xpc/MTLCompilerService",
+        "startDate": "2026-12-07 21:53:37.108013+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "fmfd",
+        "pid": 143,
+        "realAppName": "/usr/libexec/fmfd",
+        "startDate": "2026-12-07 21:53:55.960071+00:00"
+    },
+    {
+        "foregroundRunning": true,
+        "isApplication": false,
+        "name": "com.apple.WebKit.WebContent",
+        "pid": 192,
+        "realAppName": "/System/Library/Frameworks/WebKit.framework/XPCServices/com.apple.WebKit.WebContent.xpc/com.apple.WebKit.WebContent",
+        "startDate": "2026-12-07 21:54:27.465139+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "apsd",
+        "pid": 97,
+        "realAppName": "/System/Library/PrivateFrameworks/ApplePushService.framework/apsd",
+        "startDate": "2026-12-07 21:53:37.506882+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "com.apple.accessibility.AccessibilityUIServer",
+        "pid": 241,
+        "realAppName": "/System/Library/PrivateFrameworks/Accessibility.framework/Frameworks/AccessibilityUI.framework/XPCServices/com.apple.accessibility.AccessibilityUIServer.xpc/com.apple.accessibility.AccessibilityUIServer",
+        "startDate": "2026-12-07 21:58:39.591842+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "familycircled",
+        "pid": 146,
+        "realAppName": "/System/Library/PrivateFrameworks/FamilyCircle.framework/familycircled",
+        "startDate": "2026-12-07 21:53:57.900597+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "MTLCompilerService",
+        "pid": 290,
+        "realAppName": "/System/Library/Frameworks/Metal.framework/XPCServices/MTLCompilerService.xpc/MTLCompilerService",
+        "startDate": "2026-12-07 22:16:24.126520+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "askpermissiond",
+        "pid": 51,
+        "realAppName": "/System/Library/PrivateFrameworks/AskPermission.framework/askpermissiond",
+        "startDate": "2026-12-07 21:53:33.894339+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "MTLCompilerService",
+        "pid": 195,
+        "realAppName": "/System/Library/Frameworks/Metal.framework/XPCServices/MTLCompilerService.xpc/MTLCompilerService",
+        "startDate": "2026-12-07 21:54:28.166977+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "ctkd",
+        "pid": 100,
+        "realAppName": "/System/Library/PrivateFrameworks/CryptoTokenKit.framework/ctkd",
+        "startDate": "2026-12-07 21:53:38.384095+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "FMIPClientXPCService",
+        "pid": 244,
+        "realAppName": "/System/Library/PrivateFrameworks/FMClient.framework/XPCServices/FMIPClientXPCService.xpc/FMIPClientXPCService",
+        "startDate": "2026-12-07 21:59:22.096484+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "appstored",
+        "pid": 149,
+        "realAppName": "/System/Library/PrivateFrameworks/AppStoreDaemon.framework/Support/appstored",
+        "startDate": "2026-12-07 21:53:58.395082+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "sharingd",
+        "pid": 54,
+        "realAppName": "/usr/libexec/sharingd",
+        "startDate": "2026-12-07 21:53:33.898367+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "com.apple.MobileSoftwareUpdate.CleanupPreparePathService",
+        "pid": 198,
+        "realAppName": "/System/Library/PrivateFrameworks/MobileSoftwareUpdate.framework/XPCServices/com.apple.MobileSoftwareUpdate.CleanupPreparePathService.xpc/com.apple.MobileSoftwareUpdate.CleanupPreparePathService",
+        "startDate": "2026-12-07 21:54:37.215293+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "cloudd",
+        "pid": 103,
+        "realAppName": "/System/Library/PrivateFrameworks/CloudKitDaemon.framework/Support/cloudd",
+        "startDate": "2026-12-07 21:53:38.720850+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "com.apple.StreamingUnzipService",
+        "pid": 152,
+        "realAppName": "/System/Library/PrivateFrameworks/StreamingZip.framework/XPCServices/com.apple.StreamingUnzipService.xpc/com.apple.StreamingUnzipService",
+        "startDate": "2026-12-07 21:54:00.428637+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "containermanagerd",
+        "pid": 57,
+        "realAppName": "/System/Library/PrivateFrameworks/MobileContainerManager.framework/Support/containermanagerd",
+        "startDate": "2026-12-07 21:53:33.903311+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "biometrickitd",
+        "pid": 106,
+        "realAppName": "/usr/libexec/biometrickitd",
+        "startDate": "2026-12-07 21:53:39.490924+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "cloudpaird",
+        "pid": 60,
+        "realAppName": "/usr/libexec/cloudpaird",
+        "startDate": "2026-12-07 21:53:33.907244+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "IDSRemoteURLConnectionAgent",
+        "pid": 204,
+        "realAppName": "/System/Library/PrivateFrameworks/IDSFoundation.framework/IDSRemoteURLConnectionAgent.app/IDSRemoteURLConnectionAgent",
+        "startDate": "2026-12-07 21:54:41.761761+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "misagent",
+        "pid": 109,
+        "realAppName": "/usr/libexec/misagent",
+        "startDate": "2026-12-07 21:53:40.406610+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "BTLEServer",
+        "pid": 253,
+        "realAppName": "/usr/sbin/BTLEServer",
+        "startDate": "2026-12-07 22:02:39.721081+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "com.apple.WebKit.WebContent",
+        "pid": 302,
+        "realAppName": "/System/Library/Frameworks/WebKit.framework/XPCServices/com.apple.WebKit.WebContent.xpc/com.apple.WebKit.WebContent",
+        "startDate": "2026-12-07 22:27:37.622874+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "MobileStorageMounter",
+        "pid": 112,
+        "realAppName": "/usr/libexec/MobileStorageMounter",
+        "startDate": "2026-12-07 21:53:40.577907+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "installcoordinationd",
+        "pid": 161,
+        "realAppName": "/System/Library/PrivateFrameworks/InstallCoordination.framework/Support/installcoordinationd",
+        "startDate": "2026-12-07 21:54:05.181298+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "MTLCompilerService",
+        "pid": 305,
+        "realAppName": "/System/Library/Frameworks/Metal.framework/XPCServices/MTLCompilerService.xpc/MTLCompilerService",
+        "startDate": "2026-12-07 22:27:38.495278+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "cdpd",
+        "pid": 210,
+        "realAppName": "/System/Library/PrivateFrameworks/CoreCDP.framework/cdpd",
+        "startDate": "2026-12-07 21:54:44.329612+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "symptomsd",
+        "pid": 115,
+        "realAppName": "/usr/libexec/symptomsd",
+        "startDate": "2026-12-07 21:53:41.117666+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "UserEventAgent",
+        "pid": 20,
+        "realAppName": "/usr/libexec/UserEventAgent",
+        "startDate": "2026-12-07 21:53:33.850727+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "fairplayd.A2",
+        "pid": 69,
+        "realAppName": "/usr/sbin/fairplayd.A2",
+        "startDate": "2026-12-07 21:53:33.919131+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "itunescloudd",
+        "pid": 213,
+        "realAppName": "/System/Library/PrivateFrameworks/HomeSharing.framework/Support/itunescloudd",
+        "startDate": "2026-12-07 21:54:44.471684+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "adid",
+        "pid": 118,
+        "realAppName": "/usr/libexec/adid",
+        "startDate": "2026-12-07 21:53:41.371269+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "mediaserverd",
+        "pid": 23,
+        "realAppName": "/usr/sbin/mediaserverd",
+        "startDate": "2026-12-07 21:53:33.854766+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "adprivacyd",
+        "pid": 167,
+        "realAppName": "/usr/libexec/adprivacyd",
+        "startDate": "2026-12-07 21:54:10.179845+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "ptpd",
+        "pid": 311,
+        "realAppName": "/usr/libexec/ptpd",
+        "startDate": "2026-12-07 22:29:33.310807+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "bluetoothd",
+        "pid": 72,
+        "realAppName": "/usr/sbin/bluetoothd",
+        "startDate": "2026-12-07 21:53:33.922633+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "assetsd",
+        "pid": 216,
+        "realAppName": "/System/Library/Frameworks/AssetsLibrary.framework/Support/assetsd",
+        "startDate": "2026-12-07 21:54:44.486261+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "calaccessd",
+        "pid": 121,
+        "realAppName": "/System/Library/PrivateFrameworks/CalendarDaemon.framework/Support/calaccessd",
+        "startDate": "2026-12-07 21:53:42.421995+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "coreidvd",
+        "pid": 265,
+        "realAppName": "/usr/libexec/coreidvd",
+        "startDate": "2026-12-07 22:13:14.590027+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "studentd",
+        "pid": 26,
+        "realAppName": "/usr/libexec/studentd",
+        "startDate": "2026-12-07 21:53:33.859169+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "mobile_installation_proxy",
+        "pid": 314,
+        "realAppName": "/usr/libexec/mobile_installation_proxy",
+        "startDate": "2026-12-07 22:29:34.132998+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "notifyd",
+        "pid": 75,
+        "realAppName": "/usr/sbin/notifyd",
+        "startDate": "2026-12-07 21:53:34.021650+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "splashboardd",
+        "pid": 219,
+        "realAppName": "/usr/libexec/splashboardd",
+        "startDate": "2026-12-07 21:54:45.655016+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "lsdiconservice",
+        "pid": 124,
+        "realAppName": "/System/Library/Frameworks/CoreServices.framework/XPCServices/lsdiconservice.xpc/lsdiconservice",
+        "startDate": "2026-12-07 21:53:43.060496+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "CacheDeleteDaily",
+        "pid": 268,
+        "realAppName": "/System/Library/CoreServices/CacheDeleteDaily",
+        "startDate": "2026-12-07 22:13:47.923240+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "misd",
+        "pid": 29,
+        "realAppName": "/usr/libexec/misd",
+        "startDate": "2026-12-07 21:53:33.862595+00:00"
+    },
+    {
+        "isApplication": true,
+        "name": "EscrowSecurityAlert",
+        "pid": 173,
+        "realAppName": "/System/Library/CoreServices/EscrowSecurityAlert.app/EscrowSecurityAlert",
+        "startDate": "2026-12-07 21:54:11.153519+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "distnoted",
+        "pid": 78,
+        "realAppName": "/usr/sbin/distnoted",
+        "startDate": "2026-12-07 21:53:35.118496+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "passd",
+        "pid": 127,
+        "realAppName": "/System/Library/PrivateFrameworks/PassKitCore.framework/passd",
+        "startDate": "2026-12-07 21:53:43.394006+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "pasted",
+        "pid": 271,
+        "realAppName": "/System/Library/PrivateFrameworks/Pasteboard.framework/Support/pasted",
+        "startDate": "2026-12-07 22:13:47.939782+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "wifivelocityd",
+        "pid": 32,
+        "realAppName": "/usr/libexec/wifivelocityd",
+        "startDate": "2026-12-07 21:53:33.867099+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "fmflocatord",
+        "pid": 176,
+        "realAppName": "/usr/libexec/fmflocatord",
+        "startDate": "2026-12-07 21:54:11.576465+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "awdd",
+        "pid": 81,
+        "realAppName": "/System/Library/PrivateFrameworks/WirelessDiagnostics.framework/Support/awdd",
+        "startDate": "2026-12-07 21:53:35.269339+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "filecoordinationd",
+        "pid": 225,
+        "realAppName": "/usr/sbin/filecoordinationd",
+        "startDate": "2026-12-07 21:54:57.650851+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "dasd",
+        "pid": 130,
+        "realAppName": "/usr/libexec/dasd",
+        "startDate": "2026-12-07 21:53:46.917802+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "sysdiagnose",
+        "pid": 274,
+        "realAppName": "/usr/bin/sysdiagnose",
+        "startDate": "2026-12-07 22:13:47.952024+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "WirelessRadioManagerd",
+        "pid": 35,
+        "realAppName": "/usr/sbin/WirelessRadioManagerd",
+        "startDate": "2026-12-07 21:53:33.871036+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "notification_proxy",
+        "pid": 179,
+        "realAppName": "/usr/libexec/notification_proxy",
+        "startDate": "2026-12-07 21:54:12.182246+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "nehelper",
+        "pid": 84,
+        "realAppName": "/usr/libexec/nehelper",
+        "startDate": "2026-12-07 21:53:35.687590+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "com.apple.CloudDocs.MobileDocumentsFileProvider",
+        "pid": 228,
+        "realAppName": "/System/Library/PrivateFrameworks/CloudDocs.framework/PlugIns/com.apple.CloudDocs.MobileDocumentsFileProvider.appex/com.apple.CloudDocs.MobileDocumentsFileProvider",
+        "startDate": "2026-12-07 21:54:59.234248+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "deleted",
+        "pid": 133,
+        "realAppName": "/System/Library/PrivateFrameworks/CacheDelete.framework/deleted",
+        "startDate": "2026-12-07 21:53:48.608804+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "MobileBackupCacheDeleteService",
+        "pid": 277,
+        "realAppName": "/System/Library/PrivateFrameworks/MobileBackup.framework/MobileBackupCacheDeleteService",
+        "startDate": "2026-12-07 22:13:56.164749+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "familynotificationd",
+        "pid": 38,
+        "realAppName": "/System/Library/PrivateFrameworks/FamilyNotification.framework/familynotificationd",
+        "startDate": "2026-12-07 21:53:33.875694+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "parsecd",
+        "pid": 182,
+        "realAppName": "/System/Library/PrivateFrameworks/CoreParsec.framework/parsecd",
+        "startDate": "2026-12-07 21:54:18.914388+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "MTLCompilerService",
+        "pid": 326,
+        "realAppName": "/System/Library/Frameworks/Metal.framework/XPCServices/MTLCompilerService.xpc/MTLCompilerService",
+        "startDate": "2026-12-07 22:34:57.902171+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "securityd",
+        "pid": 87,
+        "realAppName": "/usr/libexec/securityd",
+        "startDate": "2026-12-07 21:53:35.934652+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "logd",
+        "pid": 41,
+        "realAppName": "/usr/libexec/logd",
+        "startDate": "2026-12-07 21:53:33.879644+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "MTLCompilerService",
+        "pid": 185,
+        "realAppName": "/System/Library/Frameworks/Metal.framework/XPCServices/MTLCompilerService.xpc/MTLCompilerService",
+        "startDate": "2026-12-07 21:54:21.101214+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "ReportCrash",
+        "pid": 329,
+        "realAppName": "/System/Library/CoreServices/ReportCrash",
+        "startDate": "2026-12-07 22:34:58.238420+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "pfd",
+        "pid": 90,
+        "realAppName": "/usr/libexec/pfd",
+        "startDate": "2026-12-07 21:53:36.096059+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "akd",
+        "pid": 139,
+        "realAppName": "/System/Library/PrivateFrameworks/AuthKit.framework/akd",
+        "startDate": "2026-12-07 21:53:52.522007+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "mobiletimerd",
+        "pid": 44,
+        "realAppName": "/System/Library/PrivateFrameworks/MobileTimer.framework/Executables/mobiletimerd",
+        "startDate": "2026-12-07 21:53:33.884032+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "MTLCompilerService",
+        "pid": 93,
+        "realAppName": "/System/Library/Frameworks/Metal.framework/XPCServices/MTLCompilerService.xpc/MTLCompilerService",
+        "startDate": "2026-12-07 21:53:37.105573+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "com.apple.CallKit.CallDirectoryMaintenance",
+        "pid": 142,
+        "realAppName": "/System/Library/Frameworks/CallKit.framework/XPCServices/com.apple.CallKit.CallDirectoryMaintenance.xpc/com.apple.CallKit.CallDirectoryMaintenance",
+        "startDate": "2026-12-07 21:53:54.901050+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "identityservicesd",
+        "pid": 47,
+        "realAppName": "/System/Library/PrivateFrameworks/IDS.framework/identityservicesd.app/identityservicesd",
+        "startDate": "2026-12-07 21:53:33.887940+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "MTLCompilerService",
+        "pid": 191,
+        "realAppName": "/System/Library/Frameworks/Metal.framework/XPCServices/MTLCompilerService.xpc/MTLCompilerService",
+        "startDate": "2026-12-07 21:54:27.315540+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "mDNSResponder",
+        "pid": 96,
+        "realAppName": "/usr/sbin/mDNSResponder",
+        "startDate": "2026-12-07 21:53:37.436606+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "assistant_service",
+        "pid": 240,
+        "realAppName": "/System/Library/PrivateFrameworks/AssistantServices.framework/assistant_service",
+        "startDate": "2026-12-07 21:58:32.772832+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "launchd",
+        "pid": 1,
+        "realAppName": "/sbin/launchd",
+        "startDate": "2026-12-07 21:53:29.293021+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "nsurlstoraged",
+        "pid": 145,
+        "realAppName": "/usr/libexec/nsurlstoraged",
+        "startDate": "2026-12-07 21:53:57.081326+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "LocalStorageFileProvider",
+        "pid": 289,
+        "realAppName": "/System/Library/Frameworks/FileProvider.framework/PlugIns/LocalStorageFileProvider.appex/LocalStorageFileProvider",
+        "startDate": "2026-12-07 22:16:21.912549+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "com.apple.Safari.SafeBrowsing.Service",
+        "pid": 194,
+        "realAppName": "/System/Library/PrivateFrameworks/SafariSafeBrowsing.framework/com.apple.Safari.SafeBrowsing.Service",
+        "startDate": "2026-12-07 21:54:28.145165+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "trustd",
+        "pid": 99,
+        "realAppName": "/usr/libexec/trustd",
+        "startDate": "2026-12-07 21:53:37.629657+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "devicecheckd",
+        "pid": 243,
+        "realAppName": "/System/Library/PrivateFrameworks/DeviceCheckInternal.framework/devicecheckd",
+        "startDate": "2026-12-07 21:59:21.440916+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "itunesstored",
+        "pid": 148,
+        "realAppName": "/System/Library/PrivateFrameworks/iTunesStore.framework/Support/itunesstored",
+        "startDate": "2026-12-07 21:53:58.349740+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "backboardd",
+        "pid": 53,
+        "realAppName": "/usr/libexec/backboardd",
+        "startDate": "2026-12-07 21:53:33.897401+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "com.apple.MobileInstallationHelperService",
+        "pid": 197,
+        "realAppName": "/System/Library/PrivateFrameworks/MobileInstallation.framework/XPCServices/com.apple.MobileInstallationHelperService.xpc/com.apple.MobileInstallationHelperService",
+        "startDate": "2026-12-07 21:54:36.499601+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "ContextService",
+        "pid": 102,
+        "realAppName": "/System/Library/PrivateFrameworks/ContextKit.framework/XPCServices/ContextService.xpc/ContextService",
+        "startDate": "2026-12-07 21:53:38.700320+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "com.apple.sbd",
+        "pid": 246,
+        "realAppName": "/System/Library/PrivateFrameworks/CloudServices.framework/XPCServices/com.apple.sbd.xpc/com.apple.sbd",
+        "startDate": "2026-12-07 22:00:04.982917+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "IMDPersistenceAgent",
+        "pid": 151,
+        "realAppName": "/System/Library/PrivateFrameworks/IMDPersistence.framework/XPCServices/IMDPersistenceAgent.xpc/IMDPersistenceAgent",
+        "startDate": "2026-12-07 21:53:59.293760+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "locationd",
+        "pid": 56,
+        "realAppName": "/usr/libexec/locationd",
+        "startDate": "2026-12-07 21:53:33.901257+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "followupd",
+        "pid": 154,
+        "realAppName": "/System/Library/PrivateFrameworks/CoreFollowUp.framework/followupd",
+        "startDate": "2026-12-07 21:54:00.775694+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "assertiond",
+        "pid": 59,
+        "realAppName": "/usr/libexec/assertiond",
+        "startDate": "2026-12-07 21:53:33.905868+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "setoken",
+        "pid": 108,
+        "realAppName": "/System/Library/PrivateFrameworks/CryptoTokenKit.framework/PlugIns/setoken.appex/setoken",
+        "startDate": "2026-12-07 21:53:39.790970+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "captiveagent",
+        "pid": 157,
+        "realAppName": "/usr/libexec/captiveagent",
+        "startDate": "2026-12-07 21:54:02.428982+00:00"
+    },
+    {
+        "isApplication": true,
+        "name": "MobileSafari",
+        "pid": 301,
+        "realAppName": "/Applications/MobileSafari.app/MobileSafari",
+        "startDate": "2026-12-07 22:27:36.639805+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "lockdownd",
+        "pid": 62,
+        "realAppName": "/usr/libexec/lockdownd",
+        "startDate": "2026-12-07 21:53:33.909782+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "analyticsd",
+        "pid": 111,
+        "realAppName": "/System/Library/PrivateFrameworks/CoreAnalytics.framework/Support/analyticsd",
+        "startDate": "2026-12-07 21:53:40.525729+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "SafariCloudHistoryPushAgent",
+        "pid": 304,
+        "realAppName": "/usr/libexec/SafariCloudHistoryPushAgent",
+        "startDate": "2026-12-07 22:27:38.309646+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "AppleCredentialManagerDaemon",
+        "pid": 65,
+        "realAppName": "/System/Library/PrivateFrameworks/AppleCredentialManager.framework/AppleCredentialManagerDaemon",
+        "startDate": "2026-12-07 21:53:33.913467+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "tailspind",
+        "pid": 209,
+        "realAppName": "/usr/libexec/tailspind",
+        "startDate": "2026-12-07 21:54:43.970540+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "ndoagent",
+        "pid": 258,
+        "realAppName": "/System/Library/PrivateFrameworks/NewDeviceOutreach.framework/ndoagent",
+        "startDate": "2026-12-07 22:12:30.525113+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "syslogd",
+        "pid": 19,
+        "realAppName": "/usr/sbin/syslogd",
+        "startDate": "2026-12-07 21:53:33.847510+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "CMFSyncAgent",
+        "pid": 163,
+        "realAppName": "/System/Library/PrivateFrameworks/CommunicationsFilter.framework/CMFSyncAgent",
+        "startDate": "2026-12-07 21:54:08.473918+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "com.apple.WebKit.WebContent",
+        "pid": 307,
+        "realAppName": "/System/Library/Frameworks/WebKit.framework/XPCServices/com.apple.WebKit.WebContent.xpc/com.apple.WebKit.WebContent",
+        "startDate": "2026-12-07 22:27:38.881506+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "budd",
+        "pid": 68,
+        "realAppName": "/System/Library/PrivateFrameworks/SetupAssistant.framework/budd",
+        "startDate": "2026-12-07 21:53:33.917330+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "bird",
+        "pid": 212,
+        "realAppName": "/System/Library/PrivateFrameworks/CloudDocsDaemon.framework/bird",
+        "startDate": "2026-12-07 21:54:44.445739+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "fseventsd",
+        "pid": 22,
+        "realAppName": "/usr/libexec/fseventsd",
+        "startDate": "2026-12-07 21:53:33.853697+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "aggregated",
+        "pid": 166,
+        "realAppName": "/System/Library/PrivateFrameworks/AggregateDictionary.framework/Support/aggregated",
+        "startDate": "2026-12-07 21:54:09.708171+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "videosubscriptionsd",
+        "pid": 215,
+        "realAppName": "/usr/libexec/videosubscriptionsd",
+        "startDate": "2026-12-07 21:54:44.481453+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "mediaremoted",
+        "pid": 25,
+        "realAppName": "/System/Library/PrivateFrameworks/MediaRemote.framework/Support/mediaremoted",
+        "startDate": "2026-12-07 21:53:33.857444+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "mobile_assertion_agent",
+        "pid": 313,
+        "realAppName": "/usr/libexec/mobile_assertion_agent",
+        "startDate": "2026-12-07 22:29:33.842040+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "CommCenter",
+        "pid": 74,
+        "realAppName": "/System/Library/Frameworks/CoreTelephony.framework/Support/CommCenter",
+        "startDate": "2026-12-07 21:53:33.925151+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "swcd",
+        "pid": 218,
+        "realAppName": "/usr/libexec/swcd",
+        "startDate": "2026-12-07 21:54:44.495749+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "silhouette",
+        "pid": 267,
+        "realAppName": "/usr/libexec/silhouette",
+        "startDate": "2026-12-07 22:13:47.593808+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "routined",
+        "pid": 28,
+        "realAppName": "/usr/libexec/routined",
+        "startDate": "2026-12-07 21:53:33.861752+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "ind",
+        "pid": 172,
+        "realAppName": "/System/Library/PrivateFrameworks/iCloudNotification.framework/ind",
+        "startDate": "2026-12-07 21:54:10.866336+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "nfcd",
+        "pid": 77,
+        "realAppName": "/usr/libexec/nfcd",
+        "startDate": "2026-12-07 21:53:34.939794+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "progressd",
+        "pid": 221,
+        "realAppName": "/System/Library/Frameworks/ClassKit.framework/progressd",
+        "startDate": "2026-12-07 21:54:48.795100+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "replayd",
+        "pid": 270,
+        "realAppName": "/usr/libexec/replayd",
+        "startDate": "2026-12-07 22:13:47.937407+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "healthd",
+        "pid": 31,
+        "realAppName": "/System/Library/Frameworks/HealthKit.framework/healthd",
+        "startDate": "2026-12-07 21:53:33.865024+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "webinspectord",
+        "pid": 319,
+        "realAppName": "/usr/libexec/webinspectord",
+        "startDate": "2026-12-07 22:29:40.937037+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "tccd",
+        "pid": 80,
+        "realAppName": "/System/Library/PrivateFrameworks/TCC.framework/tccd",
+        "startDate": "2026-12-07 21:53:35.228381+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "mDNSResponderHelper",
+        "pid": 129,
+        "realAppName": "/usr/sbin/mDNSResponderHelper",
+        "startDate": "2026-12-07 21:53:44.817204+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "revisiond",
+        "pid": 273,
+        "realAppName": "/System/Library/PrivateFrameworks/GenerationalStorage.framework/revisiond",
+        "startDate": "2026-12-07 22:13:47.949512+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "atc",
+        "pid": 34,
+        "realAppName": "/usr/libexec/atc",
+        "startDate": "2026-12-07 21:53:33.870056+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "mobile_storage_proxy",
+        "pid": 178,
+        "realAppName": "/usr/libexec/mobile_storage_proxy",
+        "startDate": "2026-12-07 21:54:11.917786+00:00"
+    },
+    {
+        "foregroundRunning": true,
+        "isApplication": true,
+        "name": "Web",
+        "pid": 322,
+        "realAppName": "/Applications/Web.app/Web",
+        "startDate": "2026-12-07 22:34:34.035398+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "aslmanager",
+        "pid": 83,
+        "realAppName": "/usr/sbin/aslmanager",
+        "startDate": "2026-12-07 21:53:35.513094+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "ContainerMetadataExtractor",
+        "pid": 227,
+        "realAppName": "/System/Library/PrivateFrameworks/CloudDocsDaemon.framework/XPCServices/ContainerMetadataExtractor.xpc/ContainerMetadataExtractor",
+        "startDate": "2026-12-07 21:54:58.461169+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "coreduetd",
+        "pid": 132,
+        "realAppName": "/usr/libexec/coreduetd",
+        "startDate": "2026-12-07 21:53:48.228810+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "webbookmarksd",
+        "pid": 276,
+        "realAppName": "/usr/libexec/webbookmarksd",
+        "startDate": "2026-12-07 22:13:56.145778+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "keybagd",
+        "pid": 37,
+        "realAppName": "/usr/libexec/keybagd",
+        "startDate": "2026-12-07 21:53:33.873682+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "homed",
+        "pid": 86,
+        "realAppName": "/System/Library/PrivateFrameworks/HomeKitDaemon.framework/Support/homed",
+        "startDate": "2026-12-07 21:53:35.792638+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "AGXCompilerService",
+        "pid": 135,
+        "realAppName": "/System/Library/PrivateFrameworks/AGXCompilerConnection.framework/XPCServices/AGXCompilerService.xpc/AGXCompilerService",
+        "startDate": "2026-12-07 21:53:51.830975+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "wifid",
+        "pid": 40,
+        "realAppName": "/usr/sbin/wifid",
+        "startDate": "2026-12-07 21:53:33.878213+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "MTLCompilerService",
+        "pid": 184,
+        "realAppName": "/System/Library/Frameworks/Metal.framework/XPCServices/MTLCompilerService.xpc/MTLCompilerService",
+        "startDate": "2026-12-07 21:54:21.079604+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "com.apple.dt.DTScreenshotService",
+        "pid": 328,
+        "realAppName": "/Developer/Library/PrivateFrameworks/DVTInstrumentsFoundation.framework/XPCServices/com.apple.dt.DTScreenshotService.xpc/com.apple.dt.DTScreenshotService",
+        "startDate": "2026-12-07 22:34:58.042537+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "nsurlsessiond",
+        "pid": 89,
+        "realAppName": "/usr/libexec/nsurlsessiond",
+        "startDate": "2026-12-07 21:53:36.023755+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "searchd",
+        "pid": 138,
+        "realAppName": "/System/Library/PrivateFrameworks/Search.framework/searchd",
+        "startDate": "2026-12-07 21:53:52.205781+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "dprivacyd",
+        "pid": 282,
+        "realAppName": "/usr/libexec/dprivacyd",
+        "startDate": "2026-12-07 22:15:50.231680+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "installd",
+        "pid": 43,
+        "realAppName": "/usr/libexec/installd",
+        "startDate": "2026-12-07 21:53:33.882298+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "absd",
+        "pid": 187,
+        "realAppName": "/usr/sbin/absd",
+        "startDate": "2026-12-07 21:54:21.792792+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "OTATaskingAgent",
+        "pid": 92,
+        "realAppName": "/usr/libexec/OTATaskingAgent",
+        "startDate": "2026-12-07 21:53:36.542271+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "accessoryd",
+        "pid": 141,
+        "realAppName": "/System/Library/PrivateFrameworks/CoreAccessories.framework/Support/accessoryd",
+        "startDate": "2026-12-07 21:53:52.694775+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "com.apple.siri.ClientFlow.ClientScripter",
+        "pid": 285,
+        "realAppName": "/System/Library/PrivateFrameworks/AssistantServices.framework/XPCServices/com.apple.siri.ClientFlow.ClientScripter.xpc/com.apple.siri.ClientFlow.ClientScripter",
+        "startDate": "2026-12-07 22:16:06.120487+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "seld",
+        "pid": 46,
+        "realAppName": "/usr/libexec/seld",
+        "startDate": "2026-12-07 21:53:33.887001+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "MTLCompilerService",
+        "pid": 190,
+        "realAppName": "/System/Library/Frameworks/Metal.framework/XPCServices/MTLCompilerService.xpc/MTLCompilerService",
+        "startDate": "2026-12-07 21:54:27.312995+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "AGXCompilerService",
+        "pid": 95,
+        "realAppName": "/System/Library/PrivateFrameworks/AGXCompilerConnection.framework/XPCServices/AGXCompilerService.xpc/AGXCompilerService",
+        "startDate": "2026-12-07 21:53:37.409947+00:00"
+    },
+    {
+        "isApplication": false,
+        "name": "Mach Kernel",
+        "pid": 0,
+        "realAppName": "mach_kernel"
+    }
+]

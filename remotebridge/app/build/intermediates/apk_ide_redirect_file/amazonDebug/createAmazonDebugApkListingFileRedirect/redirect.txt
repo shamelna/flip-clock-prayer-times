@@ -1,0 +1,2 @@
+#- File Locator -
+listingFile=../../../../outputs/apk/amazon/debug/output-metadata.json

@@ -1,0 +1,26 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.keyproxy.app-mergeNetflixDebugResources-2:/values/values.xml",
+            "map": [
+                {
+                    "source": "D:\\Windsurf-Data\\Clock\\keyproxy\\app\\build\\generated\\res\\resValues\\netflix\\debug\\values\\gradleResValues.xml",
+                    "from": {
+                        "startLines": "6",
+                        "startColumns": "4",
+                        "startOffsets": "167",
+                        "endColumns": "65",
+                        "endOffsets": "228"
+                    },
+                    "to": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "65",
+                        "endOffsets": "116"
+                    }
+                }
+            ]
+        }
+    ]
+}

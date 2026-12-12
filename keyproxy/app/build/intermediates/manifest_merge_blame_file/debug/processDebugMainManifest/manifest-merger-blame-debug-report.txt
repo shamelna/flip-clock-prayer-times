@@ -1,0 +1,75 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.keyproxy.remotebutton"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="35" />
+10
+11    <queries>
+11-->D:\Windsurf-Data\Clock\keyproxy\app\src\main\AndroidManifest.xml:4:5-10:15
+12        <package android:name="com.google.android.youtube.tv" />
+12-->D:\Windsurf-Data\Clock\keyproxy\app\src\main\AndroidManifest.xml:5:9-64
+12-->D:\Windsurf-Data\Clock\keyproxy\app\src\main\AndroidManifest.xml:5:18-62
+13        <package android:name="com.shadeed.shafaktv" />
+13-->D:\Windsurf-Data\Clock\keyproxy\app\src\main\AndroidManifest.xml:6:9-55
+13-->D:\Windsurf-Data\Clock\keyproxy\app\src\main\AndroidManifest.xml:6:18-53
+14
+15        <intent>
+15-->D:\Windsurf-Data\Clock\keyproxy\app\src\main\AndroidManifest.xml:7:9-9:18
+16            <action android:name="com.mitv.gallery.action.SHOW_SCREENSAVER" />
+16-->D:\Windsurf-Data\Clock\keyproxy\app\src\main\AndroidManifest.xml:8:13-78
+16-->D:\Windsurf-Data\Clock\keyproxy\app\src\main\AndroidManifest.xml:8:21-76
+17        </intent>
+18    </queries>
+19
+20    <application
+20-->D:\Windsurf-Data\Clock\keyproxy\app\src\main\AndroidManifest.xml:12:5-35:19
+21        android:allowBackup="false"
+21-->D:\Windsurf-Data\Clock\keyproxy\app\src\main\AndroidManifest.xml:14:9-36
+22        android:debuggable="true"
+23        android:extractNativeLibs="false"
+24        android:label="Remote Remap" >
+24-->D:\Windsurf-Data\Clock\keyproxy\app\src\main\AndroidManifest.xml:13:9-37
+25        <activity
+25-->D:\Windsurf-Data\Clock\keyproxy\app\src\main\AndroidManifest.xml:16:9-26:20
+26            android:name="com.keyproxy.remotebutton.MainActivity"
+26-->D:\Windsurf-Data\Clock\keyproxy\app\src\main\AndroidManifest.xml:17:13-41
+27            android:excludeFromRecents="true"
+27-->D:\Windsurf-Data\Clock\keyproxy\app\src\main\AndroidManifest.xml:21:13-46
+28            android:exported="true"
+28-->D:\Windsurf-Data\Clock\keyproxy\app\src\main\AndroidManifest.xml:18:13-36
+29            android:noHistory="true"
+29-->D:\Windsurf-Data\Clock\keyproxy\app\src\main\AndroidManifest.xml:20:13-37
+30            android:theme="@android:style/Theme.NoDisplay" >
+30-->D:\Windsurf-Data\Clock\keyproxy\app\src\main\AndroidManifest.xml:19:13-59
+31            <intent-filter>
+31-->D:\Windsurf-Data\Clock\keyproxy\app\src\main\AndroidManifest.xml:22:13-25:29
+32                <action android:name="android.intent.action.MAIN" />
+32-->D:\Windsurf-Data\Clock\keyproxy\app\src\main\AndroidManifest.xml:23:17-68
+32-->D:\Windsurf-Data\Clock\keyproxy\app\src\main\AndroidManifest.xml:23:25-66
+33
+34                <category android:name="android.intent.category.LAUNCHER" />
+34-->D:\Windsurf-Data\Clock\keyproxy\app\src\main\AndroidManifest.xml:24:17-76
+34-->D:\Windsurf-Data\Clock\keyproxy\app\src\main\AndroidManifest.xml:24:27-74
+35            </intent-filter>
+36        </activity>
+37
+38        <receiver
+38-->D:\Windsurf-Data\Clock\keyproxy\app\src\main\AndroidManifest.xml:28:9-34:20
+39            android:name="com.keyproxy.remotebutton.RemapReceiver"
+39-->D:\Windsurf-Data\Clock\keyproxy\app\src\main\AndroidManifest.xml:29:13-42
+40            android:exported="true" >
+40-->D:\Windsurf-Data\Clock\keyproxy\app\src\main\AndroidManifest.xml:30:13-36
+41            <intent-filter>
+41-->D:\Windsurf-Data\Clock\keyproxy\app\src\main\AndroidManifest.xml:31:13-33:29
+42                <action android:name="android.intent.action.GLOBAL_BUTTON" />
+42-->D:\Windsurf-Data\Clock\keyproxy\app\src\main\AndroidManifest.xml:32:17-77
+42-->D:\Windsurf-Data\Clock\keyproxy\app\src\main\AndroidManifest.xml:32:25-75
+43            </intent-filter>
+44        </receiver>
+45    </application>
+46
+47</manifest>

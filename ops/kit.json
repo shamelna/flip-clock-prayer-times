@@ -1,0 +1,30 @@
+{
+ "label": "Kit — audience",
+ "updated": "2026-12-12 17:33",
+ "items": [
+  {
+   "name": "Subscribers",
+   "value": 9899
+  },
+  {
+   "name": "The system that surfaces p",
+   "value": "24.9% opens / 9951",
+   "pct": 24.9
+  },
+  {
+   "name": "Your weekly Lean podcast d",
+   "value": "28.6% opens / 7",
+   "pct": 28.6
+  },
+  {
+   "name": "Your biweekly Lean podcast",
+   "value": "37.5% opens / 8",
+   "pct": 37.5
+  },
+  {
+   "name": "A new way to walk the lean",
+   "value": "37.9% opens / 9974",
+   "pct": 37.9
+  }
+ ]
+}

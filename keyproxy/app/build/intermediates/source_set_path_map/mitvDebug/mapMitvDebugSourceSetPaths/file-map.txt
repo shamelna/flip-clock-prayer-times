@@ -1,0 +1,9 @@
+com.keyproxy.app-mitv-0 D:\Windsurf-Data\Clock\keyproxy\app\build\generated\res\pngs\mitv\debug
+com.keyproxy.app-mitv-1 D:\Windsurf-Data\Clock\keyproxy\app\build\generated\res\resValues\mitv\debug
+com.keyproxy.app-packageMitvDebugResources-2 D:\Windsurf-Data\Clock\keyproxy\app\build\intermediates\incremental\mitvDebug\packageMitvDebugResources\merged.dir
+com.keyproxy.app-packageMitvDebugResources-3 D:\Windsurf-Data\Clock\keyproxy\app\build\intermediates\incremental\mitvDebug\packageMitvDebugResources\stripped.dir
+com.keyproxy.app-mitvDebug-4 D:\Windsurf-Data\Clock\keyproxy\app\build\intermediates\merged_res\mitvDebug\mergeMitvDebugResources
+com.keyproxy.app-debug-5 D:\Windsurf-Data\Clock\keyproxy\app\src\debug\res
+com.keyproxy.app-main-6 D:\Windsurf-Data\Clock\keyproxy\app\src\main\res
+com.keyproxy.app-mitv-7 D:\Windsurf-Data\Clock\keyproxy\app\src\mitv\res
+com.keyproxy.app-mitvDebug-8 D:\Windsurf-Data\Clock\keyproxy\app\src\mitvDebug\res

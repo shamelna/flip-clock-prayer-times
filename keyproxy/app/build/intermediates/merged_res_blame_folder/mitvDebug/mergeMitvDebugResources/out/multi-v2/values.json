@@ -1,0 +1,26 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.keyproxy.app-mergeMitvDebugResources-2:/values/values.xml",
+            "map": [
+                {
+                    "source": "D:\\Windsurf-Data\\Clock\\keyproxy\\app\\build\\generated\\res\\resValues\\mitv\\debug\\values\\gradleResValues.xml",
+                    "from": {
+                        "startLines": "6",
+                        "startColumns": "4",
+                        "startOffsets": "164",
+                        "endColumns": "65",
+                        "endOffsets": "225"
+                    },
+                    "to": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "65",
+                        "endOffsets": "116"
+                    }
+                }
+            ]
+        }
+    ]
+}

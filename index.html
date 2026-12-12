@@ -31,19 +31,19 @@
       display: flex;
       align-items: center;
       justify-content: center;
+      height: 100vh;
       height: 100dvh;
     }
 
     /* Portrait warning */
     #portrait-warning {
       display: none;
-      position: fixed; inset: 0;
+      position: fixed; top: 0; right: 0; bottom: 0; left: 0;
       background: #0a0a0a;
       z-index: 9999;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      gap: 1.2rem;
       color: #444;
       font-family: 'Share Tech Mono', monospace;
       font-size: 0.8rem;
@@ -61,6 +61,7 @@
       align-items: center;
       justify-content: space-between;
       width: 100%;
+      height: 100vh;
       height: 100dvh;
       /* padding set entirely by JS — respects safe areas */
     }
@@ -118,7 +119,6 @@
     #weather-section {
       display: flex;
       align-items: center;
-      gap: 0.6rem;
     }
     #weather-icon {
       line-height: 1;
@@ -127,7 +127,6 @@
     #weather-info {
       display: flex;
       flex-direction: column;
-      gap: 0.15rem;
     }
     #weather-temp {
       font-family: 'Bebas Neue', sans-serif;
@@ -142,11 +141,12 @@
       letter-spacing: 0.1em;
       /* font-size set by JS */
     }
+
+
     #date-section {
       display: flex;
       flex-direction: column;
       align-items: flex-end;
-      gap: 0.2rem;
     }
     .meta-item {
       font-family: 'Share Tech Mono', monospace;
@@ -276,7 +276,7 @@
     }
     .leaf-top .digit-wrap { top: 0; }
     .leaf-bot .digit-wrap { top: calc(var(--ch) * -0.5); }
-    .leaf-shadow { position: absolute; inset: 0; pointer-events: none; border-radius: inherit; opacity: 0; }
+    .leaf-shadow { position: absolute; top: 0; right: 0; bottom: 0; left: 0; pointer-events: none; border-radius: inherit; opacity: 0; }
     .leaf-top .leaf-shadow { background: linear-gradient(to bottom, transparent 15%, rgba(0,0,0,0.65)); }
     .leaf-bot .leaf-shadow { background: linear-gradient(to top,   transparent 15%, rgba(0,0,0,0.55)); }
 
@@ -303,7 +303,6 @@
       display: flex;
       flex-direction: column;
       align-items: flex-start;
-      gap: 0.25em;
     }
     #prev-prayer-label, #next-prayer-label {
       font-family: 'Share Tech Mono', monospace;
@@ -330,7 +329,6 @@
       display: flex;
       flex-direction: column;
       align-items: flex-end;
-      gap: 0.25em;
     }
     #prayer-name {
       font-family: 'Share Tech Mono', monospace;
@@ -350,14 +348,14 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 0.4em;
+      
       flex: 1;
       padding: 0 1.5em;
     }
     #countdown-wrap {
       display: flex;
       align-items: center;
-      gap: 0.4em;
+      
     }
     #countdown-label {
       font-family: 'Share Tech Mono', monospace;
@@ -402,7 +400,7 @@
 
     /* Scanline */
     body::after {
-      content: ''; position: fixed; inset: 0;
+      content: ''; position: fixed; top: 0; right: 0; bottom: 0; left: 0;
       background: repeating-linear-gradient(to bottom, transparent 0, transparent 2px, rgba(0,0,0,0.04) 2px, rgba(0,0,0,0.04) 4px);
       pointer-events: none; z-index: 1000;
     }
@@ -411,7 +409,7 @@
     #settings-modal {
       display: none;
       position: fixed;
-      inset: 0;
+      top: 0; right: 0; bottom: 0; left: 0;
       background: rgba(0,0,0,0.85);
       z-index: 2000;
       align-items: center;
@@ -480,7 +478,6 @@
     }
     .coords-inputs {
       display: flex;
-      gap: 0.5rem;
     }
     .coords-inputs input {
       width: 100px;
@@ -516,7 +513,6 @@
     #city-inputs {
       display: flex;
       flex-direction: column;
-      gap: 0.5rem;
     }
     #city-inputs input {
       width: 100%;
@@ -524,7 +520,6 @@
     .hijri-offset-control {
       display: flex;
       align-items: center;
-      gap: 0.75rem;
     }
     .offset-btn {
       background: #333;
@@ -568,7 +563,6 @@
     .prayer-times-list {
       display: flex;
       flex-direction: column;
-      gap: 0.5rem;
     }
     .prayer-time-row {
       display: flex;
@@ -603,6 +597,32 @@
     .prayer-time-row.current span:last-child {
       color: #4a4;
     }
+
+    /* ── UNPLUGGED MODE — inverted white theme + max brightness ──
+       Applied when the charger is disconnected. Pixel-level invert
+       flips every color regardless of internal styles; hue-rotate
+       restores accent hues so the design stays recognizable. */
+    html.unplugged { background: #fff; }
+    html.unplugged body {
+      filter: invert(1) hue-rotate(180deg);
+      background: #000; /* renders pure white after inversion */
+    }
+
+    /* ── Flex-gap equivalents via margins (iOS ≤14 ignores gap on flex) ── */
+    #portrait-warning > * + *     { margin-top: 1.2rem; }
+    #weather-section > * + *      { margin-left: 0.6rem; }
+    #weather-info > * + *         { margin-top: 0.15rem; }
+    #date-section > * + *         { margin-top: 0.2rem; }
+    #prev-prayer > * + *          { margin-top: 0.25em; }
+    #next-prayer > * + *          { margin-top: 0.25em; }
+    #progress-section > * + *     { margin-top: 0.4em; }
+    #countdown-wrap > * + *       { margin-left: 0.4em; }
+    .coords-inputs > * + *        { margin-left: 0.5rem; }
+    #city-inputs > * + *          { margin-top: 0.5rem; }
+    .hijri-offset-control > * + * { margin-left: 0.75rem; }
+    .prayer-times-list > * + *    { margin-top: 0.5rem; }
+    .g-col-05 > * + *             { margin-top: 0.5rem; }
+    .g-row-1 > * + *              { margin-left: 1rem; }
   </style>
 </head>
 <body>
@@ -689,7 +709,7 @@
     </div>
     
     <div id="city-inputs" class="setting-row hidden">
-      <div style="display: flex; flex-direction: column; gap: 0.5rem; width: 100%;">
+      <div style="display: flex; flex-direction: column; width: 100%;" class="g-col-05">
         <span class="setting-label" data-i18n="cityName">City Name</span>
         <input type="text" id="city-name" placeholder="Enter city name">
         <div class="coords-inputs">
@@ -718,7 +738,7 @@
     
     <div class="setting-row">
       <span class="setting-label" data-i18n="timeFormat">Time Format</span>
-      <div style="display: flex; gap: 1rem;">
+      <div style="display: flex;" class="g-row-1">
         <label style="color: #ccc; font-family: 'Share Tech Mono', monospace; font-size: 0.85rem;">
           <input type="radio" name="time-format" value="12h" checked onchange="saveSettings()"> 12H
         </label>
@@ -739,6 +759,16 @@
     <div class="setting-row">
       <span class="setting-label" data-i18n="azan">Azan (Call to Prayer)</span>
       <div class="toggle-switch" id="azan-toggle" onclick="toggleAzan()"></div>
+    </div>
+
+    <!-- NEW: Customizable Morning Azkar trigger schedule settings -->
+    <div class="setting-row">
+      <span class="setting-label" data-i18n="azkar">Azkar (Morning Schedule)</span>
+      <select id="azkar-schedule" onchange="saveSettings()">
+        <option value="weekdays" data-i18n="azkarWeekdays">Mon - Fri (7:20 AM)</option>
+        <option value="everyday" data-i18n="azkarEveryday">Every Day (7:20 AM)</option>
+        <option value="disabled" data-i18n="azkarDisabled">Disabled</option>
+      </select>
     </div>
     
     <div class="setting-row">
@@ -869,21 +899,21 @@ function getNextPrayer(now) {
       const prevPm   = i > 0 ? toMins(prevData) : 0; // midnight as start if before Fajr
 
       return {
-        next: { name, h: prayerTimes[name].hAdj ?? prayerTimes[name].h, m: prayerTimes[name].m, totalMins: pm, prevMins: prevPm ?? 0 },
-        prev: { name: prevName, h: prevData?.hAdj ?? prevData?.h ?? 0, m: prevData?.m ?? 0 }
+        next: { name, h: prayerTimes[name].hAdj != null ? prayerTimes[name].hAdj : prayerTimes[name].h, m: prayerTimes[name].m, totalMins: pm, prevMins: prevPm || 0 },
+        prev: { name: prevName, h: prevData && prevData.hAdj != null ? prevData.hAdj : (prevData && prevData.h != null ? prevData.h : 0), m: prevData && prevData.m != null ? prevData.m : 0 }
       };
     }
   }
 
   // After Isha — show tomorrow's Fajr
   const ishaData = prayerTimes.Isha;
-  const nextFajr = tomorrowFajr ?? prayerTimes.Fajr; // fallback: today's Fajr time as estimate
+  const nextFajr = tomorrowFajr != null ? tomorrowFajr : prayerTimes.Fajr; // fallback: today's Fajr time as estimate
   if (ishaData && nextFajr) {
-    const ishaMins = toMins(ishaData) ?? 0;
+    const ishaMins = toMins(ishaData) || 0;
     const fajrMins = toMins(nextFajr) + 1440; // next day
     return {
-      next: { name: 'Fajr', h: nextFajr.hAdj ?? nextFajr.h, m: nextFajr.m, totalMins: fajrMins, prevMins: ishaMins },
-      prev: { name: 'Isha', h: ishaData.hAdj ?? ishaData.h, m: ishaData.m }
+      next: { name: 'Fajr', h: nextFajr.hAdj != null ? nextFajr.hAdj : nextFajr.h, m: nextFajr.m, totalMins: fajrMins, prevMins: ishaMins },
+      prev: { name: 'Isha', h: ishaData.hAdj != null ? ishaData.hAdj : ishaData.h, m: ishaData.m }
     };
   }
   return null;
@@ -915,7 +945,7 @@ const PRAYER_NAMES_AR = {
 };
 
 function getPrayerName(prayerName) {
-  const isArabic = settings?.language === 'ar';
+  const isArabic = settings.language === 'ar';
   return isArabic ? (PRAYER_NAMES_AR[prayerName] || prayerName) : prayerName;
 }
 
@@ -983,7 +1013,7 @@ function updatePrayerUI(now) {
    Also fetches tomorrow's Fajr so after-Isha period works
 ══════════════════════════════════════════════════════ */
 async function fetchPrayers(lat, lng) {
-  const today    = new Date();
+  const today = new Date();
   const tomorrow = new Date(today); tomorrow.setDate(today.getDate() + 1);
 
   const parseStr = str => {
@@ -1016,7 +1046,7 @@ async function fetchPrayers(lat, lng) {
       updatePrayerUI(new Date());
       return;
     }
-  } catch { /* fall through */ }
+  } catch (e) { /* fall through */ }
 
   // Local fallback
   prayerTimes  = computePrayers(lat, lng, today);
@@ -1034,7 +1064,7 @@ async function fetchPrayersForDate(lat, lng, date) {
 
   try {
     const d = date.getDate(), mo = date.getMonth()+1, y = date.getFullYear();
-    const method = settings?.prayerMethod || '3';
+    const method = settings.prayerMethod || '3';
     const res  = await fetch(`https://api.aladhan.com/v1/timings/${d}-${mo}-${y}?latitude=${lat}&longitude=${lng}&method=${method}`);
     const json = await res.json();
     if (json.code === 200) {
@@ -1048,7 +1078,7 @@ async function fetchPrayersForDate(lat, lng, date) {
         Isha:    parseStr(t.Isha),
       };
     }
-  } catch { /* fall through */ }
+  } catch (e) { /* fall through */ }
   
   // Local fallback
   return computePrayers(lat, lng, date);
@@ -1177,15 +1207,15 @@ const HIJRI_MONTHS_AR = ['محرم','صفر','ربيع الأول','ربيع ا�
 
 // Helper to get localized names
 function getDayName(dayIndex) {
-  const isArabic = settings?.language === 'ar';
+  const isArabic = settings.language === 'ar';
   return isArabic ? DAYS_AR[dayIndex] : DAYS[dayIndex];
 }
 function getGregMonthName(monthIndex) {
-  const isArabic = settings?.language === 'ar';
+  const isArabic = settings.language === 'ar';
   return isArabic ? GREG_MONTHS_AR[monthIndex] : GREG_MONTHS[monthIndex];
 }
 function getHijriMonthName(monthIndex) {
-  const isArabic = settings?.language === 'ar';
+  const isArabic = settings.language === 'ar';
   return isArabic ? HIJRI_MONTHS_AR[monthIndex] : HIJRI_MONTHS[monthIndex];
 }
 
@@ -1240,7 +1270,7 @@ function makeCard() {
 function setCard(card, newVal, animate) {
   const v = String(newVal);
   if (card._val === v) return;
-  const prev = card._val ?? v;
+  const prev = card._val != null ? card._val : v;
   card._val = v;
   card.querySelector('.st').textContent = v;
   card.querySelector('.sb').textContent = v;
@@ -1295,6 +1325,23 @@ function readSafeArea() {
   return { top: r.top, left: r.left, right: r.width, bottom: r.height };
 }
 
+// Flex 'gap' is ignored on iOS <=14 flex containers; fall back to child margins.
+var _flexGapOK = null;
+function setGap(el, px, axis) {
+  if (_flexGapOK === null) {
+    const probe = document.createElement('div');
+    probe.style.cssText = 'display:flex;flex-direction:column;row-gap:1px;position:absolute;visibility:hidden;';
+    probe.innerHTML = '<div></div><div></div>';
+    document.body.appendChild(probe);
+    _flexGapOK = probe.scrollHeight === 1;
+    document.body.removeChild(probe);
+  }
+  if (_flexGapOK) { el.style.gap = px + 'px'; return; }
+  Array.prototype.forEach.call(el.children, function (child, i) {
+    child.style[axis === 'row' ? 'marginLeft' : 'marginTop'] = i ? px + 'px' : '';
+  });
+}
+
 function layout() {
   const VW = window.innerWidth;
   const VH = window.innerHeight;
@@ -1320,7 +1367,7 @@ function layout() {
   // Apply padding to app shell
   const app = document.getElementById('app');
   app.style.padding = `${padT}px ${padR}px ${padB}px ${padL}px`;
-  app.style.gap     = gapV + 'px';
+  setGap(app, gapV, 'col');
 
   // ── Card sizing ──
   // Colon = 4.5% of usableW; pair inner gap = 0.8%; clock horizontal gaps = 2.2% each
@@ -1344,21 +1391,21 @@ function layout() {
     c.style.setProperty('--rv', rv    + 'px');
   });
 
-  document.getElementById('hp').style.gap = pairGap + 'px';
-  document.getElementById('mp').style.gap = pairGap + 'px';
-  document.getElementById('clock').style.gap = clockGapH + 'px';
+  setGap(document.getElementById('hp'), pairGap, 'row');
+  setGap(document.getElementById('mp'), pairGap, 'row');
+  setGap(document.getElementById('clock'), clockGapH, 'row');
 
   const dotSize = Math.max(5, Math.round(ch * 0.065));
   const dotGap  = Math.round(ch * 0.13);
   const col = document.getElementById('col');
-  col.style.gap = dotGap + 'px';
+  setGap(col, dotGap, 'col');
   col.querySelectorAll('.colon-dot').forEach(d => {
     d.style.width = d.style.height = dotSize + 'px';
   });
 
   // ampm label above clock
   document.getElementById('ampm-el').style.fontSize = Math.max(9, Math.round(ch * 0.055)) + 'px';
-  document.getElementById('clock-container').style.gap = Math.round(ch * 0.04) + 'px';
+  setGap(document.getElementById('clock-container'), Math.round(ch * 0.04), 'col');
 
   // ── Header ──
   const hdr = document.getElementById('header-bar');
@@ -1432,8 +1479,6 @@ function tick(init) {
     setCard(MP[1], ms[1], anim);
     prevM = m;
     if (m % 30 === 0 && userLat !== null) fetchWeather(userLat, userLng);
-    // Check for Azkar trigger at 7am Monday-Friday
-    checkAzkarTrigger();
   }
   if (init) {
     updateDateDisplay(now);
@@ -1442,6 +1487,10 @@ function tick(init) {
   }
 
   updatePrayerUI(now);
+  
+  // FIXED: Continuous second-based scheduler checks (avoids missing exact minutes during throttle)
+  checkAzkarTrigger();
+  checkAlarmTrigger();
 }
 
 /* ══════════════════════════════════════════════════════
@@ -1449,7 +1498,6 @@ function tick(init) {
 ══════════════════════════════════════════════════════ */
 function updateDateDisplay(date) {
   const dateEl = document.getElementById('date-el');
-  const isArabic = settings?.language === 'ar';
   
   if (showHijriDate) {
     const hijri = gregorianToHijri(date);
@@ -1501,7 +1549,7 @@ if ('serviceWorker' in navigator) {
 }
 
 /* ══════════════════════════════════════════════════════
-   AZAN AUDIO
+   AZAN AUDIO ENGINE & UNLOCKING
 ══════════════════════════════════════════════════════ */
 const azanAudio = new Audio('Minshawi.mp3');
 azanAudio.preload = 'auto';
@@ -1519,12 +1567,23 @@ let takbiratPlaying = false;
 let takbiratEverEnabled = false;
 const TAKBIRAT_END_DATE = new Date('2026-05-30T23:59:59');
 
-// Azkar audio - plays at 7:20am Monday-Friday
+// Azkar audio - plays at 7:20am based on user preference
 const azkarAudio = new Audio('Azkar.mp3');
 azkarAudio.preload = 'auto';
 azkarAudio.volume = 0.6;
 let azkarPlaying = false;
 let azkarLastPlayedDate = null;
+
+// Alarm audio - plays at 8:00 PM Melbourne time, twice in a row
+const alarmAudio = new Audio('alarm-clean.mp3');
+alarmAudio.preload = 'auto';
+alarmAudio.volume = 0.6;
+let alarmPlaying = false;
+let alarmLastPlayedDate = null;
+let alarmRemainingPlays = 0;
+
+// Audio Unlocked Tracking
+let audioUnlocked = false;
 
 // Track last prayer that triggered azan to avoid repeats
 let lastAzanPrayer = null;
@@ -1536,98 +1595,175 @@ let warning15MinPlayed = false;
 // Track current next prayer for warning reset
 let currentNextPrayer = null;
 
+// Watchers for Audio Finished state
+azkarAudio.addEventListener('ended', () => {
+  azkarPlaying = false;
+  console.log('Azkar audio session ended.');
+});
+warningAudio.addEventListener('ended', () => {
+  hideVisualWarning();
+  console.log('Warning alert ended.');
+});
+
+alarmAudio.addEventListener('ended', () => {
+  if (alarmRemainingPlays > 0) {
+    alarmRemainingPlays--;
+    if (alarmRemainingPlays > 0) {
+      alarmAudio.currentTime = 0;
+      alarmAudio.play().catch((err) => {
+        console.warn('Alarm repeat failed:', err);
+        alarmPlaying = false;
+        alarmRemainingPlays = 0;
+      });
+    } else {
+      alarmPlaying = false;
+      console.log('Alarm sequence completed.');
+    }
+  }
+});
+
+// GLOBAL AUDIO UNLOCK: Plays a microscopic silent snippet to permanently bypass browser policies
+function unlockAudio() {
+  if (audioUnlocked) return;
+  
+  const audioList = [azanAudio, warningAudio, takbiratAudio, azkarAudio, alarmAudio];
+  audioList.forEach(audio => {
+    const playPromise = audio.play();
+    if (playPromise !== undefined) {
+      playPromise.then(() => {
+        // Immediately pause and rewind the unlocked channel
+        audio.pause();
+        audio.currentTime = 0;
+      }).catch(err => {
+        console.warn("Audio unlock interaction rejected:", err);
+      });
+    }
+  });
+
+  // Shared WebAudio context for remote/CDP buzz + TTS injection (iOS needs it
+  // created inside the gesture handler or it stays 'suspended' forever)
+  try {
+    if (!window.__rcCtx) {
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if (AC) { window.__rcCtx = new AC(); }
+    }
+    if (window.__rcCtx && window.__rcCtx.state !== 'running') window.__rcCtx.resume();
+  } catch (e) { console.warn('WebAudio unlock failed:', e); }
+
+  audioUnlocked = true;
+
+  // Clean up listeners
+  document.removeEventListener('click', unlockAudio);
+  document.removeEventListener('touchstart', unlockAudio);
+  console.log('All scheduler audio pipelines pre-unlocked successfully.');
+}
+
+// Attach global unlocks to viewport
+document.addEventListener('click', unlockAudio);
+document.addEventListener('touchstart', unlockAudio);
+
 function playWarning(prayerName) {
-  // Only play if it's a new prayer (not same as last)
   if (prayerName === lastWarningPrayer) return;
   
   lastWarningPrayer = prayerName;
   warning15MinPlayed = true;
   warningAudio.currentTime = 0;
   warningAudio.play().catch(() => {
-    // Autoplay blocked — user interaction required first
-    console.log('Warning autoplay blocked — click page first');
+    console.log('Warning autoplay blocked — Tap to wake sound engine');
+    flagBlockedAudio();
   });
 }
 
 function playAzan(prayerName) {
-  // Skip Sunrise - no Azan for sunrise
   if (prayerName === 'Sunrise') return;
-  
-  // Only play if it's a new prayer (not same as last)
   if (prayerName === lastAzanPrayer) return;
-  
-  if (!settings?.azanEnabled) return;
+  if (!settings.azanEnabled) return;
   
   lastAzanPrayer = prayerName;
   azanAudio.currentTime = 0;
   azanAudio.play().catch(() => {
-    // Autoplay blocked — user interaction required first
-    console.log('Azan autoplay blocked — click page first');
+    console.log('Azan autoplay blocked — Tap to wake sound engine');
+    flagBlockedAudio();
   });
+}
+
+// Triggered on hardware blocks
+function flagBlockedAudio() {
+  audioUnlocked = false;
 }
 
 // Monitor countdown to trigger 15-minute warning
 function checkWarningTrigger(remainingSecs, prayerName) {
-  // Trigger when 15 minutes remaining (between 15:05 and 14:55) - expanded window
   if (remainingSecs >= 895 && remainingSecs <= 905 && !warning15MinPlayed) {
     console.log(`Warning triggered for ${prayerName}, ${remainingSecs}s remaining`);
     playWarning(prayerName);
-    // Add visual warning effect to hour/minute boxes
     showVisualWarning();
   }
 }
 
-// Show visual warning effect on hour/minute boxes
-function showVisualWarning() {
-  const cards = document.querySelectorAll('.flip-card');
-  cards.forEach(card => {
-    card.classList.add('warning');
-  });
-}
-
-// Remove visual warning effect (called when prayer arrives)
-function hideVisualWarning() {
-  const cards = document.querySelectorAll('.flip-card');
-  cards.forEach(card => {
-    card.classList.remove('warning');
-  });
-}
-
-
-// Silence audio functions
+// Silence audio functions safely
 function silenceAzan() {
-  if (azanAudio && !azanAudio.paused) {
-    azanAudio.pause();
-    azanAudio.currentTime = 0;
-    console.log('Azan silenced');
+  try {
+    if (azanAudio) {
+      azanAudio.pause();
+      azanAudio.currentTime = 0;
+      console.log('Azan silenced');
+    }
+  } catch (e) {
+    console.warn('Failed to pause Azan:', e);
   }
 }
 
 function silenceWarning() {
-  if (warningAudio && !warningAudio.paused) {
-    warningAudio.pause();
-    warningAudio.currentTime = 0;
-    console.log('Warning silenced');
-    // Also hide visual warning when silenced
-    hideVisualWarning();
+  try {
+    if (warningAudio) {
+      warningAudio.pause();
+      warningAudio.currentTime = 0;
+      console.log('Warning silenced');
+    }
+  } catch (e) {
+    console.warn('Failed to pause warning:', e);
   }
+  hideVisualWarning();
 }
 
 function silenceTakbirat() {
-  if (takbiratAudio && !takbiratAudio.paused) {
-    takbiratAudio.pause();
-    takbiratAudio.currentTime = 0;
-    takbiratPlaying = false;
-    console.log('Takbirat silenced');
+  try {
+    if (takbiratAudio) {
+      takbiratAudio.pause();
+      takbiratAudio.currentTime = 0;
+      takbiratPlaying = false;
+      console.log('Takbirat silenced');
+    }
+  } catch (e) {
+    console.warn('Failed to pause Takbirat:', e);
   }
 }
 
 function silenceAzkar() {
-  if (azkarAudio && !azkarAudio.paused) {
-    azkarAudio.pause();
-    azkarAudio.currentTime = 0;
-    azkarPlaying = false;
-    console.log('Azkar silenced');
+  try {
+    if (azkarAudio) {
+      azkarAudio.pause();
+      azkarAudio.currentTime = 0;
+      azkarPlaying = false;
+      console.log('Azkar silenced');
+    }
+  } catch (e) {
+    console.warn('Failed to pause Azkar:', e);
+  }
+}
+
+function silenceAlarm() {
+  try {
+    if (alarmAudio) {
+      alarmAudio.pause();
+      alarmAudio.currentTime = 0;
+      alarmPlaying = false;
+      alarmRemainingPlays = 0;
+      console.log('Alarm silenced');
+    }
+  } catch (e) {
+    console.warn('Failed to pause alarm:', e);
   }
 }
 
@@ -1640,7 +1776,7 @@ function startTakbirat() {
       takbiratEverEnabled = true;
       console.log('Takbirat started');
     }).catch(() => {
-      console.log('Takbirat autoplay blocked - tap minutes to enable');
+      console.log('Takbirat blocked - wait for user touch unlock');
     });
   }
 }
@@ -1657,11 +1793,17 @@ function enableAndStartTakbirat() {
   }
 }
 
+let takbiratRestartTimeout = null;
+
 function restartTakbiratAfterPrayer() {
   const now = new Date();
   if (now <= TAKBIRAT_END_DATE && takbiratEverEnabled) {
+    // Clear any previous scheduled restarts to avoid duplicates
+    if (takbiratRestartTimeout) {
+      clearTimeout(takbiratRestartTimeout);
+    }
     // Delay Takbirat restart by 3 minutes 8 seconds (188 seconds) to let Azan finish
-    setTimeout(() => {
+    takbiratRestartTimeout = setTimeout(() => {
       takbiratAudio.currentTime = 0;
       takbiratAudio.play().then(() => {
         takbiratPlaying = true;
@@ -1671,30 +1813,83 @@ function restartTakbiratAfterPrayer() {
   }
 }
 
-// Check and play Azkar at 7:20am Monday-Friday
+// FIXED: Robust wide-window trigger checking (handles background sleeping + dynamic scheduler config options)
 function checkAzkarTrigger() {
+  if (settings.azkarSchedule === 'disabled') return;
+
   const now = new Date();
   const day = now.getDay(); // 0 = Sunday, 1 = Monday, ..., 6 = Saturday
   const hour = now.getHours();
   const minute = now.getMinutes();
   
-  // Check if it's Monday-Friday (1-5) and 7:20am
-  if (day >= 1 && day <= 5 && hour === 7 && minute === 20) {
-    // Get today's date string to check if already played
-    const todayStr = now.toDateString();
+  const isEveryday = settings.azkarSchedule === 'everyday';
+  const isWeekday = day >= 1 && day <= 5; // Monday - Friday
+
+  if (isEveryday || isWeekday) {
+    const nowMins = hour * 60 + minute;
+    const triggerMins = 7 * 60 + 20; // 7:20 AM
     
-    // Only play if not already played today
-    if (azkarLastPlayedDate !== todayStr && !azkarPlaying) {
-      azkarLastPlayedDate = todayStr;
-      azkarPlaying = true;
-      azkarAudio.currentTime = 0;
-      azkarAudio.play().catch(() => {
-        // Autoplay blocked — user interaction required first
-        console.log('Azkar autoplay blocked — click page first');
-      });
-      console.log('Azkar started at 7:20am');
+    // Allow a flexible 10-minute active trigger window (handles sleep wake latency on Android perfectly)
+    if (nowMins >= triggerMins && nowMins < triggerMins + 10) {
+      const todayStr = now.toDateString();
+      
+      // Play exactly once per day
+      if (azkarLastPlayedDate !== todayStr && !azkarPlaying) {
+        azkarLastPlayedDate = todayStr;
+        azkarPlaying = true;
+        azkarAudio.currentTime = 0;
+        
+        console.log(`Firing Azkar schedules at time: ${now.toLocaleTimeString()}`);
+        
+        azkarAudio.play().catch((err) => {
+          console.warn('Azkar schedule failed to autoplay because browser require gesture:', err);
+          flagBlockedAudio();
+        });
+      }
     }
   }
+}
+
+// Get current date/time components in Australia/Melbourne timezone
+function getMelbourneParts(date) {
+  const dateStr = date.toLocaleDateString('en-CA', { timeZone: 'Australia/Melbourne' });
+  const timeStr = date.toLocaleTimeString('en-GB', { timeZone: 'Australia/Melbourne', hour: '2-digit', minute: '2-digit', hour12: false });
+  const [h, m] = timeStr.split(':').map(Number);
+  return { dateStr, h, m };
+}
+
+// 8:00 PM Melbourne alarm: plays alarm-clean.mp3 twice in a row, once per day
+function checkAlarmTrigger() {
+  const now = new Date();
+  const { dateStr, h, m } = getMelbourneParts(now);
+  const nowMins = h * 60 + m;
+  const triggerMins = 20 * 60 + 0; // 8:00 PM
+
+  // Allow a flexible 10-minute active trigger window (handles sleep wake latency on Android perfectly)
+  if (nowMins >= triggerMins && nowMins < triggerMins + 10) {
+    if (alarmLastPlayedDate !== dateStr && !alarmPlaying) {
+      alarmLastPlayedDate = dateStr;
+      alarmPlaying = true;
+      alarmRemainingPlays = 2;
+      console.log(`Firing 8 PM Melbourne alarm at ${now.toLocaleTimeString()}`);
+      alarmAudio.currentTime = 0;
+      alarmAudio.play().catch((err) => {
+        console.warn('Alarm schedule failed to autoplay because browser require gesture:', err);
+        alarmPlaying = false;
+        alarmRemainingPlays = 0;
+        flagBlockedAudio();
+      });
+    }
+  }
+}
+
+// Visual warning helper functions
+function showVisualWarning() {
+  document.querySelectorAll('.flip-card').forEach(card => card.classList.add('warning'));
+}
+
+function hideVisualWarning() {
+  document.querySelectorAll('.flip-card').forEach(card => card.classList.remove('warning'));
 }
 
 // Test function - manually trigger warning
@@ -1710,6 +1905,7 @@ window.testAzkar = function() {
   azkarAudio.currentTime = 0;
   azkarAudio.play().catch(() => {
     console.log('Azkar autoplay blocked - click page first');
+    flagBlockedAudio();
   });
   azkarPlaying = true;
   azkarLastPlayedDate = new Date().toDateString();
@@ -1753,7 +1949,6 @@ async function requestWakeLock() {
       wakeLock = null;
     });
   } catch (err) {
-    // Benign — e.g. battery saver mode or low power state
     console.log('Wake Lock request failed:', err.message);
   }
 }
@@ -1763,18 +1958,76 @@ document.addEventListener('DOMContentLoaded', () => {
   requestWakeLock();
 });
 
-// Re-acquire whenever the page becomes visible again
-// (required: the lock is always released when the page goes to background)
+// Re-acquire whenever the page becomes visible again (critical for Android wake-up)
 document.addEventListener('visibilitychange', () => {
   if (document.visibilityState === 'visible') {
     requestWakeLock();
+    // Force immediate clock tick and calculation on wake-up
+    prevH = -1;
+    prevM = -1;
+    tick(true);
+    if (userLat !== null && userLng !== null) {
+      fetchPrayers(userLat, userLng);
+      fetchWeather(userLat, userLng);
+    }
   }
 });
 
-// Some Android browsers need a user-gesture before granting the lock;
-// try again on the first tap / click just in case.
+// Some Android browsers need a user-gesture before granting the lock
 document.addEventListener('click',      () => requestWakeLock(), { once: true });
 document.addEventListener('touchstart', () => requestWakeLock(), { once: true });
+
+/* ══════════════════════════════════════════════════════
+   POWER MODE — Charger state drives theme
+   • Charging  → normal dark screensaver theme
+   • Unplugged → inverted white theme (native side also
+                 forces screen brightness to 100%)
+   Priority: ?unplugged|?plugged URL param → native
+   PowerBridge (Android) → Battery Status API fallback
+══════════════════════════════════════════════════════ */
+function setUnpluggedMode(on) {
+  document.documentElement.classList.toggle('unplugged', !!on);
+  const tc = document.querySelector('meta[name="theme-color"]');
+  if (tc) tc.content = on ? '#ffffff' : '#0a0a0a';
+}
+
+// Entry point invoked by the Android wrapper on every power change
+window.__onPowerStateChanged = function (charging) {
+  setUnpluggedMode(!charging);
+};
+
+(function initPowerMode() {
+  const q = new URLSearchParams(location.search);
+  if (q.has('unplugged')) { setUnpluggedMode(true);  return; }
+  if (q.has('plugged'))   { setUnpluggedMode(false); return; }
+
+  try {
+    if (window.PowerBridge && typeof PowerBridge.isCharging === 'function') {
+      setUnpluggedMode(!PowerBridge.isCharging());
+      return; // native BroadcastReceiver pushes future changes
+    }
+  } catch (e) { /* bridge unavailable — fall through to Battery API */ }
+
+  if (navigator.getBattery) {
+    navigator.getBattery().then(b => {
+      setUnpluggedMode(!b.charging);
+      b.addEventListener('chargingchange', () => setUnpluggedMode(!b.charging));
+    }).catch(() => {});
+  }
+})();
+
+// Manual theme toggle for devices without charger detection (iOS):
+// 4 quick taps anywhere flips dark <-> white mode.
+var _unplugTapCount = 0, _unplugTapTimer = null;
+document.addEventListener('click', function () {
+  _unplugTapCount++;
+  clearTimeout(_unplugTapTimer);
+  _unplugTapTimer = setTimeout(function () { _unplugTapCount = 0; }, 1500);
+  if (_unplugTapCount >= 4) {
+    _unplugTapCount = 0;
+    setUnpluggedMode(!document.documentElement.classList.contains('unplugged'));
+  }
+});
 
 /* ══════════════════════════════════════════════════════
    SETTINGS — User Preferences
@@ -1790,6 +2043,7 @@ const defaultSettings = {
   timeFormat: '12h',
   tempUnit: 'C',
   azanEnabled: true,
+  azkarSchedule: 'weekdays', // Default schedule
   hijriOffset: 0,
   language: 'ar' // Arabic default for header/footer only
 };
@@ -1809,6 +2063,10 @@ const TRANSLATIONS = {
     timeFormat: 'تنسيق الوقت',
     tempUnit: 'وحدة الحرارة',
     azan: 'الأذان',
+    azkar: 'أذكار الصباح (7:20 ص)',
+    azkarWeekdays: 'من الاثنين إلى الجمعة',
+    azkarEveryday: 'كل يوم',
+    azkarDisabled: 'مغلق',
     hijriAdjust: 'تعديل الهجري (أيام)',
     prayerTimes: 'أوقات الصلاة',
     fajr: 'الفجر',
@@ -1834,6 +2092,10 @@ const TRANSLATIONS = {
     timeFormat: 'Time Format',
     tempUnit: 'Temperature Unit',
     azan: 'Azan (Call to Prayer)',
+    azkar: 'Morning Azkar (7:20 AM)',
+    azkarWeekdays: 'Mon - Fri',
+    azkarEveryday: 'Every Day',
+    azkarDisabled: 'Disabled',
     hijriAdjust: 'Hijri Adjustment (days)',
     prayerTimes: 'Prayer Times',
     fajr: 'Fajr',
@@ -1849,8 +2111,8 @@ const TRANSLATIONS = {
 };
 
 function t(key) {
-  const lang = settings?.language || 'ar';
-  return TRANSLATIONS[lang]?.[key] || TRANSLATIONS.en[key] || key;
+  const lang = settings.language || 'ar';
+  return (TRANSLATIONS[lang] && TRANSLATIONS[lang][key]) || TRANSLATIONS.en[key] || key;
 }
 
 let settings = { ...defaultSettings };
@@ -1871,6 +2133,7 @@ function saveSettings() {
   settings.prayerMethod = document.getElementById('prayer-method').value;
   settings.tempUnit = document.getElementById('temp-unit').value;
   settings.timeFormat = document.querySelector('input[name="time-format"]:checked').value;
+  settings.azkarSchedule = document.getElementById('azkar-schedule').value;
   
   if (settings.cityMode === 'manual') {
     settings.cityName = document.getElementById('city-name').value;
@@ -1894,6 +2157,7 @@ function updateSettingsUI() {
   document.getElementById('city-lng').value = settings.cityLng || '';
   document.getElementById('prayer-method').value = settings.prayerMethod;
   document.getElementById('temp-unit').value = settings.tempUnit;
+  document.getElementById('azkar-schedule').value = settings.azkarSchedule || 'weekdays';
   
   const timeFormatRadio = document.querySelector(`input[name="time-format"][value="${settings.timeFormat}"]`);
   if (timeFormatRadio) timeFormatRadio.checked = true;
@@ -1950,7 +2214,6 @@ function toggleAzan() {
 
 function changeHijriOffset(delta) {
   settings.hijriOffset = (settings.hijriOffset || 0) + delta;
-  // Clamp to reasonable range (-30 to +30 days)
   settings.hijriOffset = Math.max(-30, Math.min(30, settings.hijriOffset));
   saveSettings();
   
@@ -1990,11 +2253,10 @@ function applyLanguage() {
     document.body.classList.remove('rtl-header-footer');
   }
   
-  // Only update header/footer labels with Arabic (not settings)
-  const headerFooterKeys = ['prevPrayer', 'nextPrayer', 'countdown'];
+  // Update translation attributes
   document.querySelectorAll('[data-i18n]').forEach(el => {
     const key = el.getAttribute('data-i18n');
-    if (key && headerFooterKeys.includes(key)) {
+    if (key) {
       el.textContent = t(key);
     }
   });
@@ -2025,7 +2287,7 @@ let settingsPrayerTimes = null;
 
 async function updateSettingsPrayerTimes() {
   // Calculate the date based on Hijri offset
-  const offset = settings?.hijriOffset || 0;
+  const offset = settings.hijriOffset || 0;
   const offsetDate = new Date();
   offsetDate.setDate(offsetDate.getDate() + offset);
   
@@ -2052,12 +2314,13 @@ async function updateSettingsPrayerTimes() {
     const el = document.getElementById(`pt-${prayer.toLowerCase()}`);
     if (el) el.textContent = timeStr;
     
-    // Highlight current prayer (only if offset is 0, i.e., today)
-    const row = el?.parentElement;
+    // Highlight current prayer
+    const row = el ? el.parentElement : null;
     if (row) {
       const prayerMins = pt.h * 60 + pt.m;
       const isToday = offset === 0;
-      const isCurrent = isToday && prayerMins <= nowMins && (prayer === 'Isha' || settingsPrayerTimes[SALAWAT[SALAWAT.indexOf(prayer) + 1]]?.h * 60 + settingsPrayerTimes[SALAWAT[SALAWAT.indexOf(prayer) + 1]]?.m > nowMins);
+      const np = settingsPrayerTimes[SALAWAT[SALAWAT.indexOf(prayer) + 1]];
+      const isCurrent = isToday && prayerMins <= nowMins && (prayer === 'Isha' || (np ? np.h * 60 + np.m > nowMins : false));
       row.classList.toggle('current', isCurrent);
     }
   });
@@ -2083,7 +2346,7 @@ document.getElementById('settings-modal').addEventListener('click', (e) => {
 // Open settings on hours click/tap
 document.getElementById('hp').addEventListener('click', openSettings);
 document.getElementById('hp').addEventListener('touchstart', (e) => {
-  e.preventDefault(); // Prevent double firing on some devices
+  e.preventDefault();
   openSettings();
 }, { passive: false });
 
@@ -2098,31 +2361,31 @@ document.getElementById('city-lng').addEventListener('change', saveSettings);
 // Load settings on startup
 document.addEventListener('DOMContentLoaded', () => {
   loadSettings();
-  // Apply language immediately
   applyLanguage();
   
-  // Add click listeners to minute cards for silence functionality
-  const minuteCards = document.querySelectorAll('#mp .flip-card');
-  minuteCards.forEach(card => {
-    card.addEventListener('click', () => {
-      silenceAzan();
-      silenceWarning();
-      silenceTakbirat();
-      silenceAzkar();
-      // Also enable Takbirat on first interaction if not already playing
-      enableAndStartTakbirat();
-    });
-    card.addEventListener('touchstart', () => {
-      silenceAzan();
-      silenceWarning();
-      silenceTakbirat();
-      silenceAzkar();
-      // Also enable Takbirat on first interaction if not already playing
-      enableAndStartTakbirat();
-    });
-  });
+  // Track last interaction timestamp to block Android touchstart+click double fire
+  let lastGestureTime = 0;
   
-  // Start Takbirat playback (until May 30, 2026) - may be blocked until user interaction
+  const handleGlobalSilenceAndUnlock = (e) => {
+    const now = Date.now();
+    if (now - lastGestureTime < 300) return; // Ignore ghost inputs within 300ms
+    lastGestureTime = now;
+    
+    console.log('Global gesture intercepted: Silencing and priming sound pipelines');
+    silenceAzan();
+    silenceWarning();
+    silenceTakbirat();
+    silenceAzkar();
+    silenceAlarm();
+    enableAndStartTakbirat();
+    unlockAudio();
+  };
+
+  // Capture phase ensures immediate interception before bubble propagation
+  window.addEventListener('click', handleGlobalSilenceAndUnlock, { capture: true, passive: true });
+  window.addEventListener('touchstart', handleGlobalSilenceAndUnlock, { capture: true, passive: true });
+  
+  // Start Takbirat playback (until May 30, 2026)
   startTakbirat();
   
   // Override location if manual mode

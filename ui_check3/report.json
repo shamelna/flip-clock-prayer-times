@@ -1,0 +1,710 @@
+[
+ {
+  "page": "localhost-8787-remote-html 360 light",
+  "check": "craft: actions in the first view",
+  "status": "WARN",
+  "detail": "18 filled buttons compete: buzz / mute / buzz both / mute both / unmute both. One primary action, the rest quieter."
+ },
+ {
+  "page": "localhost-8787-remote-html 360 light",
+  "check": "lab LCP <= 2.5s",
+  "status": "PASS",
+  "detail": "52 ms on this machine (field data on a mid phone will be slower)"
+ },
+ {
+  "page": "localhost-8787-remote-html 360 light",
+  "check": "lab CLS <= 0.1",
+  "status": "PASS",
+  "detail": "0.000"
+ },
+ {
+  "page": "localhost-8787-remote-html 360 light",
+  "check": "horizontal overflow",
+  "status": "PASS",
+  "detail": "none"
+ },
+ {
+  "page": "localhost-8787-remote-html 360 light",
+  "check": "primary nav labels stay one line",
+  "status": "PASS",
+  "detail": "none wrapped"
+ },
+ {
+  "page": "localhost-8787-remote-html 360 light",
+  "check": "full-bleed bands span the phone viewport",
+  "status": "PASS",
+  "detail": "all .band/.full sections span edge to edge"
+ },
+ {
+  "page": "localhost-8787-remote-html 360 light",
+  "check": "in-flow figure captions clear media",
+  "status": "PASS",
+  "detail": "no overlap"
+ },
+ {
+  "page": "localhost-8787-remote-html 360 light",
+  "check": "axe serious/critical",
+  "status": "PASS",
+  "detail": "0 violations"
+ },
+ {
+  "page": "localhost-8787-remote-html 360 light",
+  "check": "axe moderate/minor",
+  "status": "WARN",
+  "detail": "meta-viewport x1"
+ },
+ {
+  "page": "localhost-8787-remote-html 360 light",
+  "check": "Arabic text contrast (4.5:1 / 3:1 large)",
+  "status": "PASS",
+  "detail": "5 Arabic text runs ok"
+ },
+ {
+  "page": "localhost-8787-remote-html 360 light",
+  "check": "tap targets >= 24px",
+  "status": "PASS",
+  "detail": "ok"
+ },
+ {
+  "page": "localhost-8787-remote-html 360 light",
+  "check": "tap targets >= 44px (house rule)",
+  "status": "WARN",
+  "detail": "DECK 62x28; Living Up volume 89x28; Living Down volume 89x28; Both 110x38; Up 110x38; Down 110x38; Both 110x38; Up 110x38"
+ },
+ {
+  "page": "localhost-8787-remote-html 360 dark",
+  "check": "horizontal overflow",
+  "status": "PASS",
+  "detail": "none"
+ },
+ {
+  "page": "localhost-8787-remote-html 360 dark",
+  "check": "primary nav labels stay one line",
+  "status": "PASS",
+  "detail": "none wrapped"
+ },
+ {
+  "page": "localhost-8787-remote-html 360 dark",
+  "check": "full-bleed bands span the phone viewport",
+  "status": "PASS",
+  "detail": "all .band/.full sections span edge to edge"
+ },
+ {
+  "page": "localhost-8787-remote-html 360 dark",
+  "check": "in-flow figure captions clear media",
+  "status": "PASS",
+  "detail": "no overlap"
+ },
+ {
+  "page": "localhost-8787-remote-html 360 dark",
+  "check": "axe serious/critical",
+  "status": "PASS",
+  "detail": "0 violations"
+ },
+ {
+  "page": "localhost-8787-remote-html 360 dark",
+  "check": "axe moderate/minor",
+  "status": "WARN",
+  "detail": "meta-viewport x1"
+ },
+ {
+  "page": "localhost-8787-remote-html 360 dark",
+  "check": "Arabic text contrast (4.5:1 / 3:1 large)",
+  "status": "PASS",
+  "detail": "5 Arabic text runs ok"
+ },
+ {
+  "page": "localhost-8787-remote-html 390 light",
+  "check": "craft: actions in the first view",
+  "status": "WARN",
+  "detail": "18 filled buttons compete: buzz / mute / buzz both / mute both / unmute both. One primary action, the rest quieter."
+ },
+ {
+  "page": "localhost-8787-remote-html 390 light",
+  "check": "lab LCP <= 2.5s",
+  "status": "PASS",
+  "detail": "56 ms on this machine (field data on a mid phone will be slower)"
+ },
+ {
+  "page": "localhost-8787-remote-html 390 light",
+  "check": "lab CLS <= 0.1",
+  "status": "PASS",
+  "detail": "0.000"
+ },
+ {
+  "page": "localhost-8787-remote-html 390 light",
+  "check": "horizontal overflow",
+  "status": "PASS",
+  "detail": "none"
+ },
+ {
+  "page": "localhost-8787-remote-html 390 light",
+  "check": "primary nav labels stay one line",
+  "status": "PASS",
+  "detail": "none wrapped"
+ },
+ {
+  "page": "localhost-8787-remote-html 390 light",
+  "check": "full-bleed bands span the phone viewport",
+  "status": "PASS",
+  "detail": "all .band/.full sections span edge to edge"
+ },
+ {
+  "page": "localhost-8787-remote-html 390 light",
+  "check": "in-flow figure captions clear media",
+  "status": "PASS",
+  "detail": "no overlap"
+ },
+ {
+  "page": "localhost-8787-remote-html 390 light",
+  "check": "axe serious/critical",
+  "status": "PASS",
+  "detail": "0 violations"
+ },
+ {
+  "page": "localhost-8787-remote-html 390 light",
+  "check": "axe moderate/minor",
+  "status": "WARN",
+  "detail": "meta-viewport x1"
+ },
+ {
+  "page": "localhost-8787-remote-html 390 light",
+  "check": "Arabic text contrast (4.5:1 / 3:1 large)",
+  "status": "PASS",
+  "detail": "5 Arabic text runs ok"
+ },
+ {
+  "page": "localhost-8787-remote-html 390 light",
+  "check": "tap targets >= 24px",
+  "status": "PASS",
+  "detail": "ok"
+ },
+ {
+  "page": "localhost-8787-remote-html 390 light",
+  "check": "tap targets >= 44px (house rule)",
+  "status": "WARN",
+  "detail": "DECK 62x28; Living Up volume 104x28; Living Down volume 104x28; Both 120x38; Up 120x38; Down 120x38; Both 120x38; Up 120x38"
+ },
+ {
+  "page": "localhost-8787-remote-html 390 dark",
+  "check": "horizontal overflow",
+  "status": "PASS",
+  "detail": "none"
+ },
+ {
+  "page": "localhost-8787-remote-html 390 dark",
+  "check": "primary nav labels stay one line",
+  "status": "PASS",
+  "detail": "none wrapped"
+ },
+ {
+  "page": "localhost-8787-remote-html 390 dark",
+  "check": "full-bleed bands span the phone viewport",
+  "status": "PASS",
+  "detail": "all .band/.full sections span edge to edge"
+ },
+ {
+  "page": "localhost-8787-remote-html 390 dark",
+  "check": "in-flow figure captions clear media",
+  "status": "PASS",
+  "detail": "no overlap"
+ },
+ {
+  "page": "localhost-8787-remote-html 390 dark",
+  "check": "axe serious/critical",
+  "status": "PASS",
+  "detail": "0 violations"
+ },
+ {
+  "page": "localhost-8787-remote-html 390 dark",
+  "check": "axe moderate/minor",
+  "status": "WARN",
+  "detail": "meta-viewport x1"
+ },
+ {
+  "page": "localhost-8787-remote-html 390 dark",
+  "check": "Arabic text contrast (4.5:1 / 3:1 large)",
+  "status": "PASS",
+  "detail": "5 Arabic text runs ok"
+ },
+ {
+  "page": "localhost-8787-remote-html 768 light",
+  "check": "horizontal overflow",
+  "status": "PASS",
+  "detail": "none"
+ },
+ {
+  "page": "localhost-8787-remote-html 768 light",
+  "check": "axe serious/critical",
+  "status": "PASS",
+  "detail": "0 violations"
+ },
+ {
+  "page": "localhost-8787-remote-html 768 light",
+  "check": "axe moderate/minor",
+  "status": "WARN",
+  "detail": "meta-viewport x1"
+ },
+ {
+  "page": "localhost-8787-remote-html 768 light",
+  "check": "Arabic text contrast (4.5:1 / 3:1 large)",
+  "status": "PASS",
+  "detail": "5 Arabic text runs ok"
+ },
+ {
+  "page": "localhost-8787-remote-html 768 light",
+  "check": "tap targets >= 24px",
+  "status": "PASS",
+  "detail": "ok"
+ },
+ {
+  "page": "localhost-8787-remote-html 768 light",
+  "check": "tap targets >= 44px (house rule)",
+  "status": "WARN",
+  "detail": "DECK 62x28; Living Up volume 293x28; Living Down volume 293x28; Both 246x38; Up 246x38; Down 246x38; Both 246x38; Up 246x38"
+ },
+ {
+  "page": "localhost-8787-remote-html 768 dark",
+  "check": "horizontal overflow",
+  "status": "PASS",
+  "detail": "none"
+ },
+ {
+  "page": "localhost-8787-remote-html 768 dark",
+  "check": "axe serious/critical",
+  "status": "PASS",
+  "detail": "0 violations"
+ },
+ {
+  "page": "localhost-8787-remote-html 768 dark",
+  "check": "axe moderate/minor",
+  "status": "WARN",
+  "detail": "meta-viewport x1"
+ },
+ {
+  "page": "localhost-8787-remote-html 768 dark",
+  "check": "Arabic text contrast (4.5:1 / 3:1 large)",
+  "status": "PASS",
+  "detail": "5 Arabic text runs ok"
+ },
+ {
+  "page": "localhost-8787-remote-html 1440 light",
+  "check": "craft: actions in the first view",
+  "status": "WARN",
+  "detail": "18 filled buttons compete: buzz / mute / buzz both / mute both / unmute both. One primary action, the rest quieter."
+ },
+ {
+  "page": "localhost-8787-remote-html 1440 light",
+  "check": "lab LCP <= 2.5s",
+  "status": "PASS",
+  "detail": "44 ms on this machine (field data on a mid phone will be slower)"
+ },
+ {
+  "page": "localhost-8787-remote-html 1440 light",
+  "check": "lab CLS <= 0.1",
+  "status": "PASS",
+  "detail": "0.029"
+ },
+ {
+  "page": "localhost-8787-remote-html 1440 light",
+  "check": "horizontal overflow",
+  "status": "PASS",
+  "detail": "none"
+ },
+ {
+  "page": "localhost-8787-remote-html 1440 light",
+  "check": "axe serious/critical",
+  "status": "PASS",
+  "detail": "0 violations"
+ },
+ {
+  "page": "localhost-8787-remote-html 1440 light",
+  "check": "axe moderate/minor",
+  "status": "WARN",
+  "detail": "meta-viewport x1"
+ },
+ {
+  "page": "localhost-8787-remote-html 1440 light",
+  "check": "Arabic text contrast (4.5:1 / 3:1 large)",
+  "status": "PASS",
+  "detail": "5 Arabic text runs ok"
+ },
+ {
+  "page": "localhost-8787-remote-html 1440 light",
+  "check": "tap targets >= 24px",
+  "status": "PASS",
+  "detail": "ok"
+ },
+ {
+  "page": "localhost-8787-remote-html 1440 light",
+  "check": "html lang",
+  "status": "PASS",
+  "detail": "en"
+ },
+ {
+  "page": "localhost-8787-remote-html 1440 light",
+  "check": "visible focus ring",
+  "status": "PASS",
+  "detail": "first 12 Tab stops show a ring"
+ },
+ {
+  "page": "localhost-8787-remote-html 1440 dark",
+  "check": "horizontal overflow",
+  "status": "PASS",
+  "detail": "none"
+ },
+ {
+  "page": "localhost-8787-remote-html 1440 dark",
+  "check": "axe serious/critical",
+  "status": "PASS",
+  "detail": "0 violations"
+ },
+ {
+  "page": "localhost-8787-remote-html 1440 dark",
+  "check": "axe moderate/minor",
+  "status": "WARN",
+  "detail": "meta-viewport x1"
+ },
+ {
+  "page": "localhost-8787-remote-html 1440 dark",
+  "check": "Arabic text contrast (4.5:1 / 3:1 large)",
+  "status": "PASS",
+  "detail": "5 Arabic text runs ok"
+ },
+ {
+  "page": "localhost-8787-remote-html reduced-motion",
+  "check": "honours prefers-reduced-motion",
+  "status": "PASS",
+  "detail": "no long animations running"
+ },
+ {
+  "page": "localhost-8787-cameras-html 360 light",
+  "check": "craft checks",
+  "status": "PASS",
+  "detail": "nothing flagged"
+ },
+ {
+  "page": "localhost-8787-cameras-html 360 light",
+  "check": "lab LCP <= 2.5s",
+  "status": "PASS",
+  "detail": "28 ms on this machine (field data on a mid phone will be slower)"
+ },
+ {
+  "page": "localhost-8787-cameras-html 360 light",
+  "check": "lab CLS <= 0.1",
+  "status": "PASS",
+  "detail": "0.000"
+ },
+ {
+  "page": "localhost-8787-cameras-html 360 light",
+  "check": "horizontal overflow",
+  "status": "PASS",
+  "detail": "none"
+ },
+ {
+  "page": "localhost-8787-cameras-html 360 light",
+  "check": "primary nav labels stay one line",
+  "status": "PASS",
+  "detail": "none wrapped"
+ },
+ {
+  "page": "localhost-8787-cameras-html 360 light",
+  "check": "full-bleed bands span the phone viewport",
+  "status": "PASS",
+  "detail": "all .band/.full sections span edge to edge"
+ },
+ {
+  "page": "localhost-8787-cameras-html 360 light",
+  "check": "in-flow figure captions clear media",
+  "status": "PASS",
+  "detail": "no overlap"
+ },
+ {
+  "page": "localhost-8787-cameras-html 360 light",
+  "check": "console/page errors",
+  "status": "WARN",
+  "detail": "Failed to load resource: net::ERR_CONNECTION_REFUSED | Failed to load resource: net::ERR_CONNECTION_REFUSED"
+ },
+ {
+  "page": "localhost-8787-cameras-html 360 light",
+  "check": "axe serious/critical",
+  "status": "FAIL",
+  "detail": "color-contrast x4 (.cam:nth-child(1) > .feed.down > .offline > div:nth-child(1))"
+ },
+ {
+  "page": "localhost-8787-cameras-html 360 light",
+  "check": "tap targets >= 24px",
+  "status": "PASS",
+  "detail": "ok"
+ },
+ {
+  "page": "localhost-8787-cameras-html 360 light",
+  "check": "tap targets >= 44px (house rule)",
+  "status": "WARN",
+  "detail": "Clock app 65x33; Deck 36x33; Show camera 109x37; Back to clock 107x37; Show camera 109x37; Back to clock 107x37"
+ },
+ {
+  "page": "localhost-8787-cameras-html 360 dark",
+  "check": "horizontal overflow",
+  "status": "PASS",
+  "detail": "none"
+ },
+ {
+  "page": "localhost-8787-cameras-html 360 dark",
+  "check": "primary nav labels stay one line",
+  "status": "PASS",
+  "detail": "none wrapped"
+ },
+ {
+  "page": "localhost-8787-cameras-html 360 dark",
+  "check": "full-bleed bands span the phone viewport",
+  "status": "PASS",
+  "detail": "all .band/.full sections span edge to edge"
+ },
+ {
+  "page": "localhost-8787-cameras-html 360 dark",
+  "check": "in-flow figure captions clear media",
+  "status": "PASS",
+  "detail": "no overlap"
+ },
+ {
+  "page": "localhost-8787-cameras-html 360 dark",
+  "check": "console/page errors",
+  "status": "WARN",
+  "detail": "Failed to load resource: net::ERR_CONNECTION_REFUSED | Failed to load resource: net::ERR_CONNECTION_REFUSED"
+ },
+ {
+  "page": "localhost-8787-cameras-html 360 dark",
+  "check": "axe serious/critical",
+  "status": "FAIL",
+  "detail": "color-contrast x4 (.cam:nth-child(1) > .feed.down > .offline > div:nth-child(1))"
+ },
+ {
+  "page": "localhost-8787-cameras-html 390 light",
+  "check": "craft checks",
+  "status": "PASS",
+  "detail": "nothing flagged"
+ },
+ {
+  "page": "localhost-8787-cameras-html 390 light",
+  "check": "lab LCP <= 2.5s",
+  "status": "PASS",
+  "detail": "36 ms on this machine (field data on a mid phone will be slower)"
+ },
+ {
+  "page": "localhost-8787-cameras-html 390 light",
+  "check": "lab CLS <= 0.1",
+  "status": "PASS",
+  "detail": "0.000"
+ },
+ {
+  "page": "localhost-8787-cameras-html 390 light",
+  "check": "horizontal overflow",
+  "status": "PASS",
+  "detail": "none"
+ },
+ {
+  "page": "localhost-8787-cameras-html 390 light",
+  "check": "primary nav labels stay one line",
+  "status": "PASS",
+  "detail": "none wrapped"
+ },
+ {
+  "page": "localhost-8787-cameras-html 390 light",
+  "check": "full-bleed bands span the phone viewport",
+  "status": "PASS",
+  "detail": "all .band/.full sections span edge to edge"
+ },
+ {
+  "page": "localhost-8787-cameras-html 390 light",
+  "check": "in-flow figure captions clear media",
+  "status": "PASS",
+  "detail": "no overlap"
+ },
+ {
+  "page": "localhost-8787-cameras-html 390 light",
+  "check": "console/page errors",
+  "status": "WARN",
+  "detail": "Failed to load resource: net::ERR_CONNECTION_REFUSED | Failed to load resource: net::ERR_CONNECTION_REFUSED"
+ },
+ {
+  "page": "localhost-8787-cameras-html 390 light",
+  "check": "axe serious/critical",
+  "status": "FAIL",
+  "detail": "color-contrast x4 (.cam:nth-child(1) > .feed.down > .offline > div:nth-child(1))"
+ },
+ {
+  "page": "localhost-8787-cameras-html 390 light",
+  "check": "tap targets >= 24px",
+  "status": "PASS",
+  "detail": "ok"
+ },
+ {
+  "page": "localhost-8787-cameras-html 390 light",
+  "check": "tap targets >= 44px (house rule)",
+  "status": "WARN",
+  "detail": "Clock app 65x33; Deck 36x33; Show camera 109x37; Back to clock 107x37; Show camera 109x37; Back to clock 107x37"
+ },
+ {
+  "page": "localhost-8787-cameras-html 390 dark",
+  "check": "horizontal overflow",
+  "status": "PASS",
+  "detail": "none"
+ },
+ {
+  "page": "localhost-8787-cameras-html 390 dark",
+  "check": "primary nav labels stay one line",
+  "status": "PASS",
+  "detail": "none wrapped"
+ },
+ {
+  "page": "localhost-8787-cameras-html 390 dark",
+  "check": "full-bleed bands span the phone viewport",
+  "status": "PASS",
+  "detail": "all .band/.full sections span edge to edge"
+ },
+ {
+  "page": "localhost-8787-cameras-html 390 dark",
+  "check": "in-flow figure captions clear media",
+  "status": "PASS",
+  "detail": "no overlap"
+ },
+ {
+  "page": "localhost-8787-cameras-html 390 dark",
+  "check": "console/page errors",
+  "status": "WARN",
+  "detail": "Failed to load resource: net::ERR_CONNECTION_REFUSED | Failed to load resource: net::ERR_CONNECTION_REFUSED"
+ },
+ {
+  "page": "localhost-8787-cameras-html 390 dark",
+  "check": "axe serious/critical",
+  "status": "FAIL",
+  "detail": "color-contrast x4 (.cam:nth-child(1) > .feed.down > .offline > div:nth-child(1))"
+ },
+ {
+  "page": "localhost-8787-cameras-html 768 light",
+  "check": "horizontal overflow",
+  "status": "PASS",
+  "detail": "none"
+ },
+ {
+  "page": "localhost-8787-cameras-html 768 light",
+  "check": "console/page errors",
+  "status": "WARN",
+  "detail": "Failed to load resource: net::ERR_CONNECTION_REFUSED | Failed to load resource: net::ERR_CONNECTION_REFUSED"
+ },
+ {
+  "page": "localhost-8787-cameras-html 768 light",
+  "check": "axe serious/critical",
+  "status": "FAIL",
+  "detail": "color-contrast x4 (.cam:nth-child(1) > .feed.down > .offline > div:nth-child(1))"
+ },
+ {
+  "page": "localhost-8787-cameras-html 768 light",
+  "check": "tap targets >= 24px",
+  "status": "PASS",
+  "detail": "ok"
+ },
+ {
+  "page": "localhost-8787-cameras-html 768 light",
+  "check": "tap targets >= 44px (house rule)",
+  "status": "WARN",
+  "detail": "Clock app 65x33; Deck 36x33; Show camera 109x37; Back to clock 107x37; Show camera 109x37; Back to clock 107x37"
+ },
+ {
+  "page": "localhost-8787-cameras-html 768 dark",
+  "check": "horizontal overflow",
+  "status": "PASS",
+  "detail": "none"
+ },
+ {
+  "page": "localhost-8787-cameras-html 768 dark",
+  "check": "console/page errors",
+  "status": "WARN",
+  "detail": "Failed to load resource: net::ERR_CONNECTION_REFUSED | Failed to load resource: net::ERR_CONNECTION_REFUSED"
+ },
+ {
+  "page": "localhost-8787-cameras-html 768 dark",
+  "check": "axe serious/critical",
+  "status": "FAIL",
+  "detail": "color-contrast x4 (.cam:nth-child(1) > .feed.down > .offline > div:nth-child(1))"
+ },
+ {
+  "page": "localhost-8787-cameras-html 1440 light",
+  "check": "craft checks",
+  "status": "PASS",
+  "detail": "nothing flagged"
+ },
+ {
+  "page": "localhost-8787-cameras-html 1440 light",
+  "check": "lab LCP <= 2.5s",
+  "status": "PASS",
+  "detail": "32 ms on this machine (field data on a mid phone will be slower)"
+ },
+ {
+  "page": "localhost-8787-cameras-html 1440 light",
+  "check": "lab CLS <= 0.1",
+  "status": "PASS",
+  "detail": "0.000"
+ },
+ {
+  "page": "localhost-8787-cameras-html 1440 light",
+  "check": "horizontal overflow",
+  "status": "PASS",
+  "detail": "none"
+ },
+ {
+  "page": "localhost-8787-cameras-html 1440 light",
+  "check": "console/page errors",
+  "status": "WARN",
+  "detail": "Failed to load resource: net::ERR_CONNECTION_REFUSED | Failed to load resource: net::ERR_CONNECTION_REFUSED"
+ },
+ {
+  "page": "localhost-8787-cameras-html 1440 light",
+  "check": "axe serious/critical",
+  "status": "FAIL",
+  "detail": "color-contrast x4 (.cam:nth-child(1) > .feed.down > .offline > div:nth-child(1))"
+ },
+ {
+  "page": "localhost-8787-cameras-html 1440 light",
+  "check": "tap targets >= 24px",
+  "status": "PASS",
+  "detail": "ok"
+ },
+ {
+  "page": "localhost-8787-cameras-html 1440 light",
+  "check": "html lang",
+  "status": "PASS",
+  "detail": "en"
+ },
+ {
+  "page": "localhost-8787-cameras-html 1440 light",
+  "check": "visible focus ring",
+  "status": "PASS",
+  "detail": "first 12 Tab stops show a ring"
+ },
+ {
+  "page": "localhost-8787-cameras-html 1440 dark",
+  "check": "horizontal overflow",
+  "status": "PASS",
+  "detail": "none"
+ },
+ {
+  "page": "localhost-8787-cameras-html 1440 dark",
+  "check": "console/page errors",
+  "status": "WARN",
+  "detail": "Failed to load resource: net::ERR_CONNECTION_REFUSED | Failed to load resource: net::ERR_CONNECTION_REFUSED"
+ },
+ {
+  "page": "localhost-8787-cameras-html 1440 dark",
+  "check": "axe serious/critical",
+  "status": "FAIL",
+  "detail": "color-contrast x4 (.cam:nth-child(1) > .feed.down > .offline > div:nth-child(1))"
+ },
+ {
+  "page": "localhost-8787-cameras-html reduced-motion",
+  "check": "honours prefers-reduced-motion",
+  "status": "PASS",
+  "detail": "no long animations running"
+ }
+]

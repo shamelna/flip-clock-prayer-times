@@ -1,0 +1,1 @@
+com.prayerclock.remotebridge:xml/forward_service = 0x7f010000

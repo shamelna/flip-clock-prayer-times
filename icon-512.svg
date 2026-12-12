@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Flip Clock icon">
+  <rect width="512" height="512" rx="64" fill="#0a0a0a"/>
+
+  <!-- Left flip card -->
+  <g transform="translate(76, 116)">
+    <rect x="0" y="0" width="180" height="280" rx="18" fill="#1a1a1a"/>
+    <rect x="0" y="0" width="180" height="140" rx="18" fill="#222"/>
+    <rect x="0" y="140" width="180" height="140" rx="18" fill="#1a1a1a"/>
+    <line x1="0" y1="140" x2="180" y2="140" stroke="#0a0a0a" stroke-width="6"/>
+    <text x="90" y="160" font-family="Bebas Neue, sans-serif" font-weight="bold" font-size="170" fill="#e6e6e6" text-anchor="middle" dominant-baseline="middle">1</text>
+  </g>
+
+  <!-- Right flip card -->
+  <g transform="translate(256, 116)">
+    <rect x="0" y="0" width="180" height="280" rx="18" fill="#1a1a1a"/>
+    <rect x="0" y="0" width="180" height="140" rx="18" fill="#222"/>
+    <rect x="0" y="140" width="180" height="140" rx="18" fill="#1a1a1a"/>
+    <line x1="0" y1="140" x2="180" y2="140" stroke="#0a0a0a" stroke-width="6"/>
+    <text x="90" y="160" font-family="Bebas Neue, sans-serif" font-weight="bold" font-size="170" fill="#e6e6e6" text-anchor="middle" dominant-baseline="middle">2</text>
+  </g>
+</svg>

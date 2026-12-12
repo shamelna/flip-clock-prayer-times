@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>PayloadContent</key>
+    <array>
+        <dict>
+            <key>PayloadType</key><string>com.apple.webClip.managed</string>
+            <key>PayloadVersion</key><integer>1</integer>
+            <key>PayloadIdentifier</key><string>com.prayerclock.kiosk.webclip</string>
+            <key>PayloadUUID</key><string>e5d99995-98b4-4905-b3a3-554a6611a315</string>
+            <key>PayloadDisplayName</key><string>Flip Clock</string>
+            <key>URL</key><string>http://192.168.0.96:8787/index.html</string>
+            <key>Label</key><string>Flip Clock</string>
+            <key>Icon</key><data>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</data>
+            <key>IsRemovable</key><false/>
+            <key>FullScreen</key><true/>
+            <key>Precomposed</key><false/>
+            <key>IgnoreManifestScope</key><true/>
+        </dict>
+    </array>
+    <key>PayloadDisplayName</key><string>Flip Clock Kiosk</string>
+    <key>PayloadIdentifier</key><string>com.prayerclock.kiosk</string>
+    <key>PayloadType</key><string>Configuration</string>
+    <key>PayloadUUID</key><string>ccc705fb-2eb6-4392-82f0-bf43276785ea</string>
+    <key>PayloadVersion</key><integer>1</integer>
+    <key>PayloadDescription</key><string>Adds the Flip Clock fullscreen web app to the Home Screen</string>
+    <key>PayloadOrganization</key><string>Kaizen Academy</string>
+    <key>PayloadRemovalDisallowed</key><false/>
+</dict>
+</plist>

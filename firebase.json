@@ -1,0 +1,39 @@
+{
+  "hosting": {
+    "site": "prayerclock-25e4d",
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**",
+      "**/*.apk",
+      "**/*.jar",
+      "**/*.tgz",
+      "**/*.zip",
+      "**/*.idsig",
+      "dist/**",
+      "package/**",
+      "webapkify/**",
+      "tmp_apk_check/**",
+      "index - Copy.html",
+      "nitron-2.0.2.tgz"
+    ],
+    "headers": [
+      {
+        "source": "**/*.@(js|css|html|json|svg|mp3)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "max-age=0, must-revalidate"
+          }
+        ]
+      }
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

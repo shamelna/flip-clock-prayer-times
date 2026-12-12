@@ -1,0 +1,9 @@
+com.prayerclock.remotebridge.app-netflix-0 D:\Windsurf-Data\Clock\remotebridge\app\build\generated\res\pngs\netflix\debug
+com.prayerclock.remotebridge.app-netflix-1 D:\Windsurf-Data\Clock\remotebridge\app\build\generated\res\resValues\netflix\debug
+com.prayerclock.remotebridge.app-packageNetflixDebugResources-2 D:\Windsurf-Data\Clock\remotebridge\app\build\intermediates\incremental\netflixDebug\packageNetflixDebugResources\merged.dir
+com.prayerclock.remotebridge.app-packageNetflixDebugResources-3 D:\Windsurf-Data\Clock\remotebridge\app\build\intermediates\incremental\netflixDebug\packageNetflixDebugResources\stripped.dir
+com.prayerclock.remotebridge.app-netflixDebug-4 D:\Windsurf-Data\Clock\remotebridge\app\build\intermediates\merged_res\netflixDebug\mergeNetflixDebugResources
+com.prayerclock.remotebridge.app-debug-5 D:\Windsurf-Data\Clock\remotebridge\app\src\debug\res
+com.prayerclock.remotebridge.app-main-6 D:\Windsurf-Data\Clock\remotebridge\app\src\main\res
+com.prayerclock.remotebridge.app-netflix-7 D:\Windsurf-Data\Clock\remotebridge\app\src\netflix\res
+com.prayerclock.remotebridge.app-netflixDebug-8 D:\Windsurf-Data\Clock\remotebridge\app\src\netflixDebug\res
