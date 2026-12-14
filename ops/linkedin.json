@@ -1,33 +1,33 @@
 {
  "label": "LinkedIn — pages",
- "updated": "2026-12-14 04:03",
+ "updated": "2026-12-15 04:03",
  "items": [
   {
    "name": "KME impressions",
-   "value": 11532379
+   "value": 11523030
   },
   {
    "name": "KME engagement",
    "value": "11.9%",
-   "pct": 11.909528814479648
+   "pct": 11.901479038065508
   },
   {
    "name": "KA impressions",
-   "value": 10130326
+   "value": 10127875
   },
   {
    "name": "KA engagement",
    "value": "3.2%",
-   "pct": 3.2188006585375435
+   "pct": 3.2180689433864456
   },
   {
    "name": "AhmedR impressions",
-   "value": 588229
+   "value": 588639
   },
   {
    "name": "AhmedR engagement",
    "value": "1.6%",
-   "pct": 1.6238573752739156
+   "pct": 1.624085390196708
   }
  ]
 }
