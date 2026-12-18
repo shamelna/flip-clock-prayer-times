@@ -1,6 +1,6 @@
 {
  "label": "Smart Life",
- "updated": "2026-12-18 04:15",
+ "updated": "2026-12-19 04:15",
  "summary": "10/14 online",
  "items": [
   {
@@ -11,15 +11,6 @@
    "online": true,
    "switch": null,
    "status": ""
-  },
-  {
-   "id": "bfcd55743b1428262bwunr",
-   "name": "Fan",
-   "category": "cz",
-   "sub": false,
-   "online": true,
-   "switch": true,
-   "status": "switch_1=on · relay_status=last · overcharge_switch=off · light_mode=relay · child_lock=off"
   },
   {
    "id": "bff3d7dvyhq9a5n0",
@@ -74,6 +65,15 @@
    "online": true,
    "switch": null,
    "status": "pir=none · battery_percentage=40 · pir_sensitivity=low · pir_time=30s"
+  },
+  {
+   "id": "bfcd55743b1428262bwunr",
+   "name": "PC",
+   "category": "cz",
+   "sub": false,
+   "online": true,
+   "switch": true,
+   "status": "switch_1=on · relay_status=last · overcharge_switch=off · light_mode=relay · child_lock=off"
   },
   {
    "id": "bf73894d8d551fb18c43ma",
