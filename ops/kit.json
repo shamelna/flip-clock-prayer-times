@@ -1,30 +1,30 @@
 {
  "label": "Kit — audience",
- "updated": "2026-12-20 04:14",
+ "updated": "2026-12-21 04:15",
  "items": [
   {
    "name": "Subscribers",
-   "value": 9872
+   "value": 9868
   },
   {
-   "name": "A new way to walk the lean",
-   "value": "31.6% opens / 9889",
-   "pct": 31.6
+   "name": "Tonight, 21:00 CET — last ",
+   "value": "0% opens / 9870",
+   "pct": 0
   },
   {
-   "name": "Your weekly Lean podcast d",
-   "value": "42.9% opens / 7",
-   "pct": 42.9
+   "name": "Tomorrow night: 60 minutes",
+   "value": "0% opens / 9870",
+   "pct": 0
   },
   {
-   "name": "The system that surfaces p",
-   "value": "27.1% opens / 9951",
-   "pct": 27.1
+   "name": "The hour AI gives back — w",
+   "value": "0% opens / 9870",
+   "pct": 0
   },
   {
-   "name": "Your weekly Lean podcast d",
-   "value": "28.6% opens / 7",
-   "pct": 28.6
+   "name": "In case you missed it: liv",
+   "value": "0% opens / 9871",
+   "pct": 0
   }
  ]
 }
