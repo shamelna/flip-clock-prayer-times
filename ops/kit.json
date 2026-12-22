@@ -1,30 +1,30 @@
 {
  "label": "Kit — audience",
- "updated": "2026-12-22 04:12",
+ "updated": "2026-12-23 04:12",
  "items": [
   {
    "name": "Subscribers",
-   "value": 9865
+   "value": 9846
+  },
+  {
+   "name": "Start 2027 certified — 50%",
+   "value": "0% opens / 9852",
+   "pct": 0
+  },
+  {
+   "name": "This week only: DDP at $49",
+   "value": "0% opens / 9852",
+   "pct": 0
   },
   {
    "name": "Your monthly Lean podcast ",
-   "value": "0% opens / 1",
-   "pct": 0
+   "value": "100.0% opens / 1",
+   "pct": 100
   },
   {
    "name": "Your weekly Lean podcast d",
-   "value": "0% opens / 7",
-   "pct": 0
-  },
-  {
-   "name": "Your biweekly Lean podcast",
-   "value": "25.0% opens / 8",
-   "pct": 25.0
-  },
-  {
-   "name": "Tonight, 21:00 CET — last ",
-   "value": "0% opens / 9870",
-   "pct": 0
+   "value": "14.3% opens / 7",
+   "pct": 14.3
   }
  ]
 }
