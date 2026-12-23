@@ -1,10 +1,10 @@
 {
  "label": "Teachable — enrollments",
- "updated": "2026-12-23 04:12",
+ "updated": "2026-12-24 04:12",
  "items": [
   {
    "name": "Total enrollments",
-   "value": 581
+   "value": 580
   },
   {
    "name": "Data-Driven Problem Solving: A",
@@ -52,7 +52,7 @@
   },
   {
    "name": "Genba Ikigai: First Ground",
-   "value": 1
+   "value": 0
   }
  ]
 }

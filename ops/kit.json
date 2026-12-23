@@ -1,10 +1,10 @@
 {
  "label": "Kit — audience",
- "updated": "2026-12-23 04:12",
+ "updated": "2026-12-24 04:12",
  "items": [
   {
    "name": "Subscribers",
-   "value": 9846
+   "value": 9840
   },
   {
    "name": "Start 2027 certified — 50%",
@@ -13,8 +13,8 @@
   },
   {
    "name": "This week only: DDP at $49",
-   "value": "0% opens / 9852",
-   "pct": 0
+   "value": "26.5% opens / 9844",
+   "pct": 26.5
   },
   {
    "name": "Your monthly Lean podcast ",
