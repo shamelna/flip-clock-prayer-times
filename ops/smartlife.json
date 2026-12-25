@@ -1,6 +1,6 @@
 {
  "label": "Smart Life",
- "updated": "2026-12-25 04:04",
+ "updated": "2026-12-26 04:05",
  "summary": "10/14 online",
  "items": [
   {
@@ -91,7 +91,7 @@
    "sub": false,
    "online": true,
    "switch": true,
-   "status": "power_go=off · pause=off · switch_charge=on · mode=chargego · status=sleep"
+   "status": "power_go=off · pause=off · switch_charge=on · mode=chargego · status=charge_done"
   },
   {
    "id": "bff06f8e607332abe8m1z2",
