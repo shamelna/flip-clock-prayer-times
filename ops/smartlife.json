@@ -1,6 +1,6 @@
 {
  "label": "Smart Life",
- "updated": "2026-12-27 04:15",
+ "updated": "2026-12-28 04:00",
  "summary": "10/14 online",
  "items": [
   {
@@ -81,8 +81,8 @@
    "category": "cz",
    "sub": false,
    "online": true,
-   "switch": false,
-   "status": "switch_1=off · relay_status=last · overcharge_switch=off · light_mode=relay · child_lock=off"
+   "switch": true,
+   "status": "switch_1=on · relay_status=last · overcharge_switch=off · light_mode=relay · child_lock=off"
   },
   {
    "id": "bffb72237923675f785zok",

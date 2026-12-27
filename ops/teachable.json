@@ -1,6 +1,6 @@
 {
  "label": "Teachable — enrollments",
- "updated": "2026-12-27 04:14",
+ "updated": "2026-12-28 04:15",
  "items": [
   {
    "name": "Total enrollments",
@@ -35,12 +35,12 @@
    "value": 3
   },
   {
-   "name": "Business Process Management ",
-   "value": 61
-  },
-  {
    "name": "Business Process Mapping Funda",
    "value": 7
+  },
+  {
+   "name": "Business Process Management ",
+   "value": 61
   },
   {
    "name": "Biological Outbreak Management",
