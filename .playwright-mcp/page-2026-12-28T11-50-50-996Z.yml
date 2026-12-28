@@ -1,0 +1,222 @@
+- generic [ref=f353e5]:
+  - banner:
+    - generic [ref=f353e6]:
+      - generic:
+        - generic:
+          - button [disabled] [aria-hidden]
+      - link "Facebook" [ref=f353e7] [cursor=pointer]:
+        - /url: /
+    - generic [ref=f353e16]:
+      - generic [ref=f353e17]:
+        - generic:
+          - generic:
+            - generic:
+              - button [aria-hidden]
+      - combobox "Search Facebook" [ref=f353e20]
+    - navigation "Facebook" [ref=f353e24]:
+      - list [ref=f353e25]:
+        - listitem [ref=f353e26]:
+          - link "Home" [ref=f353e29] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=f353e33]:
+          - link "Reels" [ref=f353e36] [cursor=pointer]:
+            - /url: /watch/?ref=tab
+        - listitem [ref=f353e41]:
+          - link "Marketplace" [ref=f353e44] [cursor=pointer]:
+            - /url: /marketplace/?ref=app_tab
+        - listitem [ref=f353e48]:
+          - link "Groups" [ref=f353e51] [cursor=pointer]:
+            - /url: /groups/
+        - listitem [ref=f353e55]:
+          - link "Gaming" [ref=f353e58] [cursor=pointer]:
+            - /url: /gaming/play/?store_visit_source=gaming_tab
+    - navigation "Account Controls and Settings" [ref=f353e64]:
+      - button "Facebook menu" [ref=f353e69] [cursor=pointer]
+      - generic [ref=f353e75]:
+        - button "Messenger, 2 unread" [ref=f353e76] [cursor=pointer]
+        - button [aria-hidden] [ref=f353e79] [cursor=pointer]:
+          - generic [ref=f353e82]:
+            - generic [ref=f353e83]: 2 Unread Chats
+            - generic [aria-hidden] [ref=f353e84]: "2"
+      - generic [ref=f353e88]:
+        - button "Notifications, 5 unread" [ref=f353e89] [cursor=pointer]
+        - button [aria-hidden] [ref=f353e92] [cursor=pointer]:
+          - generic [ref=f353e93]:
+            - generic [ref=f353e94]: Number of unread notifications
+            - generic [aria-hidden] [ref=f353e95]: "5"
+      - button "Account, your profile" [ref=f353e98] [cursor=pointer]:
+        - img "Your profile" [ref=f353e100]
+  - generic [ref=f353e114]:
+    - navigation "Navigation within settings" [ref=f353e115]:
+      - generic [ref=f353e116]:
+        - heading "Settings & privacy" [level=1] [ref=f353e124]
+        - combobox "Search settings" [ref=f353e132]
+        - generic [ref=f353e139]:
+          - heading "Settings & privacy" [level=2] [ref=f353e151]
+          - generic [ref=f353e161]:
+            - generic [ref=f353e162]:
+              - heading "Your account" [level=3] [ref=f353e171]
+              - img "Meta logo" [ref=f353e175]
+            - link "Accounts Center Password, security, personal details, connected experiences, ad preferences, verification" [ref=f353e184] [cursor=pointer]:
+              - /url: https://accountscenter.facebook.com/?entry_point=app_settings
+              - generic [ref=f353e193]:
+                - generic [ref=f353e194]: Accounts Center
+                - generic [ref=f353e196]: Password, security, personal details, connected experiences, ad preferences, verification
+          - generic [ref=f353e199]:
+            - generic [ref=f353e206]:
+              - heading "Tools and resources" [level=3] [ref=f353e211]
+              - generic [ref=f353e214]: Our tools help you control and manage your privacy.
+            - list [ref=f353e219]:
+              - listitem [ref=f353e220]:
+                - link "Privacy Checkup" [ref=f353e227] [cursor=pointer]:
+                  - /url: https://www.facebook.com/privacy/unified_checkup/
+              - listitem [ref=f353e237]:
+                - link "Family Center" [ref=f353e244] [cursor=pointer]:
+                  - /url: https://familycenter.facebook.com/dashboard/?entrypoint=supervision_settings
+          - generic [ref=f353e255]:
+            - generic [ref=f353e262]:
+              - heading "Preferences" [level=3] [ref=f353e267]
+              - generic [ref=f353e270]: Customize your experience on Facebook.
+            - list [ref=f353e275]:
+              - listitem [ref=f353e276]:
+                - link "Reaction preferences settings" [ref=f353e282] [cursor=pointer]:
+                  - /url: https://www.facebook.com/settings/?tab=reaction_preferences
+                  - generic [ref=f353e283]: Reaction preferences
+              - listitem [ref=f353e292]:
+                - link "Notifications settings" [ref=f353e298] [cursor=pointer]:
+                  - /url: https://www.facebook.com/settings/?tab=notifications
+                  - generic [ref=f353e299]: Notifications
+              - listitem [ref=f353e308]:
+                - link "Accessibility settings" [ref=f353e314] [cursor=pointer]:
+                  - /url: https://www.facebook.com/settings/?tab=accessibility
+                  - generic [ref=f353e315]: Accessibility
+              - listitem [ref=f353e324]:
+                - link "Language and region settings" [ref=f353e330] [cursor=pointer]:
+                  - /url: https://www.facebook.com/settings/?tab=language_and_region
+                  - generic [ref=f353e331]: Language and region
+              - listitem [ref=f353e340]:
+                - link "Media settings" [ref=f353e346] [cursor=pointer]:
+                  - /url: https://www.facebook.com/settings/?tab=media
+                  - generic [ref=f353e347]: Media
+              - listitem [ref=f353e356]:
+                - link "Dark mode settings" [ref=f353e362] [cursor=pointer]:
+                  - /url: https://www.facebook.com/settings/?tab=dark_mode_category
+                  - generic [ref=f353e363]: Dark mode
+          - generic [ref=f353e373]:
+            - generic [ref=f353e380]:
+              - heading "Audience and visibility" [level=3] [ref=f353e385]
+              - generic [ref=f353e388]: Control who can see what you share on Facebook.
+            - list [ref=f353e393]:
+              - listitem [ref=f353e394]:
+                - link "Profile locking" [ref=f353e401] [cursor=pointer]:
+                  - /url: https://www.facebook.com/private_sharing/home_view_dialog/?entry_point=settings
+              - listitem [ref=f353e411]:
+                - link "Profile details" [ref=f353e418] [cursor=pointer]:
+                  - /url: https://www.facebook.com/me/about/
+              - listitem [ref=f353e428]:
+                - link "How people find and contact you settings" [ref=f353e434] [cursor=pointer]:
+                  - /url: https://www.facebook.com/settings/?tab=how_people_find_and_contact_you
+                  - generic [ref=f353e435]: How people find and contact you
+              - listitem [ref=f353e444]:
+                - link "Posts settings" [ref=f353e450] [cursor=pointer]:
+                  - /url: https://www.facebook.com/settings/?tab=posts
+                  - generic [ref=f353e451]: Posts
+              - listitem [ref=f353e460]:
+                - link "Stories settings" [ref=f353e466] [cursor=pointer]:
+                  - /url: https://www.facebook.com/settings/?tab=stories
+                  - generic [ref=f353e467]: Stories
+              - listitem [ref=f353e476]:
+                - link "Reels settings" [ref=f353e482] [cursor=pointer]:
+                  - /url: https://www.facebook.com/settings/?tab=reels
+                  - generic [ref=f353e483]: Reels
+              - listitem [ref=f353e492]:
+                - link "Followers and public content settings" [ref=f353e498] [cursor=pointer]:
+                  - /url: https://www.facebook.com/settings/?tab=followers_and_public_content
+                  - generic [ref=f353e499]: Followers and public content
+              - listitem [ref=f353e508]:
+                - link "Profile and tagging settings" [ref=f353e514] [cursor=pointer]:
+                  - /url: https://www.facebook.com/settings/?tab=profile_and_tagging
+                  - generic [ref=f353e515]: Profile and tagging
+              - listitem [ref=f353e524]:
+                - link "Blocking settings" [ref=f353e530] [cursor=pointer]:
+                  - /url: https://www.facebook.com/settings/?tab=blocking
+                  - generic [ref=f353e531]: Blocking
+          - generic [ref=f353e541]:
+            - generic [ref=f353e548]:
+              - heading "Payments" [level=3] [ref=f353e553]
+              - generic [ref=f353e556]: Manage your payment info and activity.
+            - link "Ads payments" [ref=f353e568] [cursor=pointer]:
+              - /url: https://www.facebook.com/billing_hub/payment_settings/?asset_id=711429609247596&placement=fb_payment_settings
+          - generic [ref=f353e579]:
+            - generic [ref=f353e586]:
+              - heading "Your activity" [level=3] [ref=f353e591]
+              - generic [ref=f353e594]: Review your activity and content you're tagged in.
+            - list [ref=f353e599]:
+              - listitem [ref=f353e600]:
+                - link "Activity log" [ref=f353e607] [cursor=pointer]:
+                  - /url: https://www.facebook.com/1319786141/allactivity/?category_key=ALL&entry_point=settings_yfi&should_load_landing_page=1
+              - listitem [ref=f353e617]:
+                - link "Apps and websites" [ref=f353e624] [cursor=pointer]:
+                  - /url: https://www.facebook.com/settings/?tab=applications
+              - listitem [ref=f353e634]:
+                - link "Business integrations" [ref=f353e641] [cursor=pointer]:
+                  - /url: https://www.facebook.com/settings/?tab=business_tools
+              - listitem [ref=f353e651]:
+                - link "Learn how to manage your information" [ref=f353e658] [cursor=pointer]:
+                  - /url: https://www.facebook.com/help/contact/367438723733209
+          - generic [ref=f353e669]:
+            - generic [ref=f353e676]:
+              - heading "Your activity" [level=3] [ref=f353e681]
+              - generic [ref=f353e684]: Access a log of your activity and control storage of your voice searches.
+            - link "Reactivate a Page" [ref=f353e696] [cursor=pointer]:
+              - /url: https://www.facebook.com/settings/reactivation/
+          - generic [ref=f353e707]:
+            - heading "Community Standards and legal policies" [level=3] [ref=f353e719]
+            - list [ref=f353e724]:
+              - listitem [ref=f353e725]:
+                - link "Terms of Service" [ref=f353e732] [cursor=pointer]:
+                  - /url: https://www.facebook.com/policies_center/?ref=pf
+              - listitem [ref=f353e742]:
+                - link "Privacy Policy" [ref=f353e749] [cursor=pointer]:
+                  - /url: https://www.facebook.com/privacy/policy/?entry_point=facebook_settings
+              - listitem [ref=f353e759]:
+                - link "Cookies policy" [ref=f353e766] [cursor=pointer]:
+                  - /url: https://www.facebook.com/privacy/policies/cookies/?entry_point=facebook_settings
+              - listitem [ref=f353e776]:
+                - link "Community Standards" [ref=f353e783] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Ftransparency.meta.com%2Fpolicies%2Fcommunity-standards%2F%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFMZWd1c2pXVUx3c0tmUEZZc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH2iukmAzBgkkBWV6KW31BWAq4ZYTBjSjUOxFpsjPpBY4ro_xZtihf5cUeaYa_aem_i4n4QpVSwm7wZynQuIPEyw&h=AUB1fhbASZ4F-s_qM8Mpb_f5AYk7ka2JFSjMx8McZ4UKQVSD98Q9qv4GgibdHUh5BGieMfc5aKXFs5g8xwNwydiMavE3zvhePnbJkJhoPCabyrmfdCEuFw_LLSaYP8c87s8
+    - main "Settings" [ref=f353e793]:
+      - generic [ref=f353e795]:
+        - generic [ref=f353e801]:
+          - heading "Find the setting you need" [level=2] [ref=f353e811]
+          - textbox "Search settings" [ref=f353e816]
+        - generic [ref=f353e818]:
+          - generic [ref=f353e821]:
+            - heading "Most visited settings" [level=2] [ref=f353e822]
+            - generic [ref=f353e825]:
+              - link "Blocking Review people you've previously blocked or add someone to your blocked list." [ref=f353e828] [cursor=pointer]:
+                - /url: https://www.facebook.com/settings/?tab=blocking
+                - generic [ref=f353e838]:
+                  - generic [ref=f353e839]: Blocking
+                  - generic [ref=f353e842]: Review people you've previously blocked or add someone to your blocked list.
+              - link "Activity log View and manage your activity on Facebook." [ref=f353e847] [cursor=pointer]:
+                - /url: https://www.facebook.com/1319786141/allactivity/?category_key=ALL&entry_point=settings_yfi&should_load_landing_page=1
+                - generic [ref=f353e857]:
+                  - generic [ref=f353e858]: Activity log
+                  - generic [ref=f353e861]: View and manage your activity on Facebook.
+              - link "Dark mode" [ref=f353e866] [cursor=pointer]:
+                - /url: https://www.facebook.com/settings/?tab=dark_mode_category
+          - generic [ref=f353e883]:
+            - heading "Looking for something else?" [level=2] [ref=f353e893]
+            - generic [ref=f353e897]:
+              - link "Privacy Center Learn how to manage and control your privacy across Meta products." [ref=f353e899] [cursor=pointer]:
+                - /url: /privacy/center/?entry_point=facebook_settings
+                - generic [ref=f353e908]:
+                  - generic [ref=f353e909]: Privacy Center
+                  - generic [ref=f353e911]: Learn how to manage and control your privacy across Meta products.
+              - link "Facebook Help Center Learn more about our updated settings experience on Facebook." [ref=f353e916] [cursor=pointer]:
+                - /url: https://www.facebook.com/help/2127174237420552
+                - generic [ref=f353e925]:
+                  - generic [ref=f353e926]: Facebook Help Center
+                  - generic [ref=f353e928]: Learn more about our updated settings experience on Facebook.
+  - button "New message" [ref=f353e934] [cursor=pointer]

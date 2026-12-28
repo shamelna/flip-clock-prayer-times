@@ -1,0 +1,328 @@
+- generic [ref=f69e4]:
+  - generic [ref=f69e7]:
+    - generic [ref=f69e18]:
+      - generic [ref=f69e21]:
+        - link [ref=f69e26] [cursor=pointer]:
+          - /url: /
+          - img "Instagram" [ref=f69e31]
+        - generic [ref=f69e33]:
+          - generic [ref=f69e35]:
+            - link "Home Home" [ref=f69e463] [cursor=pointer]:
+              - /url: /
+              - generic [ref=f69e41]:
+                - img "Home" [ref=f69e45]
+                - generic [ref=f69e464]: Home
+            - link "Reels Reels" [ref=f69e469] [cursor=pointer]:
+              - /url: /reels/
+              - generic [ref=f69e51]:
+                - img "Reels" [ref=f69e55]
+                - generic [ref=f69e470]: Reels
+            - link "Messages Direct messaging - 3 new notifications link Messages" [ref=f69e475] [cursor=pointer]:
+              - /url: /direct/inbox/
+              - generic [ref=f69e65]:
+                - generic [ref=f69e67]:
+                  - img "Messages" [ref=f69e69]
+                  - generic "Direct messaging - 3 new notifications link" [ref=f69e72]: "3"
+                - generic [ref=f69e476]: Messages
+            - link "Search Search" [ref=f69e481] [cursor=pointer]:
+              - /url: /explore/
+              - generic [ref=f69e79]:
+                - img "Search" [ref=f69e83]
+                - generic [ref=f69e482]: Search
+            - link "Notifications Notifications" [ref=f69e488] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=f69e489]:
+                - img "Notifications" [ref=f69e493]
+                - generic [ref=f69e497]: Notifications
+            - link "ahmed.redwan.10's profile picture Profile" [ref=f69e502] [cursor=pointer]:
+              - /url: /ahmed.redwan.10/
+              - generic [ref=f69e104]:
+                - link [ref=f69e108]:
+                  - img "ahmed.redwan.10's profile picture" [ref=f69e109]
+                - generic [ref=f69e503]: Profile
+          - group "Create new" [ref=f69e112]:
+            - link "Post Post" [ref=f69e513] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=f69e116]:
+                - img "Post" [ref=f69e120]
+                - generic [ref=f69e514]: Post
+        - button "More" [expanded] [ref=f69e127] [cursor=pointer]:
+          - generic [ref=f69e128]:
+            - img "Settings" [ref=f69e519]
+            - generic [ref=f69e521]: More
+      - generic [ref=f69e134]:
+        - main [ref=f69e135]:
+          - generic [ref=f69e137]:
+            - generic [ref=f69e138]:
+              - generic [ref=f69e139]:
+                - link [ref=f69e145] [cursor=pointer]:
+                  - /url: /nabaaazim1153/
+                  - img "nabaaazim1153's profile picture" [ref=f69e146]
+                - generic [ref=f69e147]:
+                  - generic [ref=f69e148]:
+                    - generic [ref=f69e149]:
+                      - link [ref=f69e151] [cursor=pointer]:
+                        - /url: "#"
+                        - heading "nabaaazim1153" [level=2] [ref=f69e152]
+                      - button [ref=f69e154] [cursor=pointer]:
+                        - img "Options" [ref=f69e156]
+                    - generic [ref=f69e160]: النبأ العظيم
+                    - generic [ref=f69e162]:
+                      - generic [ref=f69e164]:
+                        - generic [ref=f69e165]: "135"
+                        - text: posts
+                      - link "40 followers" [ref=f69e167] [cursor=pointer]:
+                        - /url: "#"
+                        - generic [ref=f69e168]:
+                          - generic "40" [ref=f69e169]
+                          - text: followers
+                      - link "0 following" [ref=f69e171] [cursor=pointer]:
+                        - /url: "#"
+                        - generic [ref=f69e172]:
+                          - generic [ref=f69e173]: "0"
+                          - text: following
+                  - generic [ref=f69e174]:
+                    - generic [ref=f69e175]:
+                      - heading [level=1]
+                    - link "Followed by h.mariam.1989" [ref=f69e176] [cursor=pointer]:
+                      - /url: /nabaaazim1153/followers/mutualOnly
+                      - generic [ref=f69e178]:
+                        - button [ref=f69e181]:
+                          - link [ref=f69e182]
+                        - generic [ref=f69e183]: Followed by h.mariam.1989
+              - generic [ref=f69e188]:
+                - button "Follow" [ref=f69e190] [cursor=pointer]
+                - button "Message" [ref=f69e194] [cursor=pointer]
+                - button [ref=f69e196] [cursor=pointer]:
+                  - img "Similar accounts" [ref=f69e198]
+              - generic:
+                - menu
+            - generic [ref=f69e201]:
+              - tablist [ref=f69e202]:
+                - link [ref=f69e204] [cursor=pointer]:
+                  - /url: /nabaaazim1153/
+                  - img "Posts" [ref=f69e206]
+                - link [ref=f69e217] [cursor=pointer]:
+                  - /url: /nabaaazim1153/tagged/
+                  - img "Tagged" [ref=f69e219]
+              - tabpanel
+            - generic [ref=f69e226]:
+              - generic [ref=f69e227]:
+                - link [ref=f69e229] [cursor=pointer]:
+                  - /url: /nabaaazim1153/p/DhfITkehM3Y/
+                  - img "Photo by النبأ العظيم on December 28, 2026. May be an image of pie and text." [ref=f69e232]
+                - link [ref=f69e235] [cursor=pointer]:
+                  - /url: /nabaaazim1153/p/CpBA8XEI7Fk/
+                  - img "Photo by النبأ العظيم on February 23, 2023." [ref=f69e238]
+                - link [ref=f69e241] [cursor=pointer]:
+                  - /url: /nabaaazim1153/p/Cou_Y7GIjiS/
+                  - img "Photo by النبأ العظيم on February 16, 2023." [ref=f69e244]
+                - link [ref=f69e247] [cursor=pointer]:
+                  - /url: /nabaaazim1153/p/Coc90C3Ij8x/
+                  - img "Photo by النبأ العظيم on February 09, 2023." [ref=f69e250]
+                - link [ref=f69e253] [cursor=pointer]:
+                  - /url: /nabaaazim1153/p/CoK8QEFIx0F/
+                  - img "Photo by النبأ العظيم on February 02, 2023." [ref=f69e256]
+                - link [ref=f69e259] [cursor=pointer]:
+                  - /url: /nabaaazim1153/p/Cn46rooIIBg/
+                  - img "Photo by النبأ العظيم on January 26, 2023." [ref=f69e262]
+              - generic [ref=f69e264]:
+                - link [ref=f69e266] [cursor=pointer]:
+                  - /url: /nabaaazim1153/p/Cnm5HuloIqJ/
+                  - img "Photo by النبأ العظيم on January 19, 2023." [ref=f69e269]
+                - link [ref=f69e272] [cursor=pointer]:
+                  - /url: /nabaaazim1153/p/CnU3jlgo6Hz/
+                  - img "Photo by النبأ العظيم on January 12, 2023." [ref=f69e275]
+                - link [ref=f69e278] [cursor=pointer]:
+                  - /url: /nabaaazim1153/p/CnARMf7o6wu/
+                  - img "Photo by النبأ العظيم on January 04, 2023." [ref=f69e281]
+                - link [ref=f69e284] [cursor=pointer]:
+                  - /url: /nabaaazim1153/p/CmuPoN6oNuw/
+                  - img "Photo by النبأ العظيم on December 28, 2022." [ref=f69e287]
+                - link [ref=f69e290] [cursor=pointer]:
+                  - /url: /nabaaazim1153/p/Cmey3Jgo7Mq/
+                  - img "Photo by النبأ العظيم on December 22, 2022." [ref=f69e293]
+                - link [ref=f69e296] [cursor=pointer]:
+                  - /url: /nabaaazim1153/p/CmcOEOSItm2/
+                  - img "Photo by النبأ العظيم on December 21, 2022." [ref=f69e299]
+              - generic [ref=f69e301]:
+                - link [ref=f69e303] [cursor=pointer]:
+                  - /url: /nabaaazim1153/p/CmKMgE3Igk1/
+                  - img "Photo by النبأ العظيم on December 14, 2022." [ref=f69e306]
+                - link [ref=f69e309] [cursor=pointer]:
+                  - /url: /nabaaazim1153/p/Cl6vu9-o9kN/
+                  - img "Photo by النبأ العظيم on December 08, 2022." [ref=f69e312]
+                - link [ref=f69e315] [cursor=pointer]:
+                  - /url: /nabaaazim1153/p/Cl24il_IIdy/
+                  - img "Photo by النبأ العظيم on December 06, 2022." [ref=f69e318]
+                - link [ref=f69e321] [cursor=pointer]:
+                  - /url: /nabaaazim1153/p/ClmJX5yo6sO/
+                  - img "Photo by النبأ العظيم on November 30, 2022." [ref=f69e324]
+                - link [ref=f69e327] [cursor=pointer]:
+                  - /url: /nabaaazim1153/p/ClWsm2woo_z/
+                  - img "Photo by النبأ العظيم on November 24, 2022." [ref=f69e330]
+                - link [ref=f69e333] [cursor=pointer]:
+                  - /url: /nabaaazim1153/p/ClUHz5xIUc2/
+                  - img "Photo by النبأ العظيم on November 23, 2022." [ref=f69e336]
+              - generic [ref=f69e338]:
+                - link [ref=f69e340] [cursor=pointer]:
+                  - /url: /nabaaazim1153/p/ClErCfoInlT/
+                  - img "Photo by النبأ العظيم on November 17, 2022." [ref=f69e343]
+                - link [ref=f69e346] [cursor=pointer]:
+                  - /url: /nabaaazim1153/p/ClCGPtYo6Qr/
+                  - img "Photo by النبأ العظيم on November 16, 2022." [ref=f69e349]
+                - link [ref=f69e352] [cursor=pointer]:
+                  - /url: /nabaaazim1153/p/Ck88qPYIoPI/
+                  - img "Photo by النبأ العظيم on November 14, 2022." [ref=f69e355]
+                - link [ref=f69e358] [cursor=pointer]:
+                  - /url: /nabaaazim1153/p/Ck3zEGvIsw9/
+                  - img "Photo by النبأ العظيم on November 12, 2022." [ref=f69e361]
+                - link [ref=f69e364] [cursor=pointer]:
+                  - /url: /nabaaazim1153/p/CkwErt1o6V1/
+                  - img "Photo by النبأ العظيم on November 09, 2022." [ref=f69e367]
+                - link [ref=f69e370] [cursor=pointer]:
+                  - /url: /nabaaazim1153/p/Ckq7F42IwHo/
+                  - img "Photo by النبأ العظيم on November 07, 2022." [ref=f69e373]
+        - contentinfo [ref=f69e375]:
+          - generic [ref=f69e376]:
+            - generic [ref=f69e378]:
+              - link "Meta" [ref=f69e380] [cursor=pointer]:
+                - /url: https://about.meta.com/
+              - link "About" [ref=f69e383] [cursor=pointer]:
+                - /url: https://about.instagram.com/
+              - link "Blog" [ref=f69e386] [cursor=pointer]:
+                - /url: https://about.instagram.com/blog/
+              - link "Jobs" [ref=f69e389] [cursor=pointer]:
+                - /url: https://about.instagram.com/about-us/careers
+              - link "Help" [ref=f69e392] [cursor=pointer]:
+                - /url: https://help.instagram.com/
+              - link "API" [ref=f69e395] [cursor=pointer]:
+                - /url: https://developers.facebook.com/docs/instagram
+              - link "Privacy" [ref=f69e398] [cursor=pointer]:
+                - /url: /legal/privacy/
+              - link "Terms" [ref=f69e401] [cursor=pointer]:
+                - /url: /legal/terms/
+              - link "Locations" [ref=f69e404] [cursor=pointer]:
+                - /url: /explore/locations/
+              - link "Popular" [ref=f69e407] [cursor=pointer]:
+                - /url: /popular/
+              - link "Instagram Lite" [ref=f69e410] [cursor=pointer]:
+                - /url: /web/lite/
+              - link "Meta AI" [ref=f69e413] [cursor=pointer]:
+                - /url: https://www.meta.ai/?utm_source=foa_web_footer
+              - link "Muse" [ref=f69e416] [cursor=pointer]:
+                - /url: https://muse.ai/
+              - link "Threads" [ref=f69e419] [cursor=pointer]:
+                - /url: https://www.threads.com/
+              - link "Contact Uploading & Non-Users" [ref=f69e422] [cursor=pointer]:
+                - /url: https://www.facebook.com/help/instagram/261704639352628
+            - generic [ref=f69e424]:
+              - generic [ref=f69e425] [cursor=pointer]:
+                - generic [ref=f69e426]:
+                  - generic [ref=f69e427]: English
+                  - img "Down chevron icon" [ref=f69e430]
+                - combobox "Switch Display Language" [ref=f69e432]:
+                  - option "Afrikaans"
+                  - option "العربية"
+                  - option "Čeština"
+                  - option "Dansk"
+                  - option "Deutsch"
+                  - option "Ελληνικά"
+                  - option "English" [selected]
+                  - option "English (UK)"
+                  - option "Español (España)"
+                  - option "Español"
+                  - option "فارسی"
+                  - option "Suomi"
+                  - option "Français"
+                  - option "עברית"
+                  - option "Bahasa Indonesia"
+                  - option "Italiano"
+                  - option "日本語"
+                  - option "한국어"
+                  - option "Bahasa Melayu"
+                  - option "Norsk"
+                  - option "Nederlands"
+                  - option "Polski"
+                  - option "Português (Brasil)"
+                  - option "Português (Portugal)"
+                  - option "Русский"
+                  - option "Svenska"
+                  - option "ภาษาไทย"
+                  - option "Filipino"
+                  - option "Türkçe"
+                  - option "中文(简体)"
+                  - option "中文(台灣)"
+                  - option "বাংলা"
+                  - option "ગુજરાતી"
+                  - option "हिन्दी"
+                  - option "Hrvatski"
+                  - option "Magyar"
+                  - option "ಕನ್ನಡ"
+                  - option "മലയാളം"
+                  - option "मराठी"
+                  - option "नेपाली"
+                  - option "ਪੰਜਾਬੀ"
+                  - option "සිංහල"
+                  - option "Slovenčina"
+                  - option "தமிழ்"
+                  - option "తెలుగు"
+                  - option "اردو"
+                  - option "Tiếng Việt"
+                  - option "中文(香港)"
+                  - option "Български"
+                  - option "Français (Canada)"
+                  - option "Română"
+                  - option "Српски"
+                  - option "Українська"
+              - generic [ref=f69e433]: © 2026 Instagram from Meta
+    - dialog [ref=f69e529]:
+      - generic [ref=f69e535]:
+        - generic [ref=f69e536]:
+          - generic [ref=f69e537]: Also from Meta
+          - link "Meta AI" [active] [ref=f69e541] [cursor=pointer]:
+            - /url: https://www.meta.ai/?utm_source=ig_web_nav
+          - link "AI Studio" [ref=f69e556] [cursor=pointer]:
+            - /url: https://aistudio.instagram.com/?utm_source=ig_web_nav
+          - link "WhatsApp" [ref=f69e572] [cursor=pointer]:
+            - /url: https://www.whatsapp.com/?utm_source=ig_web_nav&utm_campaign=afm
+          - link "Threads" [ref=f69e586] [cursor=pointer]:
+            - /url: https://www.threads.com/?xmt=AQG0pjcCIqpc3My1bgJ7YUa-OF-deLEu4RCF-T1DgFOAE3Y
+          - link "Facebook" [ref=f69e603] [cursor=pointer]:
+            - /url: https://www.facebook.com/?utm_source=ig_web_nav&utm_campaign=afm
+        - link "Settings Settings" [ref=f69e617] [cursor=pointer]:
+          - /url: /accounts/edit/
+          - generic [ref=f69e620]:
+            - img "Settings" [ref=f69e623]
+            - generic [ref=f69e626]: Settings
+        - link "Your activity Your activity" [ref=f69e631] [cursor=pointer]:
+          - /url: /your_activity/interactions
+          - generic [ref=f69e634]:
+            - img "Your activity" [ref=f69e637]
+            - generic [ref=f69e639]: Your activity
+        - link "Saved Saved" [ref=f69e644] [cursor=pointer]:
+          - /url: /ahmed.redwan.10/saved/
+          - generic [ref=f69e647]:
+            - img "Saved" [ref=f69e650]
+            - generic [ref=f69e652]: Saved
+        - button "Theme icon Switch appearance" [ref=f69e658] [cursor=pointer]:
+          - generic [ref=f69e661]:
+            - img "Theme icon" [ref=f69e664]
+            - generic [ref=f69e666]: Switch appearance
+        - button "Report a problem Report a problem" [ref=f69e671] [cursor=pointer]:
+          - generic [ref=f69e674]:
+            - img "Report a problem" [ref=f69e677]
+            - generic [ref=f69e679]: Report a problem
+        - button "Switch accounts" [ref=f69e686] [cursor=pointer]
+        - button "Log out" [ref=f69e695] [cursor=pointer]
+  - generic [ref=f69e436]:
+    - button "Messages - 3 new notifications" [ref=f69e437] [cursor=pointer]:
+      - generic [ref=f69e438]:
+        - generic [ref=f69e440]:
+          - img "Messages" [ref=f69e441]
+          - generic "Direct messaging - 3 new notifications link" [ref=f69e444]: "3"
+        - generic [ref=f69e447]: Messages
+    - generic [ref=f69e449]:
+      - button "Mahmoud Abohashem" [ref=f69e451] [cursor=pointer]
+      - button "Shamel Radwan" [ref=f69e455] [cursor=pointer]
+      - button "Mariam Hossam" [ref=f69e459] [cursor=pointer]

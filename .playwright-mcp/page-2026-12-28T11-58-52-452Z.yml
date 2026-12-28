@@ -1,0 +1,29 @@
+- generic [ref=f491e2]:
+  - generic:
+    - iframe
+  - generic:
+    - iframe
+  - generic:
+    - iframe
+  - generic:
+    - iframe
+  - generic [ref=f491e3]:
+    - generic [ref=f491e9]:
+      - generic [ref=f491e10]:
+        - progressbar [ref=f491e12]
+        - generic [ref=f491e13]:
+          - progressbar [ref=f491e14]
+          - progressbar [ref=f491e15]
+          - progressbar [ref=f491e16]
+          - progressbar [ref=f491e17]
+          - progressbar [ref=f491e18]
+      - generic [ref=f491e19]:
+        - progressbar [ref=f491e20]
+        - progressbar [ref=f491e21]
+        - progressbar [ref=f491e22]
+    - generic [ref=f491e24]:
+      - generic [ref=f491e25]:
+        - heading "Edit Configuration" [level=1] [ref=f491e27]
+        - link "Cancel" [ref=f491e28] [cursor=pointer]:
+          - /url: /apps/2730059094093970/business-login/configurations/
+      - progressbar [ref=f491e36]

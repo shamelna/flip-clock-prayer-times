@@ -1,0 +1,534 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - navigation [ref=e4]:
+        - paragraph [ref=e5]: Top navigation
+        - generic [ref=e6]:
+          - link "Buffer" [ref=e8] [cursor=pointer]:
+            - /url: /
+          - generic [ref=e17]:
+            - generic [ref=e18]:
+              - link "Log in" [ref=e19] [cursor=pointer]:
+                - /url: https://login.buffer.com/login?plan=free&cycle=year&cta=bufferSite-globalNav-login-1
+              - link "Get started for free" [ref=e21] [cursor=pointer]:
+                - /url: https://login.buffer.com/signup?product=buffer&plan=free&cycle=year&cta=bufferSite-globalNav-signup-1
+            - button "Navigation menu" [ref=e23] [cursor=pointer]
+    - main [ref=e27]:
+      - heading "Buffer" [level=1] [ref=e28]
+      - generic [ref=e67]:
+        - heading "Your social media workspace" [level=2] [ref=e68]
+        - paragraph [ref=e69]: Works with every platform you post to, and plugs into your favorite tools
+        - generic [ref=e71]:
+          - generic [ref=e72]: Enter your email
+          - generic [ref=e73]:
+            - textbox "Enter your email" [ref=e74]:
+              - /placeholder: Enter your email...
+            - button "Get started for free" [ref=e75] [cursor=pointer]
+          - paragraph [ref=e79]: By entering your email, you agree to receive emails from Buffer.
+      - region [ref=e80]:
+        - heading "504,649 creators, brands, and agencies using Buffer" [level=2] [ref=e82]
+        - generic [ref=e84]:
+          - list [ref=e85]:
+            - listitem [ref=e86]:
+              - img "Metallica" [ref=e87]
+            - listitem [ref=e88]:
+              - img "Benefit" [ref=e89]
+            - listitem [ref=e90]:
+              - img "Wired" [ref=e91]
+            - listitem [ref=e92]:
+              - img "Semrush" [ref=e93]
+            - listitem [ref=e94]:
+              - img "Crocs" [ref=e95]
+            - listitem [ref=e96]:
+              - img "ElevenLabs" [ref=e97]
+            - listitem [ref=e98]:
+              - img "Pizza Hut" [ref=e99]
+            - listitem [ref=e100]:
+              - img "Vice" [ref=e101]
+            - listitem [ref=e102]:
+              - img "Clash of Clans" [ref=e103]
+          - list [aria-hidden] [ref=e104]:
+            - listitem [ref=e105]
+            - listitem [ref=e107]
+            - listitem [ref=e109]
+            - listitem [ref=e111]
+            - listitem [ref=e113]
+            - listitem [ref=e115]
+            - listitem [ref=e117]
+            - listitem [ref=e119]
+            - listitem [ref=e121]
+      - region [ref=e123]:
+        - heading "Core features" [level=2] [ref=e124]
+        - generic [ref=e126]:
+          - generic [ref=e127]:
+            - heading "Publish" [level=3] [ref=e128]
+            - paragraph [ref=e129]:
+              - link "The most complete set of publishing integrations, ever" [ref=e130] [cursor=pointer]:
+                - /url: /publish
+            - img "Buffer Publish space with a queue for multiple social media accounts, a calendar view, and scheduling options." [ref=e134]
+            - generic [ref=e135]:
+              - paragraph [ref=e136]: Schedule your content to the most popular platforms including Facebook, Instagram, TikTok, LinkedIn, Threads, Bluesky, YouTube Shorts, Pinterest, Google Business, Mastodon, X and Substack.
+              - generic [ref=e138]: Learn more
+          - generic [ref=e142]:
+            - heading "Create" [level=3] [ref=e143]
+            - paragraph [ref=e144]:
+              - link "Turn any idea into the perfect post" [ref=e145] [cursor=pointer]:
+                - /url: /create
+            - img "Buffer Create space with columns and sorting for content ideas, including an AI Assistant for generating posts and refining content." [ref=e149]
+            - generic [ref=e150]:
+              - paragraph [ref=e151]: Whether you’re flying solo or working with a team, Buffer has all the features to help you create, organize, and repurpose your content for any channel. There’s also an AI Assistant if you need it.
+              - generic [ref=e153]: Learn more
+          - generic [ref=e157]:
+            - heading "Community" [level=3] [ref=e158]
+            - paragraph [ref=e159]:
+              - link "Reply to comments in a flash" [ref=e160] [cursor=pointer]:
+                - /url: /community
+            - img "Buffer Community space with filterable and sortable comments across multiple social media accounts." [ref=e164]
+            - generic [ref=e165]:
+              - paragraph [ref=e166]: Engage with your audience across all your channels at 10x speed. Buffer will help you triage and respond to comments from one simple dashboard.
+              - generic [ref=e168]: Learn more
+          - generic [ref=e172]:
+            - heading "Insights" [level=3] [ref=e173]
+            - paragraph [ref=e174]:
+              - link "Answers, not just analytics" [ref=e175] [cursor=pointer]:
+                - /url: /insights
+            - img "Buffer Insights showing an all-channels report with top posts and a posts-by-month chart." [ref=e179]
+            - generic [ref=e180]:
+              - paragraph [ref=e181]: Whether it’s basic analytics or in-depth reporting, Buffer will help you learn what works and how to improve.
+              - generic [ref=e183]: Learn more
+      - region [ref=e187]:
+        - generic [ref=e188]:
+          - heading "and so much more!" [level=2] [ref=e189]: …and so much more!
+          - generic [ref=e190]:
+            - generic [ref=e191]:
+              - img "Buffer Collaborate space with a publishing calendar and team approval workflows." [ref=e194]
+              - generic [ref=e195]:
+                - generic [ref=e196]:
+                  - heading [level=3] [ref=e197]:
+                    - link "Collaborate" [ref=e198] [cursor=pointer]:
+                      - /url: /collaborate
+                  - paragraph [ref=e199]: Manage, edit, and approve social media posts from your team.
+                - generic [ref=e201]: Learn more
+            - generic [ref=e205]:
+              - img "Buffer mobile app with multiple social media accounts and a publishing queue." [ref=e208]
+              - generic [ref=e209]:
+                - generic [ref=e210]:
+                  - heading [level=3] [ref=e211]:
+                    - link "Mobile app" [ref=e212] [cursor=pointer]:
+                      - /url: /mobile
+                  - paragraph [ref=e213]: Manage your social media accounts from anywhere.
+                - generic [ref=e215]: Learn more
+            - generic [ref=e219]:
+              - img "Buffer AI Assistant with options to generate posts from prompts and refine content." [ref=e222]
+              - generic [ref=e223]:
+                - generic [ref=e224]:
+                  - heading [level=3] [ref=e225]:
+                    - link "AI assistant" [ref=e226] [cursor=pointer]:
+                      - /url: /ai-assistant
+                  - paragraph [ref=e227]: Brainstorm ideas, rewrite content, and craft platform-specific posts.
+                - generic [ref=e229]: Learn more
+      - region [ref=e233]:
+        - generic [ref=e235]:
+          - heading "Connect your favorite accounts" [level=2] [ref=e237]
+          - list [ref=e239]:
+            - listitem [ref=e240]:
+              - link "Buffer × LinkedIn" [ref=e241] [cursor=pointer]:
+                - /url: /linkedin
+            - listitem [ref=e246]:
+              - link "Buffer × Threads" [ref=e247] [cursor=pointer]:
+                - /url: /threads
+            - listitem [ref=e252]:
+              - link "Buffer × Pinterest" [ref=e253] [cursor=pointer]:
+                - /url: /pinterest
+            - listitem [ref=e258]:
+              - link "Buffer × Bluesky" [ref=e259] [cursor=pointer]:
+                - /url: /bluesky
+            - listitem [ref=e264]:
+              - link "Buffer × YouTube" [ref=e265] [cursor=pointer]:
+                - /url: /youtube
+            - listitem [ref=e270]:
+              - link "Buffer × X" [ref=e271] [cursor=pointer]:
+                - /url: /x
+            - listitem [ref=e276]:
+              - link "Buffer × Google Business Profile" [ref=e277] [cursor=pointer]:
+                - /url: /google-business-profile
+            - listitem [ref=e282]:
+              - link "Buffer × Instagram" [ref=e283] [cursor=pointer]:
+                - /url: /instagram
+            - listitem [ref=e288]:
+              - link "Buffer × Substack" [ref=e289] [cursor=pointer]:
+                - /url: /substack
+            - listitem [ref=e294]:
+              - link "Buffer × Mastodon" [ref=e295] [cursor=pointer]:
+                - /url: /mastodon
+            - listitem [ref=e300]:
+              - link "Buffer × TikTok" [ref=e301] [cursor=pointer]:
+                - /url: /tiktok
+            - listitem [ref=e306]:
+              - link "Buffer × Facebook" [ref=e307] [cursor=pointer]:
+                - /url: /facebook
+      - region [ref=e312]:
+        - generic [ref=e314]:
+          - generic [ref=e315]:
+            - generic [ref=e316]:
+              - paragraph [ref=e317]: MCP · API · Agents
+              - heading "Plan and post from your AI assistant" [level=2] [ref=e318]
+            - paragraph [ref=e319]: Connect Buffer to Claude or ChatGPT and manage your whole workflow from a conversation. Pull your performance data, plan content around what’s working, and send content straight to your queue.
+            - list [ref=e320]:
+              - listitem [ref=e321]:
+                - strong [ref=e322]: "Ask:"
+                - text: “What were my top posts this month?” Your AI pulls real numbers from Buffer.
+              - listitem [ref=e323]:
+                - strong [ref=e324]: "Plan:"
+                - text: Turn what’s working into next week’s content ideas.
+              - listitem [ref=e325]:
+                - strong [ref=e326]: "Post:"
+                - text: Content lands in your Buffer queue, ready to post.
+            - generic [ref=e327]:
+              - link "Learn more" [ref=e328] [cursor=pointer]:
+                - /url: /mcp
+              - link "Read documentation" [ref=e331] [cursor=pointer]:
+                - /url: https://developers.buffer.com/guides/integrations/mcp.html
+          - img "An AI assistant chat reviews the last six months of Buffer posts and lists the three with the most engagement." [ref=e334]:
+            - generic [ref=e335]:
+              - generic [ref=e336]: Let’s noodle
+              - generic [ref=e341]:
+                - generic [ref=e342]:
+                  - generic: Review the last 6 months of my posts in Buffer and tell me which posts have the most engagement.
+                  - generic [ref=e343]: How can I help you today?
+                - generic [ref=e349]:
+                  - generic [ref=e350]: Chat
+                  - generic [ref=e351]: Cowork
+      - region [ref=e355]:
+        - generic [ref=e357]:
+          - heading "Customer Support" [level=2] [ref=e358]
+          - paragraph [ref=e359]: Human support, worldwide
+          - paragraph [ref=e360]: Our global Customer Advocacy team is spread across time zones to make sure help is always nearby. Whether you have a quick question, need technical support, or just want to connect, we’re here for you — no bots, just real people who care.
+          - generic [ref=e361]:
+            - link "Visit the Help Center" [ref=e362] [cursor=pointer]:
+              - /url: https://support.buffer.com/
+            - link "Join Discord" [ref=e364] [cursor=pointer]:
+              - /url: https://discord.gg/aQdKKr6kDY
+          - paragraph [ref=e366]: We prioritize customer connection as a company and you could end up speaking with a teammate in any role at Buffer, from Marketers to Engineers.
+          - link "Learn more about our global team" [ref=e368] [cursor=pointer]:
+            - /url: /about
+      - region [ref=e375]:
+        - generic [ref=e376]:
+          - generic [ref=e377]:
+            - generic [ref=e378]:
+              - heading "Resources" [level=2] [ref=e379]
+              - paragraph [ref=e380]: Fuel your social media success
+            - paragraph [ref=e381]: Everything you need to level up your social strategy in one place.
+          - generic [ref=e383]:
+            - generic [ref=e386]:
+              - heading [level=3] [ref=e387]:
+                - link "Free Marketing Tools" [ref=e388] [cursor=pointer]:
+                  - /url: /free-tools
+              - paragraph [ref=e393]: A collection of free tools to make your social media marketing easier and more effective
+            - generic [ref=e396]:
+              - heading [level=3] [ref=e397]:
+                - link "Social Media Glossary" [ref=e398] [cursor=pointer]:
+                  - /url: /social-media-terms
+              - paragraph [ref=e403]: A glossary of the most popular terms to help you make sense of all the social media lingo
+            - generic [ref=e406]:
+              - heading [level=3] [ref=e407]:
+                - link "Social Media Marketing 101" [ref=e408] [cursor=pointer]:
+                  - /url: /social-media-marketing
+              - paragraph [ref=e413]: Your go-to guide for mastering the basics of social media and beyond
+            - generic [ref=e416]:
+              - heading [level=3] [ref=e417]:
+                - link "Best Time to Post" [ref=e418] [cursor=pointer]:
+                  - /url: /resources/best-time-to-post-social-media
+              - paragraph [ref=e423]: Discover the best times to post on social media to maximize your engagement
+            - generic [ref=e426]:
+              - heading [level=3] [ref=e427]:
+                - link "Social Media Resources" [ref=e428] [cursor=pointer]:
+                  - /url: /resources/
+              - paragraph [ref=e433]: A collection of articles and interviews packed with tips, stories, and insights to level up your social media marketing game
+      - region [ref=e434]:
+        - generic [ref=e435]:
+          - generic [ref=e436]:
+            - generic [ref=e437]:
+              - heading "About us" [level=2] [ref=e438]
+              - paragraph [ref=e439]: We are an open company
+              - paragraph [ref=e440]: Since 2013, we’ve shared Buffer’s finances, team salaries, and other key metrics openly. Our commitment to transparency is rooted in our belief that it fosters trust, keeps us accountable, and helps drive positive change within our industry.
+            - link "Open dashboard" [ref=e441] [cursor=pointer]:
+              - /url: /open
+          - generic [ref=e446]:
+            - generic [ref=e447]:
+              - term [ref=e448]:
+                - generic [ref=e449]: MAU
+                - generic [ref=e450]: Monthly active users
+              - definition [ref=e451]: 504,649
+            - generic [ref=e452]:
+              - term [ref=e453]:
+                - generic [ref=e454]: Total customers
+                - generic [ref=e455]: Total customers
+              - definition [ref=e456]: 93,631
+            - generic [ref=e457]:
+              - term [ref=e458]:
+                - generic [ref=e459]: Teammates
+                - generic [ref=e460]: Across 15 countries
+              - definition [ref=e461]: "80"
+            - generic [ref=e462]:
+              - term [ref=e463]:
+                - generic [ref=e464]: ARR
+                - generic [ref=e465]: Annual recurring revenue
+              - definition [ref=e466]: $30.7M
+          - link "Open dashboard" [ref=e468] [cursor=pointer]:
+            - /url: /open
+      - region [ref=e473]:
+        - generic [ref=e476]:
+          - heading "Grow your social presence with confidence" [level=2] [ref=e477]
+          - link "Get started for free" [ref=e478] [cursor=pointer]:
+            - /url: https://login.buffer.com/signup?product=buffer&plan=free&cycle=year&cta=bufferSite-homepage-ctaSection-signup-1
+          - paragraph [ref=e483]: No credit card needed. Free forever.
+    - contentinfo [ref=e485]:
+      - heading "Buffer" [level=2] [ref=e486]
+      - generic [ref=e487]:
+        - generic [ref=e488]:
+          - generic [ref=e489]:
+            - heading "Product" [level=3] [ref=e490]
+            - list "Product" [ref=e491]:
+              - listitem [ref=e492]:
+                - link "Create" [ref=e493] [cursor=pointer]:
+                  - /url: /create
+              - listitem [ref=e494]:
+                - link "Publish" [ref=e495] [cursor=pointer]:
+                  - /url: /publish
+              - listitem [ref=e496]:
+                - link "Insights" [ref=e497] [cursor=pointer]:
+                  - /url: /insights
+              - listitem [ref=e498]:
+                - link "Community" [ref=e499] [cursor=pointer]:
+                  - /url: /community
+              - listitem [ref=e500]:
+                - link "Collaborate" [ref=e501] [cursor=pointer]:
+                  - /url: /collaborate
+              - listitem [ref=e502]:
+                - link "AI Assistant" [ref=e503] [cursor=pointer]:
+                  - /url: /ai-assistant
+              - listitem [ref=e504]:
+                - link "Content Planner" [ref=e505] [cursor=pointer]:
+                  - /url: /features/social-media-content-planner
+              - listitem [ref=e506]:
+                - link "Social Media Calendar" [ref=e507] [cursor=pointer]:
+                  - /url: /features/social-media-calendar
+              - listitem [ref=e508]:
+                - link "Social Media MCP" [ref=e509] [cursor=pointer]:
+                  - /url: /mcp
+              - listitem [ref=e510]:
+                - link "Pricing" [ref=e511] [cursor=pointer]:
+                  - /url: /pricing
+          - generic [ref=e512]:
+            - heading "Channels" [level=3] [ref=e513]
+            - list "Channels" [ref=e514]:
+              - listitem [ref=e515]:
+                - link "Bluesky" [ref=e516] [cursor=pointer]:
+                  - /url: /bluesky
+              - listitem [ref=e517]:
+                - link "Facebook" [ref=e518] [cursor=pointer]:
+                  - /url: /facebook
+              - listitem [ref=e519]:
+                - link "Google Business Profile" [ref=e520] [cursor=pointer]:
+                  - /url: /google-business-profile
+              - listitem [ref=e521]:
+                - link "Instagram" [ref=e522] [cursor=pointer]:
+                  - /url: /instagram
+              - listitem [ref=e523]:
+                - link "LinkedIn" [ref=e524] [cursor=pointer]:
+                  - /url: /linkedin
+              - listitem [ref=e525]:
+                - link "Mastodon" [ref=e526] [cursor=pointer]:
+                  - /url: /mastodon
+              - listitem [ref=e527]:
+                - link "Pinterest" [ref=e528] [cursor=pointer]:
+                  - /url: /pinterest
+              - listitem [ref=e529]:
+                - link "Substack New" [ref=e530] [cursor=pointer]:
+                  - /url: /substack
+                  - text: Substack
+                  - generic [ref=e531]: New
+              - listitem [ref=e532]:
+                - link "Threads" [ref=e533] [cursor=pointer]:
+                  - /url: /threads
+              - listitem [ref=e534]:
+                - link "TikTok" [ref=e535] [cursor=pointer]:
+                  - /url: /tiktok
+              - listitem [ref=e536]:
+                - link "X" [ref=e537] [cursor=pointer]:
+                  - /url: /x
+              - listitem [ref=e538]:
+                - link "YouTube" [ref=e539] [cursor=pointer]:
+                  - /url: /youtube
+          - generic [ref=e540]:
+            - heading "Apps & integrations" [level=3] [ref=e541]
+            - list "Apps & integrations" [ref=e542]:
+              - listitem [ref=e543]:
+                - link "Integrations" [ref=e544] [cursor=pointer]:
+                  - /url: /integrations
+              - listitem [ref=e545]:
+                - link "Browser Extension" [ref=e546] [cursor=pointer]:
+                  - /url: /extensions
+              - listitem [ref=e547]:
+                - link "iOS App" [ref=e548] [cursor=pointer]:
+                  - /url: https://apps.apple.com/us/app/buffer-plan-schedule-posts/id490474324?pt=936146&ct=SiteFooter&mt=8
+              - listitem [ref=e549]:
+                - link "macOS App" [ref=e550] [cursor=pointer]:
+                  - /url: https://apps.apple.com/us/app/buffer-plan-schedule-posts/id490474324?platform=mac&pt=936146&ct=SiteFooterMac&mt=12
+              - listitem [ref=e551]:
+                - link "Android App" [ref=e552] [cursor=pointer]:
+                  - /url: https://play.google.com/store/apps/details?id=org.buffer.android&hl=en
+              - listitem [ref=e553]:
+                - link "Buffer API" [ref=e554] [cursor=pointer]:
+                  - /url: /api
+              - listitem [ref=e555]:
+                - link "Developer Docs" [ref=e556] [cursor=pointer]:
+                  - /url: https://developers.buffer.com/
+        - generic [ref=e557]:
+          - generic [ref=e558]:
+            - heading "Made for" [level=3] [ref=e559]
+            - list "Made for" [ref=e560]:
+              - listitem [ref=e561]:
+                - link "Agencies" [ref=e562] [cursor=pointer]:
+                  - /url: /partners/agencies
+              - listitem [ref=e563]:
+                - link "Creators" [ref=e564] [cursor=pointer]:
+                  - /url: /made-for/creators
+              - listitem [ref=e565]:
+                - link "Developers" [ref=e566] [cursor=pointer]:
+                  - /url: /made-for/developers
+              - listitem [ref=e567]:
+                - link "Higher Education" [ref=e568] [cursor=pointer]:
+                  - /url: /made-for/higher-education
+              - listitem [ref=e569]:
+                - link "Nonprofits" [ref=e570] [cursor=pointer]:
+                  - /url: /nonprofits
+              - listitem [ref=e571]:
+                - link "Publishers" [ref=e572] [cursor=pointer]:
+                  - /url: /made-for/publishers
+              - listitem [ref=e573]:
+                - link "Small Business" [ref=e574] [cursor=pointer]:
+                  - /url: /made-for/small-business
+              - listitem [ref=e575]:
+                - link "Startups" [ref=e576] [cursor=pointer]:
+                  - /url: /made-for/startups
+          - generic [ref=e577]:
+            - heading "Resources & support" [level=3] [ref=e578]
+            - list "Resources & support" [ref=e579]:
+              - listitem [ref=e580]:
+                - link "Blog" [ref=e581] [cursor=pointer]:
+                  - /url: /resources/
+              - listitem [ref=e582]:
+                - link "Case Studies" [ref=e583] [cursor=pointer]:
+                  - /url: /resources/case-studies/
+              - listitem [ref=e584]:
+                - link "Template Library" [ref=e585] [cursor=pointer]:
+                  - /url: /templates
+              - listitem [ref=e586]:
+                - link "Resource Library" [ref=e587] [cursor=pointer]:
+                  - /url: /library
+              - listitem [ref=e588]:
+                - link "Our Community" [ref=e589] [cursor=pointer]:
+                  - /url: /our-community
+              - listitem [ref=e590]:
+                - link "Social Media Terms Glossary" [ref=e591] [cursor=pointer]:
+                  - /url: /social-media-terms
+              - listitem [ref=e592]:
+                - link "Help Center" [ref=e593] [cursor=pointer]:
+                  - /url: https://support.buffer.com/
+              - listitem [ref=e594]:
+                - link "Changelog" [ref=e595] [cursor=pointer]:
+                  - /url: /changelog
+              - listitem [ref=e596]:
+                - link "Request a Feature" [ref=e597] [cursor=pointer]:
+                  - /url: https://suggestions.buffer.com/
+              - listitem [ref=e598]:
+                - link "Status" [ref=e599] [cursor=pointer]:
+                  - /url: https://status.buffer.com/
+          - generic [ref=e600]:
+            - heading "Company" [level=3] [ref=e601]
+            - list "Company" [ref=e602]:
+              - listitem [ref=e603]:
+                - link "About" [ref=e604] [cursor=pointer]:
+                  - /url: /about
+              - listitem [ref=e605]:
+                - link "Careers" [ref=e606] [cursor=pointer]:
+                  - /url: /journey
+              - listitem [ref=e607]:
+                - link "Press" [ref=e608] [cursor=pointer]:
+                  - /url: /press
+              - listitem [ref=e609]:
+                - link "Partner Program" [ref=e610] [cursor=pointer]:
+                  - /url: /partners
+              - listitem [ref=e611]:
+                - link "Open Hub" [ref=e612] [cursor=pointer]:
+                  - /url: /open
+              - listitem [ref=e613]:
+                - link "Transparent Metrics" [ref=e614] [cursor=pointer]:
+                  - /url: /metrics
+              - listitem [ref=e615]:
+                - link "Transparent Pricing" [ref=e616] [cursor=pointer]:
+                  - /url: /transparent-pricing
+              - listitem [ref=e617]:
+                - link "Transparent Salaries" [ref=e618] [cursor=pointer]:
+                  - /url: /salaries
+              - listitem [ref=e619]:
+                - link "Product Roadmap" [ref=e620] [cursor=pointer]:
+                  - /url: https://suggestions.buffer.com/roadmap
+      - group [ref=e621]:
+        - generic [ref=e623] [cursor=pointer]:
+          - heading "Free tools and social media data" [level=3] [ref=e625]
+          - paragraph [ref=e628]: Benchmarks, best times to post, and tools you can use right now.
+      - generic [ref=e629]:
+        - link "Buffer" [ref=e630] [cursor=pointer]:
+          - /url: /
+        - generic [ref=e639]:
+          - group [ref=e640]:
+            - generic "English" [ref=e641] [cursor=pointer]
+          - generic [ref=e647]:
+            - heading "Social media" [level=3] [ref=e648]
+            - list [ref=e649]:
+              - listitem [ref=e650]:
+                - link "Instagram" [ref=e651] [cursor=pointer]:
+                  - /url: https://www.instagram.com/buffer
+              - listitem [ref=e657]:
+                - link "Facebook" [ref=e658] [cursor=pointer]:
+                  - /url: https://www.facebook.com/bufferapp
+              - listitem [ref=e662]:
+                - link "Bluesky" [ref=e663] [cursor=pointer]:
+                  - /url: https://bsky.app/profile/buffer.com
+              - listitem [ref=e667]:
+                - link "X" [ref=e668] [cursor=pointer]:
+                  - /url: https://x.com/buffer
+              - listitem [ref=e672]:
+                - link "LinkedIn" [ref=e673] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/bufferapp
+              - listitem [ref=e677]:
+                - link "Threads" [ref=e678] [cursor=pointer]:
+                  - /url: https://www.threads.net/@buffer
+          - generic [ref=e682]:
+            - heading "Policies" [level=3] [ref=e683]
+            - generic [ref=e684]:
+              - paragraph [ref=e685]: Copyright ©2026 Buffer
+              - generic [aria-hidden] [ref=e686]: "|"
+              - paragraph [ref=e687]:
+                - link "Privacy" [ref=e688] [cursor=pointer]:
+                  - /url: /legal#privacy-policy
+              - generic [aria-hidden] [ref=e689]: "|"
+              - paragraph [ref=e690]:
+                - link "Terms" [ref=e691] [cursor=pointer]:
+                  - /url: /legal#terms
+              - generic [aria-hidden] [ref=e692]: "|"
+              - paragraph [ref=e693]:
+                - link "Security" [ref=e694] [cursor=pointer]:
+                  - /url: /legal#security
+              - generic [aria-hidden] [ref=e695]: "|"
+              - paragraph [ref=e696]:
+                - link "Legal" [ref=e697] [cursor=pointer]:
+                  - /url: /legal
+              - generic [aria-hidden] [ref=e698]: "|"
+              - paragraph [ref=e699]:
+                - link "Sitemap" [ref=e700] [cursor=pointer]:
+                  - /url: /sitemap
+  - alert [ref=e701]

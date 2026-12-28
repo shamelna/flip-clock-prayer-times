@@ -1,0 +1,198 @@
+- generic [ref=f29e12]:
+  - generic [ref=f29e13]:
+    - generic [ref=f29e102]:
+      - generic [ref=f29e105]:
+        - heading "Create post" [level=1] [ref=f29e106]
+        - generic:
+          - toolbar
+      - generic [ref=f29e109]:
+        - generic [ref=f29e111]:
+          - generic [ref=f29e112]:
+            - generic [ref=f29e114]:
+              - heading "Post to" [level=3] [ref=f29e118]
+              - generic [ref=f29e122]:
+                - generic [ref=f29e123]: Post to
+                - combobox "Post to النبأ العظيم and nabaaazim1153" [expanded] [ref=f29e133] [cursor=pointer]:
+                  - generic [ref=f29e138]:
+                    - generic [ref=f29e141]:
+                      - img "Instagram" [ref=f29e148]
+                      - img "Facebook" [ref=f29e155]
+                    - generic [ref=f29e156]: النبأ العظيم and nabaaazim1153
+                  - listbox "Post to" [ref=f29e750]:
+                    - heading "Post to Facebook and Instagram" [level=4] [ref=f29e754]
+                    - option "النبأ العظيم" [active] [selected] [ref=f29e755]:
+                      - generic [ref=f29e757]:
+                        - img "Facebook" [ref=f29e768]
+                        - generic [ref=f29e769]: النبأ العظيم
+                    - option "nabaaazim1153" [selected] [ref=f29e772]:
+                      - generic [ref=f29e774]:
+                        - img "Instagram" [ref=f29e785]
+                        - generic [ref=f29e786]: nabaaazim1153
+            - generic [ref=f29e163]:
+              - generic [ref=f29e166]:
+                - heading "Media" [level=3] [ref=f29e167]
+                - generic [ref=f29e168]: Share photos and videos. Instagram posts can't exceed 10 photos.
+              - button "Add photo/video" [ref=f29e175] [cursor=pointer]
+            - generic [ref=f29e186]:
+              - heading "Post details" [level=3] [ref=f29e190]
+              - generic [ref=f29e193]:
+                - generic [ref=f29e195]:
+                  - switch "Customize post for Facebook and Instagram" [ref=f29e197] [cursor=pointer]
+                  - generic [ref=f29e201]: Customize post for Facebook and Instagram
+                - generic [ref=f29e206]:
+                  - heading "Text" [level=4] [ref=f29e209]
+                  - generic [ref=f29e218]:
+                    - combobox "Write into the dialogue box to include text with your post." [ref=f29e222]
+                    - generic [ref=f29e233]:
+                      - button "Add hashtags" [ref=f29e234] [cursor=pointer]
+                      - button "Choose emoji" [ref=f29e239] [cursor=pointer]
+                - generic [ref=f29e247]:
+                  - button "Feeling/activity" [ref=f29e250]
+                  - button "Location" [ref=f29e259]
+                  - button "Get messages" [ref=f29e266]
+                  - button "Get WhatsApp messages" [ref=f29e275]
+                  - button "A/B test" [disabled] [ref=f29e283]
+                  - button "More features" [ref=f29e290]
+            - generic [ref=f29e302]:
+              - heading "Schedule" [level=3] [ref=f29e303]
+              - generic [ref=f29e305]:
+                - generic [ref=f29e306]: Set date and time
+                - switch "Set date and time" [ref=f29e310] [cursor=pointer]
+            - generic [ref=f29e316]:
+              - generic [ref=f29e320]:
+                - heading "Collaborator" [level=3] [ref=f29e322]
+                - generic [ref=f29e327]: You can invite up to 5 collaborators to share credit for this post. They will be notified and can accept or decline the invitation.
+              - generic [ref=f29e332]:
+                - generic [ref=f29e333]: Enter username or Page URL
+                - combobox "Enter username or Page URL" [ref=f29e348]
+            - generic [ref=f29e354]:
+              - heading "Share to" [level=3] [ref=f29e357]
+              - generic [ref=f29e362]:
+                - switch "Share to Facebook Story" [ref=f29e366] [cursor=pointer]
+                - img "Facebook" [ref=f29e373]
+                - generic [ref=f29e374]:
+                  - generic [ref=f29e375]: النبأ العظيم
+                  - generic [ref=f29e376]: Facebook story ・ Public
+            - generic [ref=f29e379]:
+              - generic [ref=f29e382]:
+                - heading "Privacy settings" [level=3] [ref=f29e383]
+                - generic [ref=f29e384]: Adjust your privacy settings to control who can see your post in Feed, Watch, search results and on your profile.
+              - grid [ref=f29e390]:
+                - row [ref=f29e391]:
+                  - gridcell "Public Anyone on or off Facebook will be able to see your post." [ref=f29e392] [cursor=pointer]:
+                    - generic [ref=f29e396]:
+                      - radio "Public Anyone on or off Facebook will be able to see your post." [checked] [ref=f29e400]
+                      - generic [ref=f29e405]:
+                        - generic [ref=f29e406]: Public
+                        - generic [ref=f29e407]: Anyone on or off Facebook will be able to see your post.
+                - row [ref=f29e408]:
+                  - gridcell "Restricted Choose certain people on Facebook who can see your post." [ref=f29e409] [cursor=pointer]:
+                    - generic [ref=f29e413]:
+                      - radio "Restricted Choose certain people on Facebook who can see your post." [ref=f29e417]
+                      - generic [ref=f29e420]:
+                        - generic [ref=f29e421]: Restricted
+                        - generic [ref=f29e422]: Choose certain people on Facebook who can see your post.
+          - generic [ref=f29e431]:
+            - generic [ref=f29e435]:
+              - switch "Boost" [ref=f29e437] [cursor=pointer]
+              - generic [ref=f29e441]: Boost
+            - generic [ref=f29e445]:
+              - generic [ref=f29e446]:
+                - button "Cancel" [ref=f29e447] [cursor=pointer]
+                - button "Finish later" [disabled] [ref=f29e452]
+              - button "Publish" [disabled] [ref=f29e457]
+        - generic [ref=f29e466]:
+          - generic [ref=f29e467]:
+            - button "Facebook Feed preview" [ref=f29e470] [cursor=pointer]
+            - group [ref=f29e478]:
+              - button "Desktop" [disabled] [ref=f29e479]
+              - button "Mobile" [disabled] [ref=f29e487]
+          - generic [ref=f29e496]:
+            - generic [ref=f29e506]:
+              - generic [ref=f29e507]: النبأ العظيم
+              - generic [ref=f29e509]: Just now
+            - generic [ref=f29e520]:
+              - strong [ref=f29e527]: Like
+              - strong [ref=f29e533]: Comment
+              - strong [ref=f29e539]: Share
+    - button "Meta AI business assistant" [ref=f29e573] [cursor=pointer]
+  - generic [ref=f29e583]:
+    - generic [ref=f29e585]:
+      - button "Meta Business Suite" [ref=f29e586] [cursor=pointer]
+      - button "Switch account" [ref=f29e597] [cursor=pointer]:
+        - generic [ref=f29e600]:
+          - img "Instagram" [ref=f29e605]
+          - img "Facebook" [ref=f29e610]
+    - navigation "Links" [ref=f29e615]:
+      - list [ref=f29e617]:
+        - generic [ref=f29e618]:
+          - listitem [ref=f29e622]:
+            - generic [ref=f29e624]:
+              - link "Home" [ref=f29e625] [cursor=pointer]:
+                - /url: https://business.facebook.com/latest/home?business_id=1270023193471211&asset_id=111845231307052
+              - generic: Home
+          - listitem [ref=f29e630]:
+            - generic [ref=f29e632]:
+              - link "Notifications" [ref=f29e633] [cursor=pointer]
+              - generic: Notifications
+          - listitem [ref=f29e639]:
+            - generic [ref=f29e641]:
+              - link "Ads Manager" [ref=f29e642] [cursor=pointer]
+              - generic: Ads Manager
+          - listitem [ref=f29e647]:
+            - generic [ref=f29e649]:
+              - link "Inbox" [ref=f29e650] [cursor=pointer]:
+                - /url: https://business.facebook.com/latest/inbox?business_id=1270023193471211&asset_id=111845231307052
+              - generic: Inbox
+          - listitem [ref=f29e656]:
+            - generic [ref=f29e658]:
+              - link "Content" [ref=f29e659] [cursor=pointer]:
+                - /url: https://business.facebook.com/latest/posts?business_id=1270023193471211&asset_id=111845231307052
+              - generic: Content
+          - listitem [ref=f29e664]:
+            - generic [ref=f29e666]:
+              - link "Creator Marketing" [ref=f29e667] [cursor=pointer]:
+                - /url: https://business.facebook.com/creator_marketing_hub/overview/?business_id=1270023193471211&asset_id=111845231307052
+              - generic: Creator Marketing
+          - listitem [ref=f29e672]:
+            - generic [ref=f29e674]:
+              - link "Planner" [ref=f29e675] [cursor=pointer]:
+                - /url: https://business.facebook.com/latest/content_calendar?business_id=1270023193471211&asset_id=111845231307052
+              - generic: Planner
+          - listitem [ref=f29e681]:
+            - generic [ref=f29e683]:
+              - link "Ads" [ref=f29e684] [cursor=pointer]:
+                - /url: https://business.facebook.com/latest/ad_center/ads_summary?business_id=1270023193471211&asset_id=111845231307052
+              - generic: Ads
+          - listitem [ref=f29e690]:
+            - generic [ref=f29e692]:
+              - link "Insights" [ref=f29e693] [cursor=pointer]:
+                - /url: https://business.facebook.com/latest/insights?business_id=1270023193471211&asset_id=111845231307052
+              - generic: Insights
+          - listitem [ref=f29e698]:
+            - generic [ref=f29e700]:
+              - link "Monetization" [ref=f29e701] [cursor=pointer]:
+                - /url: https://business.facebook.com/latest/monetization?business_id=1270023193471211&asset_id=111845231307052
+              - generic: Monetization
+          - listitem [ref=f29e706]:
+            - generic [ref=f29e708]:
+              - link "All tools" [ref=f29e709] [cursor=pointer]
+              - generic: All tools
+          - button "Edit sidebar navigation" [ref=f29e713] [cursor=pointer]:
+            - generic [ref=f29e714]: Edit
+    - generic [ref=f29e720]:
+      - listitem [ref=f29e723]:
+        - generic [ref=f29e725]:
+          - link "Search" [ref=f29e726] [cursor=pointer]
+          - generic: Search
+      - navigation "Links" [ref=f29e728]:
+        - list [ref=f29e730]:
+          - listitem [ref=f29e734]:
+            - generic [ref=f29e736]:
+              - link "Settings" [ref=f29e737] [cursor=pointer]:
+                - /url: https://business.facebook.com/latest/settings/business_overview?business_id=1270023193471211&asset_id=111845231307052&settings_default_landing=1
+              - generic: Settings
+      - listitem [ref=f29e745]:
+        - generic [ref=f29e747]:
+          - link "Help" [ref=f29e748] [cursor=pointer]
+          - generic: Help

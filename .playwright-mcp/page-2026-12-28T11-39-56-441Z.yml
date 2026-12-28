@@ -1,0 +1,384 @@
+- generic [ref=f245e1]:
+  - generic [ref=f245e10]:
+    - generic [ref=f245e71]:
+      - generic [ref=f245e72]:
+        - link [ref=f245e74] [cursor=pointer]:
+          - /url: /?no_redirect=true
+          - img "Meta logo" [ref=f245e76]
+        - tablist [ref=f245e85]:
+          - link "My Apps" [ref=f245e86] [cursor=pointer]:
+            - /url: /apps/
+          - link "Required actions" [ref=f245e90] [cursor=pointer]:
+            - /url: /required-actions/
+          - tab "Docs" [ref=f245e94] [cursor=pointer]
+          - tab "Tools" [ref=f245e100] [cursor=pointer]
+          - tab "Support" [ref=f245e106] [cursor=pointer]
+      - generic [ref=f245e112]:
+        - generic [ref=f245e113]:
+          - generic [ref=f245e114]: Search input
+          - textbox "Search input" [ref=f245e130]:
+            - /placeholder: Search...
+        - link [ref=f245e133] [cursor=pointer]:
+          - /url: "#"
+        - link "Facebook" [ref=f245e138] [cursor=pointer]:
+          - /url: "#"
+          - img "Facebook" [ref=f245e143]
+    - generic [ref=f245e17]:
+      - generic [ref=f245e144]:
+        - generic [ref=f245e147]:
+          - generic [ref=f245e150]:
+            - generic [ref=f245e151]: Searchable selector for all apps
+            - combobox "Searchable selector for all apps Nabaa Classic Login" [ref=f245e161] [cursor=pointer]:
+              - generic [ref=f245e162]: Nabaa Classic Login
+          - navigation [ref=f245e170]:
+            - list [ref=f245e171]:
+              - listitem [ref=f245e172]:
+                - link "Dashboard" [ref=f245e174] [cursor=pointer]:
+                  - /url: https://developers.facebook.com/apps/1787247626148051/dashboard/
+                - generic:
+                  - listitem:
+                    - generic: Dashboard
+              - listitem [ref=f245e180]:
+                - link "Required actions" [ref=f245e182] [cursor=pointer]:
+                  - /url: https://developers.facebook.com/apps/1787247626148051/required-actions/
+                - generic:
+                  - listitem:
+                    - generic: Required actions
+              - listitem [ref=f245e188]:
+                - link "Use cases" [ref=f245e190] [cursor=pointer]:
+                  - /url: https://developers.facebook.com/apps/1787247626148051/use_cases/
+                - generic:
+                  - listitem:
+                    - generic: Use cases
+              - listitem [ref=f245e196]:
+                - generic [ref=f245e197]:
+                  - button "Review" [ref=f245e199] [cursor=pointer]
+                  - generic:
+                    - listitem:
+                      - generic:
+                        - generic: Review
+                        - button "Toggle group" [disabled] [ref=f245e205]
+                - list [ref=f245e213]:
+                  - generic [ref=f245e214]:
+                    - link "Testing" [ref=f245e216] [cursor=pointer]:
+                      - /url: https://developers.facebook.com/apps/1787247626148051/test/
+                    - generic:
+                      - listitem:
+                        - generic: Testing
+                  - generic [ref=f245e221]:
+                    - link "Verification" [ref=f245e223] [cursor=pointer]:
+                      - /url: https://developers.facebook.com/apps/1787247626148051/verification/
+                    - generic:
+                      - listitem:
+                        - generic: Verification
+                  - generic [ref=f245e228]:
+                    - link "App Review" [ref=f245e230] [cursor=pointer]:
+                      - /url: https://developers.facebook.com/apps/1787247626148051/app-review/submissions/
+                    - generic:
+                      - listitem:
+                        - generic: App Review
+              - listitem [ref=f245e235]:
+                - link "Publish" [ref=f245e237] [cursor=pointer]:
+                  - /url: https://developers.facebook.com/apps/1787247626148051/go_live/
+                - generic:
+                  - listitem:
+                    - generic: Publish
+        - generic [ref=f245e243]:
+          - navigation [ref=f245e244]:
+            - list [ref=f245e245]:
+              - listitem [ref=f245e246]:
+                - generic [ref=f245e247]:
+                  - button "App settings" [ref=f245e249] [cursor=pointer]
+                  - generic:
+                    - listitem:
+                      - generic:
+                        - generic: App settings
+                        - button "Toggle group" [disabled] [ref=f245e255]
+                - list [ref=f245e263]:
+                  - generic [ref=f245e264]:
+                    - link "Basic" [ref=f245e266] [cursor=pointer]:
+                      - /url: https://developers.facebook.com/apps/1787247626148051/settings/basic/
+                    - generic:
+                      - listitem:
+                        - generic: Basic
+                  - generic [ref=f245e271]:
+                    - link "Advanced" [ref=f245e273] [cursor=pointer]:
+                      - /url: https://developers.facebook.com/apps/1787247626148051/settings/advanced/
+                    - generic:
+                      - listitem:
+                        - generic: Advanced
+              - listitem [ref=f245e278]:
+                - generic [ref=f245e279]:
+                  - button "App roles" [ref=f245e281] [cursor=pointer]
+                  - generic:
+                    - listitem:
+                      - generic:
+                        - generic: App roles
+                        - button "Toggle group" [disabled] [ref=f245e287]
+                - list [ref=f245e295]:
+                  - generic [ref=f245e296]:
+                    - link "Roles" [ref=f245e298] [cursor=pointer]:
+                      - /url: https://developers.facebook.com/apps/1787247626148051/roles/roles/
+                    - generic:
+                      - listitem:
+                        - generic: Roles
+                  - generic [ref=f245e303]:
+                    - link "Test users" [ref=f245e305] [cursor=pointer]:
+                      - /url: https://developers.facebook.com/apps/1787247626148051/roles/test-users/
+                    - generic:
+                      - listitem:
+                        - generic: Test users
+              - listitem [ref=f245e310]:
+                - link "Alert Inbox" [ref=f245e312] [cursor=pointer]:
+                  - /url: /apps/1787247626148051/alerts/
+                - generic:
+                  - listitem:
+                    - generic: Alert Inbox
+          - separator [ref=f245e318]
+          - generic [ref=f245e319]:
+            - link "Activity Log" [ref=f245e320] [cursor=pointer]:
+              - /url: /apps/1787247626148051/activity-log/
+            - button "Help" [ref=f245e327] [cursor=pointer]
+            - button "Open/close side nav" [ref=f245e335] [cursor=pointer]
+      - generic [ref=f245e41]:
+        - navigation "Breadcrumb" [ref=f245e43]:
+          - generic [ref=f245e44]:
+            - link [ref=f245e45] [cursor=pointer]:
+              - /url: /apps/1787247626148051/use_cases/
+              - heading "Use cases" [level=4] [ref=f245e46]
+            - heading "Customize" [level=4] [ref=f245e50]
+        - generic [ref=f245e53]:
+          - heading "Customize use case" [level=2] [ref=f245e54]
+          - generic [ref=f245e55]: Customize use case settings and permissions to make your app work the way you want it to.
+        - generic [ref=f245e56]:
+          - generic [ref=f245e347]:
+            - generic [ref=f245e349]:
+              - generic [ref=f245e350]: Use case switcher
+              - combobox "Use case switcher Facebook Login" [ref=f245e360] [cursor=pointer]:
+                - generic [ref=f245e361]: Facebook Login
+            - generic [ref=f245e373]:
+              - navigation "Main Use Cases" [ref=f245e377]:
+                - list [ref=f245e378]:
+                  - generic [ref=f245e379]:
+                    - listitem [ref=f245e381]:
+                      - link "Permissions and features" [ref=f245e383] [cursor=pointer]:
+                        - /url: /apps/1787247626148051/use_cases/customize/permissions/?use_case_enum=FB_LOGIN
+                      - generic:
+                        - listitem:
+                          - generic: Permissions and features
+                    - listitem [ref=f245e387]:
+                      - link "Settings" [ref=f245e389] [cursor=pointer]:
+                        - /url: /apps/1787247626148051/use_cases/customize/settings/?use_case_enum=FB_LOGIN
+                      - generic:
+                        - listitem:
+                          - generic: Settings
+                    - listitem [ref=f245e393]:
+                      - link "Quickstart" [ref=f245e395] [cursor=pointer]:
+                        - /url: /apps/1787247626148051/use_cases/customize/quickstart/?use_case_enum=FB_LOGIN
+                      - generic:
+                        - listitem:
+                          - generic: Quickstart
+                    - listitem [ref=f245e399]:
+                      - link "Webhooks" [ref=f245e401] [cursor=pointer]:
+                        - /url: /apps/1787247626148051/use_cases/customize/webhooks/?use_case_enum=WEBHOOKS
+                      - generic:
+                        - listitem:
+                          - generic: Webhooks
+              - generic [ref=f245e404]:
+                - separator [ref=f245e405]
+                - listitem [ref=f245e407]:
+                  - button "Add more to this use case" [ref=f245e409] [cursor=pointer]
+                  - generic:
+                    - listitem:
+                      - generic: Add more to this use case
+          - generic [ref=f245e414]:
+            - generic [ref=f245e416]:
+              - text: Easily add Facebook Login to your app with our
+              - link "Quickstart" [ref=f245e417] [cursor=pointer]:
+                - /url: /apps/1787247626148051/fb-login/quickstart/?use_case_enum=FB_LOGIN
+            - generic [ref=f245e418]:
+              - generic [ref=f245e419]:
+                - generic [ref=f245e420]: Client OAuth settings
+                - table [ref=f245e424]:
+                  - rowgroup [ref=f245e425]:
+                    - row [ref=f245e426]:
+                      - cell [ref=f245e427]:
+                        - table [ref=f245e428]:
+                          - rowgroup [ref=f245e429]:
+                            - row [ref=f245e430]:
+                              - cell "Yes No Client OAuth login Enables the standard OAuth client token flow. Secure your application and prevent abuse by locking down which token redirect URIs are allowed with the options below. Disable globally if not used." [ref=f245e431]:
+                                - generic:
+                                  - generic [ref=f245e434]:
+                                    - checkbox "Yes No" [checked] [ref=f245e435]
+                                    - generic [ref=f245e436] [cursor=pointer]:
+                                      - generic [ref=f245e437]: "Yes"
+                                      - generic [ref=f245e439]: "No"
+                                  - generic [ref=f245e440]:
+                                    - generic [ref=f245e441]: Client OAuth login
+                                    - generic [ref=f245e442]:
+                                      - text: Enables the standard OAuth client token flow. Secure your application and prevent abuse by locking down which token redirect URIs are allowed with the options below. Disable globally if not used.
+                                      - link [ref=f245e443] [cursor=pointer]:
+                                        - /url: /docs/facebook-login/security/#surfacearea
+                    - row [ref=f245e444]:
+                      - cell [ref=f245e445]:
+                        - table [ref=f245e446]:
+                          - rowgroup [ref=f245e447]:
+                            - row [ref=f245e448]:
+                              - cell "Yes No Web OAuth login Enables web-based Client OAuth Login." [ref=f245e449]:
+                                - generic:
+                                  - generic [ref=f245e452]:
+                                    - checkbox "Yes No" [checked] [ref=f245e453]
+                                    - generic [ref=f245e454] [cursor=pointer]:
+                                      - generic [ref=f245e455]: "Yes"
+                                      - generic [ref=f245e457]: "No"
+                                  - generic [ref=f245e458]:
+                                    - generic [ref=f245e459]: Web OAuth login
+                                    - generic [ref=f245e460]:
+                                      - text: Enables web-based Client OAuth Login.
+                                      - link [ref=f245e461] [cursor=pointer]:
+                                        - /url: /docs/facebook-login/security/#surfacearea
+                      - cell [ref=f245e462]:
+                        - table [ref=f245e463]:
+                          - rowgroup [ref=f245e464]:
+                            - row [ref=f245e465]:
+                              - cell "Yes No Enforce HTTPS Enforce the use of HTTPS for redirect URIs and the JavaScript SDK. Strongly recommended." [ref=f245e466]:
+                                - generic:
+                                  - generic [ref=f245e469]:
+                                    - checkbox "Yes No" [checked] [disabled] [ref=f245e470]
+                                    - generic:
+                                      - generic: "Yes"
+                                      - generic: "No"
+                                  - generic [ref=f245e471]:
+                                    - generic [ref=f245e472]: Enforce HTTPS
+                                    - generic [ref=f245e473]:
+                                      - text: Enforce the use of HTTPS for redirect URIs and the JavaScript SDK. Strongly recommended.
+                                      - link [ref=f245e474] [cursor=pointer]:
+                                        - /url: /docs/facebook-login/security/#surfacearea
+                    - row [ref=f245e475]:
+                      - cell [ref=f245e476]:
+                        - table [ref=f245e477]:
+                          - rowgroup [ref=f245e478]:
+                            - row [ref=f245e479]:
+                              - cell "Yes No Force Web OAuth reauthentication When on, prompts people to enter their Facebook password in order to log in on the web." [ref=f245e480]:
+                                - generic:
+                                  - generic [ref=f245e483]:
+                                    - checkbox "Yes No" [ref=f245e484]
+                                    - generic [ref=f245e485] [cursor=pointer]:
+                                      - generic [ref=f245e486]: "Yes"
+                                      - generic [ref=f245e488]: "No"
+                                  - generic [ref=f245e489]:
+                                    - generic [ref=f245e490]: Force Web OAuth reauthentication
+                                    - generic [ref=f245e491]:
+                                      - text: When on, prompts people to enter their Facebook password in order to log in on the web.
+                                      - link [ref=f245e492] [cursor=pointer]:
+                                        - /url: /docs/facebook-login/reauthentication/
+                      - cell [ref=f245e493]:
+                        - table [ref=f245e494]:
+                          - rowgroup [ref=f245e495]:
+                            - row [ref=f245e496]:
+                              - cell "Yes No Embedded browser OAuth login Enable webview Redirect URIs for Client OAuth Login." [ref=f245e497]:
+                                - generic:
+                                  - generic [ref=f245e500]:
+                                    - checkbox "Yes No" [ref=f245e501]
+                                    - generic [ref=f245e502] [cursor=pointer]:
+                                      - generic [ref=f245e503]: "Yes"
+                                      - generic [ref=f245e505]: "No"
+                                  - generic [ref=f245e506]:
+                                    - generic [ref=f245e507]: Embedded browser OAuth login
+                                    - generic [ref=f245e508]:
+                                      - text: Enable webview Redirect URIs for Client OAuth Login.
+                                      - link [ref=f245e509] [cursor=pointer]:
+                                        - /url: /docs/facebook-login/security/#surfacearea
+                    - row [ref=f245e510]:
+                      - cell [ref=f245e511]:
+                        - table [ref=f245e512]:
+                          - rowgroup [ref=f245e513]:
+                            - row [ref=f245e514]:
+                              - cell "Yes No Use Strict Mode for redirect URIs Only allow redirects that exactly match the Valid OAuth Redirect URIs. Strongly recommended." [ref=f245e515]:
+                                - generic:
+                                  - generic [ref=f245e518]:
+                                    - checkbox "Yes No" [checked] [disabled] [ref=f245e519]
+                                    - generic:
+                                      - generic: "Yes"
+                                      - generic: "No"
+                                  - generic [ref=f245e520]:
+                                    - generic [ref=f245e521]: Use Strict Mode for redirect URIs
+                                    - generic [ref=f245e522]:
+                                      - text: Only allow redirects that exactly match the Valid OAuth Redirect URIs. Strongly recommended.
+                                      - link [ref=f245e523] [cursor=pointer]:
+                                        - /url: /docs/facebook-login/security/#surfacearea
+                    - row [ref=f245e632]:
+                      - cell "Valid OAuth Redirect URIs A manually specified redirect_uri used with Login on the web must exactly match one of the URIs listed here. This list is also used by the JavaScript SDK for in-app browsers that suppress popups. https://developers.facebook.com/tools/explorer/callback Remove https://developers.facebook.com/tools/explorer/callback Copy to clipboard" [ref=f245e633]:
+                        - generic [ref=f245e526]:
+                          - generic [ref=f245e527]: Valid OAuth Redirect URIs
+                          - generic [ref=f245e529]:
+                            - text: A manually specified redirect_uri used with Login on the web must exactly match one of the URIs listed here. This list is also used by the JavaScript SDK for in-app browsers that suppress popups.
+                            - link [ref=f245e530] [cursor=pointer]:
+                              - /url: /docs/facebook-login/security/#strict_mode
+                          - generic [ref=f245e531]:
+                            - generic [ref=f245e537]:
+                              - generic [ref=f245e634]:
+                                - generic "https://developers.facebook.com/tools/explorer/callback" [ref=f245e635]
+                                - button "Remove https://developers.facebook.com/tools/explorer/callback" [ref=f245e636] [cursor=pointer]: Remove
+                              - combobox "Valid OAuth redirect URIs." [ref=f245e540]
+                            - button "Copy to clipboard" [ref=f245e543] [cursor=pointer]
+                    - row [ref=f245e548]:
+                      - cell [ref=f245e549]:
+                        - table [ref=f245e550]:
+                          - rowgroup [ref=f245e551]:
+                            - row [ref=f245e552]:
+                              - cell "Yes No Login from devices Enables the OAuth client login flow for devices like a smart TV" [ref=f245e553]:
+                                - generic:
+                                  - generic [ref=f245e556]:
+                                    - checkbox "Yes No" [ref=f245e557]
+                                    - generic [ref=f245e558] [cursor=pointer]:
+                                      - generic [ref=f245e559]: "Yes"
+                                      - generic [ref=f245e561]: "No"
+                                  - generic [ref=f245e562]:
+                                    - generic [ref=f245e563]: Login from devices
+                                    - generic [ref=f245e564]:
+                                      - text: Enables the OAuth client login flow for devices like a smart TV
+                                      - link [ref=f245e565] [cursor=pointer]:
+                                        - /url: /docs/facebook-login/using-login-with-devices/
+                      - cell [ref=f245e566]:
+                        - table [ref=f245e567]:
+                          - rowgroup [ref=f245e568]:
+                            - row [ref=f245e569]:
+                              - cell "Yes No Login with the JavaScript SDK Enables Login and signed-in functionality with the JavaScript SDK." [ref=f245e570]:
+                                - generic:
+                                  - generic [ref=f245e573]:
+                                    - checkbox "Yes No" [ref=f245e574]
+                                    - generic [ref=f245e575] [cursor=pointer]:
+                                      - generic [ref=f245e576]: "Yes"
+                                      - generic [ref=f245e578]: "No"
+                                  - generic [ref=f245e579]:
+                                    - generic [ref=f245e580]: Login with the JavaScript SDK
+                                    - generic [ref=f245e581]:
+                                      - text: Enables Login and signed-in functionality with the JavaScript SDK.
+                                      - link [ref=f245e582] [cursor=pointer]:
+                                        - /url: /docs/facebook-login/security/#enablejssdk
+                    - row [ref=f245e583]:
+                      - cell "Allowed Domains for the JavaScript SDK Login and signed-in functionality of the JavaScript SDK will only be available on these domains." [ref=f245e584]:
+                        - generic [ref=f245e585]:
+                          - generic [ref=f245e586]: Allowed Domains for the JavaScript SDK
+                          - generic [ref=f245e588]:
+                            - text: Login and signed-in functionality of the JavaScript SDK will only be available on these domains.
+                            - link [ref=f245e589] [cursor=pointer]:
+                              - /url: /docs/facebook-login/security/#enablejssdk
+                          - combobox "Allowed Domains for the JavaScript SDK" [ref=f245e598]
+              - generic [ref=f245e599]:
+                - generic [ref=f245e600]: Deauthorize
+                - generic [ref=f245e604]:
+                  - generic [ref=f245e605]: Deauthorize callback URL
+                  - textbox "What should we ping when a user deauthorizes your app?" [ref=f245e608]
+              - generic [ref=f245e609]:
+                - button "Discard" [ref=f245e610] [cursor=pointer]
+                - button "Save Changes" [active] [ref=f245e615] [cursor=pointer]
+            - generic [ref=f245e620]:
+              - generic [ref=f245e621]: Redirect URI Validator
+              - generic [ref=f245e625]:
+                - generic [ref=f245e626]:
+                  - generic [ref=f245e627]: Redirect URI to check
+                  - textbox "https://example.com/oauth.php" [ref=f245e630]
+                - button "Check URI" [ref=f245e631] [cursor=pointer]
+  - generic [ref=f245e638]: Found 1 result

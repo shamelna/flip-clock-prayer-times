@@ -1,0 +1,123 @@
+- generic [ref=f464e1]:
+  - generic [ref=f464e2]:
+    - generic:
+      - iframe
+    - generic:
+      - iframe
+    - generic:
+      - iframe
+    - generic:
+      - iframe
+    - generic [ref=f464e3]:
+      - generic [ref=f464e41]:
+        - generic [ref=f464e42]:
+          - link [ref=f464e44] [cursor=pointer]:
+            - /url: /?no_redirect=true
+            - img "Meta logo" [ref=f464e46]
+          - tablist [ref=f464e55]:
+            - link "My Apps" [ref=f464e56] [cursor=pointer]:
+              - /url: /apps/
+            - link "Required actions" [ref=f464e60] [cursor=pointer]:
+              - /url: /required-actions/
+            - tab "Docs" [ref=f464e64] [cursor=pointer]
+            - tab "Tools" [ref=f464e70] [cursor=pointer]
+            - tab "Support" [ref=f464e76] [cursor=pointer]
+        - generic [ref=f464e82]:
+          - generic [ref=f464e83]:
+            - generic [ref=f464e84]: Search input
+            - textbox "Search input" [ref=f464e100]:
+              - /placeholder: Search...
+          - link [ref=f464e103] [cursor=pointer]:
+            - /url: "#"
+          - link "Facebook" [ref=f464e108] [cursor=pointer]:
+            - /url: "#"
+            - img "Facebook" [ref=f464e113]
+      - generic [ref=f464e24]:
+        - generic [ref=f464e25]:
+          - heading "Edit Configuration" [level=1] [ref=f464e27]
+          - link "Cancel" [ref=f464e28] [cursor=pointer]:
+            - /url: /apps/2730059094093970/business-login/configurations/
+        - generic [ref=f464e115]:
+          - list [ref=f464e122]:
+            - listitem [ref=f464e123]:
+              - button "Name completed status" [ref=f464e124] [cursor=pointer]:
+                - generic [ref=f464e125]: Name
+            - listitem [ref=f464e133]:
+              - button "Login variation completed status" [ref=f464e134] [cursor=pointer]:
+                - generic [ref=f464e135]: Login variation
+            - listitem [ref=f464e143]:
+              - button "Access token completed status" [ref=f464e144] [cursor=pointer]:
+                - generic [ref=f464e145]: Access token
+            - listitem [ref=f464e153]:
+              - button "Assets skipped status" [disabled] [ref=f464e154]:
+                - generic [ref=f464e155]: Assets
+            - listitem [ref=f464e162]:
+              - button "Permissions incomplete status" [ref=f464e163] [cursor=pointer]:
+                - generic [ref=f464e164]: Permissions
+          - generic [ref=f464e174]:
+            - generic [ref=f464e177]:
+              - heading "Choose permissions" [level=3] [ref=f464e178]
+              - generic [ref=f464e179]: Users will be required to give this app every permission you select.
+            - generic [ref=f464e182]:
+              - generic [ref=f464e185]:
+                - heading "Some things you may want to know" [level=4] [ref=f464e196]
+                - generic [ref=f464e197]:
+                  - separator [ref=f464e198]
+                  - generic [ref=f464e200]:
+                    - text: Permissions in standard access will only be requested from people with roles on this app.
+                    - link "Learn about access levels." [ref=f464e201] [cursor=pointer]:
+                      - /url: /docs/graph-api/overview/access-levels/
+                - generic [ref=f464e202]:
+                  - separator [ref=f464e203]
+                  - generic [ref=f464e205]:
+                    - text: You can't select assets because you chose to use a user access token with this configuration.
+                    - link "Learn about user access tokens." [ref=f464e206] [cursor=pointer]:
+                      - /url: https://developers.facebook.com/docs/facebook-login/facebook-login-for-business/#user-access-tokens
+              - generic [ref=f464e209]:
+                - generic [ref=f464e212]:
+                  - generic [ref=f464e213]: Select permissions
+                  - generic [ref=f464e216]:
+                    - text: Certain permissions require other permissions in order to function as intended. If you select one of these permissions, we will automatically select the other permissions for you.
+                    - link "Learn about permission dependencies." [ref=f464e217] [cursor=pointer]:
+                      - /url: https://developers.facebook.com/docs/pages/overview/permissions-features/#permission-dependencies
+                - combobox "Select permissions 5 options selected" [expanded] [ref=f464e222] [cursor=pointer]:
+                  - generic [ref=f464e223]: 5 options selected
+                  - listbox "Select permissions" [ref=f464e233]:
+                    - generic [ref=f464e234]:
+                      - option "business_management" [ref=f464e235]:
+                        - generic [ref=f464e241]:
+                          - generic [ref=f464e242]: business_management
+                          - generic [ref=f464e244]: The business_management permission allows your app to read and write with the Business Manager API.
+                      - option "instagram_basic" [selected] [ref=f464e245]:
+                        - generic [ref=f464e254]:
+                          - generic [ref=f464e255]: instagram_basic
+                          - generic [ref=f464e257]: The instagram_basic permission allows your app to read an Instagram account profile's info and media.
+                      - option "instagram_content_publish" [ref=f464e258]:
+                        - generic [ref=f464e264]:
+                          - generic [ref=f464e265]: instagram_content_publish
+                          - generic [ref=f464e267]: The instagram_content_publish permission allows your app to create organic feed photo and video posts on behalf of a business user.
+                      - option "instagram_manage_comments" [active] [ref=f464e268]:
+                        - generic [ref=f464e274]:
+                          - generic [ref=f464e275]: instagram_manage_comments
+                          - generic [ref=f464e277]: The instagram_manage_comments permission allows your app to create, delete and hide comments on behalf of the Instagram account linked to a Page. Your app can also read and respond to public media and comments that a business has been photo tagged or @mentioned in.
+                      - option "pages_manage_engagement" [selected] [ref=f464e278]:
+                        - generic [ref=f464e287]:
+                          - generic [ref=f464e288]: pages_manage_engagement
+                          - generic [ref=f464e290]: The pages_manage_engagement permission allows your app to create, edit and delete comments posted on the Page.
+                      - option "pages_manage_posts" [selected] [ref=f464e291]:
+                        - generic [ref=f464e300]:
+                          - generic [ref=f464e301]: pages_manage_posts
+                          - generic [ref=f464e303]: The pages_manage_posts permission allows your app to create, edit and delete your Page posts.
+                      - option "pages_read_engagement" [selected] [ref=f464e304]:
+                        - generic [ref=f464e313]:
+                          - generic [ref=f464e314]: pages_read_engagement
+                          - generic [ref=f464e316]: The pages_read_engagement permission allows your app to read content (posts, photos, videos, events) posted by the Page, read followers data (including name, PSID), and profile picture, and read metadata and other insights about the Page.
+                      - option "pages_show_list" [selected] [ref=f464e317]:
+                        - generic [ref=f464e326]:
+                          - generic [ref=f464e327]: pages_show_list
+                          - generic [ref=f464e329]: The pages_show_list permission allows your app to access the list of Pages a person manages.
+            - generic [ref=f464e331]:
+              - button "Previous" [ref=f464e332] [cursor=pointer]
+              - button "Save" [ref=f464e337] [cursor=pointer]
+  - generic "Choose permissions" [ref=f464e343]:
+    - combobox "Select permissions" [expanded] [ref=f464e354]

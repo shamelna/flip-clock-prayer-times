@@ -1,0 +1,104 @@
+- generic [ref=f237e10]:
+  - generic [ref=f237e13]:
+    - generic [ref=f237e14]:
+      - link [ref=f237e16] [cursor=pointer]:
+        - /url: /?no_redirect=true
+        - img "Meta logo" [ref=f237e18]
+      - tablist [ref=f237e27]:
+        - link "My Apps" [ref=f237e28] [cursor=pointer]:
+          - /url: /apps/
+        - link "Required actions" [ref=f237e32] [cursor=pointer]:
+          - /url: /required-actions/
+        - tab "Docs" [ref=f237e36] [cursor=pointer]
+        - tab "Tools" [ref=f237e42] [cursor=pointer]
+        - tab "Support" [ref=f237e48] [cursor=pointer]
+    - generic [ref=f237e54]:
+      - generic [ref=f237e55]:
+        - generic [ref=f237e56]: Search input
+        - textbox "Search input" [ref=f237e72]:
+          - /placeholder: Search...
+      - link [ref=f237e75] [cursor=pointer]:
+        - /url: "#"
+      - link "Facebook" [ref=f237e80] [cursor=pointer]:
+        - /url: "#"
+        - img "Facebook" [ref=f237e85]
+  - generic [ref=f237e189]:
+    - heading "Create an app" [level=1] [ref=f237e191]
+    - generic [ref=f237e193]:
+      - list [ref=f237e205]:
+        - listitem [ref=f237e206]:
+          - button "App details completed status" [ref=f237e322] [cursor=pointer]:
+            - generic [ref=f237e208]: App details
+        - listitem [ref=f237e216]:
+          - button "Use cases completed status" [ref=f237e554] [cursor=pointer]:
+            - generic [ref=f237e218]: Use cases
+        - listitem [ref=f237e226]:
+          - button "Business completed status" [ref=f237e645] [cursor=pointer]:
+            - generic [ref=f237e228]: Business
+        - listitem [ref=f237e236]:
+          - button "Requirements completed status" [ref=f237e708] [cursor=pointer]:
+            - generic [ref=f237e238]: Requirements
+        - listitem [ref=f237e246]:
+          - button "Overview pending status" [ref=f237e247] [cursor=pointer]:
+            - generic [ref=f237e248]: Overview
+      - generic [ref=f237e716]:
+        - heading "Overview" [level=2] [ref=f237e719]
+        - generic [ref=f237e722]:
+          - generic [ref=f237e723]:
+            - heading "App details" [level=3] [ref=f237e724]
+            - generic [ref=f237e725]:
+              - generic [ref=f237e727]:
+                - heading "App Name" [level=4] [ref=f237e728]
+                - generic [ref=f237e729]: Nabaa Classic Login
+              - generic [ref=f237e732]:
+                - heading "App Email" [level=4] [ref=f237e733]
+                - generic [ref=f237e734]: eng.a.redwan@gmail.com
+          - generic [ref=f237e735]:
+            - heading "Use cases" [level=3] [ref=f237e736]
+            - generic [ref=f237e744]:
+              - heading "Authenticate and request data from users with Facebook Login" [level=4] [ref=f237e745]
+              - generic [ref=f237e746]:
+                - text: Our most common use case. A secure, fast way for users to log into your app or game and for the app to ask for permissions to access their data to personalize their experience.
+                - link "About Facebook Login" [ref=f237e747] [cursor=pointer]:
+                  - /url: https://www.facebook.com/docs/development/create-an-app/facebook-login-use-case/
+          - generic [ref=f237e748]:
+            - heading "Business" [level=3] [ref=f237e749]
+            - generic [ref=f237e750]: No business selected.
+          - generic [ref=f237e752]:
+            - heading "Requirements" [level=3] [ref=f237e753]
+            - generic [ref=f237e755]:
+              - generic [ref=f237e758]:
+                - generic [ref=f237e761]:
+                  - heading "Business verification" [level=4] [ref=f237e762]
+                  - generic [ref=f237e763]:
+                    - text: Verify your business as a business entity in order to access user data through Meta’s APIs.
+                    - link "About business verification." [ref=f237e764] [cursor=pointer]:
+                      - /url: https://developers.facebook.com/docs/development/release/business-verification
+                - generic [ref=f237e766]:
+                  - text: Required for
+                  - link "1 use case" [ref=f237e767] [cursor=pointer]:
+                    - /url: "#"
+              - generic [ref=f237e770]:
+                - generic [ref=f237e773]:
+                  - heading "App Review" [level=4] [ref=f237e774]
+                  - generic [ref=f237e775]:
+                    - text: Complete all required data usage, data handling and data protection questions, then submit for App Review.
+                    - link "About App Review." [ref=f237e776] [cursor=pointer]:
+                      - /url: https://www.facebook.com/docs/resp-plat-initiatives/app-review/
+                - generic [ref=f237e778]:
+                  - text: Required for
+                  - link "1 use case" [ref=f237e779] [cursor=pointer]:
+                    - /url: "#"
+          - generic [ref=f237e780]:
+            - text: By proceeding, you agree to the
+            - link "Meta Platform Terms" [ref=f237e781] [cursor=pointer]:
+              - /url: "#"
+            - text: and
+            - link "Developer Policies" [ref=f237e782] [cursor=pointer]:
+              - /url: "#"
+            - text: ", as well as all other applicable terms and policies."
+        - generic [ref=f237e783]:
+          - button "Cancel" [ref=f237e786] [cursor=pointer]
+          - generic [ref=f237e791]:
+            - button "Previous" [ref=f237e792] [cursor=pointer]
+            - button "Create app" [ref=f237e797] [cursor=pointer]

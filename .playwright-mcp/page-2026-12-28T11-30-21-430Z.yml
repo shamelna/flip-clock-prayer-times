@@ -1,0 +1,31 @@
+- generic [ref=f192e10]:
+  - generic [ref=f192e13]:
+    - generic [ref=f192e14]:
+      - progressbar [ref=f192e16]
+      - generic [ref=f192e17]:
+        - progressbar [ref=f192e18]
+        - progressbar
+        - progressbar
+        - progressbar
+        - progressbar
+    - generic [ref=f192e19]:
+      - progressbar
+      - progressbar
+      - progressbar
+  - generic [ref=f192e20]:
+    - generic [ref=f192e22]:
+      - progressbar [ref=f192e23]
+      - progressbar [ref=f192e33]
+    - generic [ref=f192e44]:
+      - navigation "Breadcrumb" [ref=f192e46]:
+        - generic [ref=f192e47]:
+          - link [ref=f192e48] [cursor=pointer]:
+            - /url: /apps/2730059094093970/use_cases/
+            - heading "Use cases" [level=4] [ref=f192e49]
+          - heading "Customize" [level=4] [ref=f192e53]
+      - generic [ref=f192e56]:
+        - heading "Customize use case" [level=2] [ref=f192e57]
+        - generic [ref=f192e58]: Customize use case settings and permissions to make your app work the way you want it to.
+      - generic [ref=f192e59]:
+        - progressbar [ref=f192e62]
+        - progressbar [ref=f192e68]

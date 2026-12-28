@@ -1,0 +1,7 @@
+- generic [ref=f258e11]:
+  - img "Facebook" [ref=f258e15]
+  - generic [ref=f258e16]:
+    - generic [ref=f258e22]:
+      - generic [ref=f258e23]: Invalid Request
+      - text: Unknown error
+    - button "OK" [ref=f258e26] [cursor=pointer]

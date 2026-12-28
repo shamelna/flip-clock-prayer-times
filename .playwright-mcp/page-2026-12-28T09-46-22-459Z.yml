@@ -1,0 +1,95 @@
+- generic [ref=f4e14]:
+  - generic [ref=f4e15]:
+    - complementary [ref=f4e19]:
+      - generic [ref=f4e23]:
+        - group [ref=f4e24]:
+          - generic [ref=f4e25]:
+            - img "Meta logo" [ref=f4e28]
+            - banner [ref=f4e34]:
+              - generic [ref=f4e37]:
+                - heading "Accounts Center" [level=1] [ref=f4e39]
+                - generic [ref=f4e43]:
+                  - text: Manage your connected experiences and account settings across Meta technologies.
+                  - link "Learn more about Accounts Center - link opens in new window" [ref=f4e45] [cursor=pointer]:
+                    - /url: https://help.instagram.com/1731078377046291/?locale=en_US&helpref=learn_more
+                    - text: Learn more
+        - group [ref=f4e46]:
+          - link "Profiles and personal details" [ref=f4e50] [cursor=pointer]:
+            - /url: /profiles/
+        - group [ref=f4e58]:
+          - generic [ref=f4e59]:
+            - heading "Account settings" [level=2] [ref=f4e61]
+            - link "Password and security" [ref=f4e65] [cursor=pointer]:
+              - /url: /password_and_security/
+            - link "Connected experiences" [ref=f4e75] [cursor=pointer]:
+              - /url: /connected_experiences/
+            - link "Your information and permissions" [ref=f4e85] [cursor=pointer]:
+              - /url: /info_and_permissions/
+            - link "Ad preferences" [ref=f4e97] [cursor=pointer]:
+              - /url: /ads/
+            - link "Meta Pay" [ref=f4e107] [cursor=pointer]:
+              - /url: /meta_pay_wallet/?referrer=accounts_center_home
+            - link "Subscriptions" [ref=f4e118] [cursor=pointer]:
+              - /url: /subscriptions/
+            - link "Manage accounts" [ref=f4e130] [cursor=pointer]:
+              - /url: /manage/
+    - separator [ref=f4e139]
+    - main [ref=f4e148]:
+      - main [ref=f4e149]:
+        - generic [ref=f4e151]:
+          - heading "Profiles and personal details" [active] [level=2] [ref=f4e152]
+          - generic [ref=f4e154]: Review the profiles and personal details you’ve added to this Accounts Center. Add more profiles by adding your accounts.
+        - heading "Profiles" [level=2] [ref=f4e158]
+        - list [ref=f4e163]:
+          - listitem [ref=f4e164]:
+            - link "Ahmed Redwan Facebook" [ref=f4e165] [cursor=pointer]:
+              - /url: /profiles/1319786141/
+              - generic [ref=f4e187]:
+                - generic [ref=f4e188]: Ahmed Redwan
+                - generic [ref=f4e189]: Facebook
+          - separator [aria-hidden] [ref=f4e193]
+          - listitem [ref=f4e194]:
+            - link "ahmed.redwan.10 Instagram" [ref=f4e195] [cursor=pointer]:
+              - /url: /profiles/17841407328340819/
+              - generic [ref=f4e216]:
+                - generic [ref=f4e217]: ahmed.redwan.10
+                - generic [ref=f4e218]: Instagram
+          - separator [aria-hidden] [ref=f4e222]
+          - listitem [ref=f4e223]:
+            - button "Add accounts" [ref=f4e224] [cursor=pointer]
+        - heading "Pages you manage" [level=2] [ref=f4e233]
+        - list [ref=f4e238]:
+          - listitem [ref=f4e239]:
+            - button "See all Pages 6" [ref=f4e240] [cursor=pointer]:
+              - generic [ref=f4e241]:
+                - generic [ref=f4e261]: See all Pages
+                - generic [ref=f4e265]: "6"
+        - generic [ref=f4e271]:
+          - text: You can now see your Facebook Pages in this Accounts Center.
+          - link "Learn more about Accounts Center - link opens in new window" [ref=f4e273] [cursor=pointer]:
+            - /url: https://www.meta.com/help/accounts-center/2036786506898270
+            - text: Learn more
+        - generic [ref=f4e275]:
+          - heading "Personal details" [level=2] [ref=f4e278]
+          - list [ref=f4e284]:
+            - listitem [ref=f4e285]:
+              - button "Contact info eng.a.redwan@gmail.com, +61473649237" [ref=f4e286] [cursor=pointer]:
+                - generic [ref=f4e291]:
+                  - generic [ref=f4e292]: Contact info
+                  - generic [ref=f4e293]: eng.a.redwan@gmail.com, +61473649237
+            - separator [aria-hidden] [ref=f4e298]
+            - listitem [ref=f4e299]:
+              - button "Birthday August 25, 1985" [ref=f4e300] [cursor=pointer]:
+                - generic [ref=f4e305]:
+                  - generic [ref=f4e306]: Birthday
+                  - generic [ref=f4e307]: August 25, 1985
+        - generic [ref=f4e313]:
+          - heading "More from Meta" [level=2] [ref=f4e316]
+          - generic [ref=f4e318]:
+            - link "Meta Verified" [ref=f4e319] [cursor=pointer]:
+              - /url: /meta_verified/?entrypoint=accounts_center_more_from_meta
+            - link "Meta One" [ref=f4e327] [cursor=pointer]:
+              - /url: /meta_one/?entrypoint=meta_one_accounts_center_more_from_meta
+            - link "AI Glasses" [ref=f4e335] [cursor=pointer]:
+              - /url: https://www.meta.com/ai-glasses/?utm_source=instagram&utm_medium=growth_social&utm_campaign=account_center_meta_product&utm_content=ai_glasses_tile&utm_placement=instagram_account_center_web
+  - button "Back to Instagram Settings" [ref=f4e345] [cursor=pointer]

@@ -1,0 +1,232 @@
+- generic [ref=f220e1]:
+  - generic [ref=f220e2]:
+    - generic:
+      - iframe
+    - generic:
+      - iframe
+    - generic:
+      - iframe
+    - generic:
+      - iframe
+    - generic [ref=f220e3]:
+      - generic [ref=f220e9]:
+        - generic [ref=f220e10]:
+          - link [ref=f220e12] [cursor=pointer]:
+            - /url: /?no_redirect=true
+            - img "Meta logo" [ref=f220e14]
+          - tablist [ref=f220e23]:
+            - link "My Apps" [ref=f220e24] [cursor=pointer]:
+              - /url: /apps/
+            - link "Required actions" [ref=f220e28] [cursor=pointer]:
+              - /url: /required-actions/
+            - tab "Docs" [ref=f220e32] [cursor=pointer]
+            - tab "Tools" [selected] [ref=f220e38] [cursor=pointer]
+            - tab "Support" [ref=f220e44] [cursor=pointer]
+        - generic [ref=f220e50]:
+          - generic [ref=f220e51]:
+            - generic [ref=f220e52]: Search input
+            - textbox "Search input" [ref=f220e68]:
+              - /placeholder: Search...
+          - link [ref=f220e71] [cursor=pointer]:
+            - /url: "#"
+          - link "Facebook" [ref=f220e76] [cursor=pointer]:
+            - /url: "#"
+            - img "Facebook" [ref=f220e81]
+      - generic [ref=f220e87]:
+        - generic [ref=f220e88]: Graph API Explorer
+        - generic [ref=f220e95]:
+          - generic [ref=f220e96]:
+            - generic [ref=f220e97]:
+              - button "Favorites" [ref=f220e99] [cursor=pointer]
+              - generic [ref=f220e106]:
+                - generic [ref=f220e108]:
+                  - generic [ref=f220e109]: HTTP method
+                  - combobox "HTTP method GET" [ref=f220e119] [cursor=pointer]:
+                    - generic [ref=f220e120]: GET
+                - generic [ref=f220e131]:
+                  - link "← graph." [ref=f220e132] [cursor=pointer]:
+                    - /url: "#"
+                  - generic [ref=f220e134]:
+                    - generic [ref=f220e135]: Graph domain
+                    - combobox "Graph domain .facebook.com/" [ref=f220e145] [cursor=pointer]:
+                      - generic [ref=f220e146]: .facebook.com/
+                - generic [ref=f220e157]:
+                  - generic [ref=f220e158]: API version
+                  - combobox "API version v27.0" [ref=f220e168] [cursor=pointer]:
+                    - generic [ref=f220e169]: v27.0
+                - generic [ref=f220e179]: /
+                - generic [ref=f220e180]:
+                  - combobox [ref=f220e183]: me?fields=id,name
+                  - button "Remove" [ref=f220e184] [cursor=pointer]
+                - generic [ref=f220e186] [cursor=pointer]
+            - button "Submit" [ref=f220e188] [cursor=pointer]
+          - generic [ref=f220e194]:
+            - generic [ref=f220e198]:
+              - generic:
+                - generic:
+                  - list
+            - generic [ref=f220e199]:
+              - generic [ref=f220e204]:
+                - generic:
+                  - generic:
+                    - button "Learn about this new feature" [ref=f220e205] [cursor=pointer]
+                    - button "Close popup and return" [ref=f220e207] [cursor=pointer]
+                - generic [ref=f220e214]:
+                  - button [ref=f220e215]:
+                    - button "Copy Debug Information" [disabled] [ref=f220e217]
+                  - button "Get Code" [disabled] [ref=f220e222]
+                  - button "Save Session" [disabled] [ref=f220e229]
+              - generic [ref=f220e239]:
+                - heading "Access Token" [level=4] [ref=f220e240]
+                - generic [ref=f220e242]:
+                  - generic [ref=f220e243]:
+                    - generic [ref=f220e245]:
+                      - generic [ref=f220e246]: Access Token
+                      - textbox "Access Token" [ref=f220e262]
+                    - button "Copy Token" [ref=f220e264] [cursor=pointer]
+                    - generic [ref=f220e271] [cursor=pointer]
+                  - button "Generate Access Token" [ref=f220e272] [cursor=pointer]
+                - generic [ref=f220e277]: Meta App
+                - generic [ref=f220e278]:
+                  - generic [ref=f220e279]: Meta App
+                  - combobox "Meta App Nabaa Azim Publisher" [ref=f220e289] [cursor=pointer]:
+                    - generic [ref=f220e290]: Nabaa Azim Publisher
+                - generic [ref=f220e300]: User or Page
+                - generic [ref=f220e301]:
+                  - generic:
+                    - generic:
+                      - button "Learn about this new feature" [ref=f220e302] [cursor=pointer]
+                      - button "Close popup and return" [ref=f220e304] [cursor=pointer]
+                  - generic [ref=f220e305]:
+                    - generic [ref=f220e306]: Get Token
+                    - combobox "Get Token Get Token" [ref=f220e316] [cursor=pointer]:
+                      - generic [ref=f220e317]: Get Token
+                - generic [ref=f220e330]:
+                  - radio "Permissions" [ref=f220e331] [cursor=pointer]
+                  - radio "Configurations" [checked] [active] [ref=f220e334]
+                - generic [ref=f220e539]:
+                  - heading [level=4] [ref=f220e540]:
+                    - text: Configuration
+                    - link "Learn about configurations" [ref=f220e542] [cursor=pointer]:
+                      - /url: https://developers.facebook.com/docs/facebook-login/facebook-login-for-business/#create-a-configuration
+                  - generic [ref=f220e544]:
+                    - generic [ref=f220e545]: Configuration
+                    - combobox "Configuration Nabaa page publisher - 2410513473031776" [ref=f220e555] [cursor=pointer]:
+                      - generic [ref=f220e556]: Nabaa page publisher - 2410513473031776
+                  - heading "Type of token" [level=4] [ref=f220e566]
+                  - generic [ref=f220e567]: User access token
+                  - heading "Permissions" [level=4] [ref=f220e569]
+                  - list [ref=f220e571]:
+                    - listitem [ref=f220e572]:
+                      - generic [ref=f220e573]: pages_show_list
+                    - listitem [ref=f220e574]:
+                      - generic [ref=f220e575]: pages_manage_posts
+                    - listitem [ref=f220e576]:
+                      - generic [ref=f220e577]: pages_manage_engagement
+                    - listitem [ref=f220e578]:
+                      - generic [ref=f220e579]: instagram_basic
+                    - listitem [ref=f220e580]:
+                      - generic [ref=f220e581]: instagram_content_publish
+                    - listitem [ref=f220e582]:
+                      - generic [ref=f220e583]: instagram_manage_comments
+                    - listitem [ref=f220e584]:
+                      - generic [ref=f220e585]: business_management
+      - contentinfo [ref=f220e385]:
+        - generic [ref=f220e386]:
+          - separator [aria-hidden] [ref=f220e387]
+          - generic [ref=f220e389]:
+            - generic [ref=f220e391]:
+              - generic [ref=f220e393]:
+                - img "Meta" [ref=f220e538]
+                - list [ref=f220e396]:
+                  - listitem [ref=f220e397]:
+                    - link "Facebook" [ref=f220e398] [cursor=pointer]:
+                      - /url: https://www.facebook.com/MetaforDevelopers
+                  - listitem [ref=f220e401]:
+                    - link "Instagram" [ref=f220e402] [cursor=pointer]:
+                      - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.instagram.com%2Fmetafordevelopers%2F%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgNicmlkETFMZWd1c2pXVUx3c0tmUEZZc3J0YwZhcHBfaWQBMAABH-mWjD2cB7d4X0abrvdTp6wRZSjUG0eHOXJYGDhI_FY1SvHTV091pe9WTUDu_aem_Xd9rfU65Skw7p15_Oc0MVw&h=AUDR7qRfh3wllRx8IoQfZO2rr9jqVEdSoTdTnO4-dGJqFU0YRCULMQdeb7bk_As91ouhdctgdVBlOPMKYAvjJVs-TSuql69R6C2qBISOsUuhwU6C_o0dMZRo3AY4Yt_6dlg
+                  - listitem [ref=f220e407]:
+                    - link "X" [ref=f220e408] [cursor=pointer]:
+                      - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Ftwitter.com%2Fmetafordevs%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgNicmlkETFMZWd1c2pXVUx3c0tmUEZZc3J0YwZhcHBfaWQBMAABH82KdNt9INKx5njFHpR-QcJMAmpLqUc0lUUza0egGw73Bsyhw_IzAZwT2hjf_aem_L61iWHhlksEEfmuf_KA0Vw&h=AUDR7qRfh3wllRx8IoQfZO2rr9jqVEdSoTdTnO4-dGJqFU0YRCULMQdeb7bk_As91ouhdctgdVBlOPMKYAvjJVs-TSuql69R6C2qBISOsUuhwU6C_o0dMZRo3AY4Yt_6dlg
+                  - listitem [ref=f220e411]:
+                    - link "YouTube" [ref=f220e412] [cursor=pointer]:
+                      - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.youtube.com%2FMetaDevelopers%2F%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgNicmlkETFMZWd1c2pXVUx3c0tmUEZZc3J0YwZhcHBfaWQBMAABH-mWjD2cB7d4X0abrvdTp6wRZSjUG0eHOXJYGDhI_FY1SvHTV091pe9WTUDu_aem_Xd9rfU65Skw7p15_Oc0MVw&h=AUDR7qRfh3wllRx8IoQfZO2rr9jqVEdSoTdTnO4-dGJqFU0YRCULMQdeb7bk_As91ouhdctgdVBlOPMKYAvjJVs-TSuql69R6C2qBISOsUuhwU6C_o0dMZRo3AY4Yt_6dlg
+              - generic [ref=f220e416]:
+                - generic [ref=f220e419]:
+                  - heading "Build with Meta" [level=2] [ref=f220e420]
+                  - list [ref=f220e423]:
+                    - listitem [ref=f220e424]:
+                      - link "AI" [ref=f220e427] [cursor=pointer]:
+                        - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.llama.com%2F%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgNicmlkETFMZWd1c2pXVUx3c0tmUEZZc3J0YwZhcHBfaWQBMAABH466-IT3J8p9cZhII207sx-pTvDdJPGfkkRQm0xfFQku_tce8T37lw8_N098_aem_K3B7zFd1D5vjyCudZrmQaw&h=AUDR7qRfh3wllRx8IoQfZO2rr9jqVEdSoTdTnO4-dGJqFU0YRCULMQdeb7bk_As91ouhdctgdVBlOPMKYAvjJVs-TSuql69R6C2qBISOsUuhwU6C_o0dMZRo3AY4Yt_6dlg
+                    - listitem [ref=f220e428]:
+                      - link "Meta Horizon" [ref=f220e431] [cursor=pointer]:
+                        - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fdevelopers.meta.com%2Fhorizon%2F%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgNicmlkETFMZWd1c2pXVUx3c0tmUEZZc3J0YwZhcHBfaWQBMAABHz1yCxKtmNwgWZqHt0NI4UFwlHs6d5prNnioMCI8ME5snMTeGFrcX2YKmL9W_aem_2ZZ6qL26-9tuvJ_xBTynZQ&h=AUDR7qRfh3wllRx8IoQfZO2rr9jqVEdSoTdTnO4-dGJqFU0YRCULMQdeb7bk_As91ouhdctgdVBlOPMKYAvjJVs-TSuql69R6C2qBISOsUuhwU6C_o0dMZRo3AY4Yt_6dlg
+                    - listitem [ref=f220e432]:
+                      - link "Social technologies" [ref=f220e435] [cursor=pointer]:
+                        - /url: /social-technologies/
+                    - listitem [ref=f220e436]:
+                      - link "Wearables" [ref=f220e439] [cursor=pointer]:
+                        - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fdevelopers.meta.com%2Fwearables%2F%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgNicmlkETFMZWd1c2pXVUx3c0tmUEZZc3J0YwZhcHBfaWQBMAABHz3r69o6P4c8D7iCJaQKMpqXSh59XOo60ZDBWxgXyfv8ZfiT8lNQ9LWg7lGN_aem_ZO3MgVOyFeqVQNMDTwzIkg&h=AUDR7qRfh3wllRx8IoQfZO2rr9jqVEdSoTdTnO4-dGJqFU0YRCULMQdeb7bk_As91ouhdctgdVBlOPMKYAvjJVs-TSuql69R6C2qBISOsUuhwU6C_o0dMZRo3AY4Yt_6dlg
+                - generic [ref=f220e442]:
+                  - heading "News" [level=2] [ref=f220e443]
+                  - list [ref=f220e446]:
+                    - listitem [ref=f220e447]:
+                      - link "Meta for Developers" [ref=f220e450] [cursor=pointer]:
+                        - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fdevelopers.meta.com%2Fblog%2F%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgNicmlkETFMZWd1c2pXVUx3c0tmUEZZc3J0YwZhcHBfaWQBMAABH_etwLd5LqPTPGGfoktwjtIf---JSV6fRwug0Lz5uIGApgzaAVhL3FDZMSlL_aem_aB4VQW4N7Q88p0z-H55u1g&h=AUDR7qRfh3wllRx8IoQfZO2rr9jqVEdSoTdTnO4-dGJqFU0YRCULMQdeb7bk_As91ouhdctgdVBlOPMKYAvjJVs-TSuql69R6C2qBISOsUuhwU6C_o0dMZRo3AY4Yt_6dlg
+                    - listitem [ref=f220e451]:
+                      - link "Blog" [ref=f220e454] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f220e455]:
+                      - link "Success stories" [ref=f220e458] [cursor=pointer]:
+                        - /url: /success-stories/
+                - generic [ref=f220e461]:
+                  - heading "Support" [level=2] [ref=f220e462]
+                  - list [ref=f220e465]:
+                    - listitem [ref=f220e466]:
+                      - link "Developer Support" [ref=f220e469] [cursor=pointer]:
+                        - /url: /support/
+                    - listitem [ref=f220e470]:
+                      - link "Bug tool" [ref=f220e473] [cursor=pointer]:
+                        - /url: /support/bugs/
+                    - listitem [ref=f220e474]:
+                      - link "Platform status" [ref=f220e477] [cursor=pointer]:
+                        - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fmetastatus.com%2F%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgNicmlkETFMZWd1c2pXVUx3c0tmUEZZc3J0YwZhcHBfaWQBMAABH466-IT3J8p9cZhII207sx-pTvDdJPGfkkRQm0xfFQku_tce8T37lw8_N098_aem_K3B7zFd1D5vjyCudZrmQaw&h=AUDR7qRfh3wllRx8IoQfZO2rr9jqVEdSoTdTnO4-dGJqFU0YRCULMQdeb7bk_As91ouhdctgdVBlOPMKYAvjJVs-TSuql69R6C2qBISOsUuhwU6C_o0dMZRo3AY4Yt_6dlg
+                    - listitem [ref=f220e478]:
+                      - link "Developer community forum" [ref=f220e481] [cursor=pointer]:
+                        - /url: https://www.facebook.com/groups/fbdevelopers/
+                    - listitem [ref=f220e482]:
+                      - link "Report an incident" [ref=f220e485] [cursor=pointer]:
+                        - /url: /incident/report/
+                - generic [ref=f220e488]:
+                  - heading "About us" [level=2] [ref=f220e489]
+                  - list [ref=f220e492]:
+                    - listitem [ref=f220e493]:
+                      - link "About" [ref=f220e496] [cursor=pointer]:
+                        - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fabout.fb.com%2F&h=AUDR7qRfh3wllRx8IoQfZO2rr9jqVEdSoTdTnO4-dGJqFU0YRCULMQdeb7bk_As91ouhdctgdVBlOPMKYAvjJVs-TSuql69R6C2qBISOsUuhwU6C_o0dMZRo3AY4Yt_6dlg
+                    - listitem [ref=f220e497]:
+                      - link "Careers" [ref=f220e500] [cursor=pointer]:
+                        - /url: https://www.facebook.com/careers
+                - generic [ref=f220e503]:
+                  - heading "Terms and policies" [level=2] [ref=f220e504]
+                  - list [ref=f220e507]:
+                    - listitem [ref=f220e508]:
+                      - link "Responsible platform initiatives" [ref=f220e511] [cursor=pointer]:
+                        - /url: /products/responsible-platform-initiatives/
+                    - listitem [ref=f220e512]:
+                      - link "Platform terms" [ref=f220e515] [cursor=pointer]:
+                        - /url: /terms/dfc_platform_terms/
+                    - listitem [ref=f220e516]:
+                      - link "Developer policies" [ref=f220e519] [cursor=pointer]:
+                        - /url: /devpolicy/
+                    - listitem [ref=f220e520]:
+                      - link "Privacy policy" [ref=f220e523] [cursor=pointer]:
+                        - /url: https://www.facebook.com/about/privacy
+                    - listitem [ref=f220e524]:
+                      - link "Cookies" [ref=f220e527] [cursor=pointer]:
+                        - /url: https://www.facebook.com/help/cookies
+            - button "Change language" [ref=f220e533] [cursor=pointer]:
+              - generic [ref=f220e534]: English (US)
+  - generic:
+    - region "Learn about this new feature"
+  - generic:
+    - region "Learn about this new feature"

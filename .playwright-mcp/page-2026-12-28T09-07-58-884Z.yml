@@ -1,0 +1,136 @@
+- generic [ref=f47e10]:
+  - navigation "Navigation within settings" [ref=f47e11]:
+    - generic [ref=f47e12]:
+      - heading "Settings & privacy" [level=1] [ref=f47e20]
+      - combobox "Search settings" [ref=f47e28]
+      - generic [ref=f47e35]:
+        - heading "Settings & privacy" [level=2] [ref=f47e47]
+        - generic [ref=f47e53]:
+          - generic [ref=f47e60]:
+            - heading "Preferences" [level=3] [ref=f47e65]
+            - generic [ref=f47e68]: Customize your experience on Facebook.
+          - list [ref=f47e73]:
+            - listitem [ref=f47e74]:
+              - link "Reaction preferences settings" [ref=f47e80] [cursor=pointer]:
+                - /url: https://www.facebook.com/settings/?tab=reaction_preferences
+                - generic [ref=f47e81]: Reaction preferences
+            - listitem [ref=f47e90]:
+              - link "Notifications settings" [ref=f47e96] [cursor=pointer]:
+                - /url: https://www.facebook.com/settings/?tab=notifications
+                - generic [ref=f47e97]: Notifications
+            - listitem [ref=f47e106]:
+              - link "Accessibility settings" [ref=f47e112] [cursor=pointer]:
+                - /url: https://www.facebook.com/settings/?tab=accessibility
+                - generic [ref=f47e113]: Accessibility
+            - listitem [ref=f47e122]:
+              - link "Media settings" [ref=f47e128] [cursor=pointer]:
+                - /url: https://www.facebook.com/settings/?tab=videos
+                - generic [ref=f47e129]: Media
+            - listitem [ref=f47e138]:
+              - link "Dark mode settings" [ref=f47e144] [cursor=pointer]:
+                - /url: https://www.facebook.com/settings/?tab=dark_mode_category
+                - generic [ref=f47e145]: Dark mode
+            - listitem [ref=f47e154]:
+              - button "Dashboards" [ref=f47e161] [cursor=pointer]
+            - listitem [ref=f47e171]:
+              - link "Ads in content you create settings" [ref=f47e177] [cursor=pointer]:
+                - /url: https://www.facebook.com/settings/?tab=creator_in_content_ads
+                - generic [ref=f47e178]: Ads in content you create
+        - generic [ref=f47e188]:
+          - generic [ref=f47e195]:
+            - heading "Audience and visibility" [level=3] [ref=f47e200]
+            - generic [ref=f47e203]: Control who can see what you share on Facebook.
+          - list [ref=f47e208]:
+            - listitem [ref=f47e209]:
+              - link "Page details" [ref=f47e216] [cursor=pointer]:
+                - /url: https://www.facebook.com/me/about/
+            - listitem [ref=f47e226]:
+              - link "How people find and contact you settings" [ref=f47e232] [cursor=pointer]:
+                - /url: https://www.facebook.com/settings/?tab=how_people_find_and_contact_you
+                - generic [ref=f47e233]: How people find and contact you
+            - listitem [ref=f47e242]:
+              - link "Posts settings" [ref=f47e248] [cursor=pointer]:
+                - /url: https://www.facebook.com/settings/?tab=posts
+                - generic [ref=f47e249]: Posts
+            - listitem [ref=f47e258]:
+              - link "Stories settings" [ref=f47e264] [cursor=pointer]:
+                - /url: https://www.facebook.com/settings/?tab=stories
+                - generic [ref=f47e265]: Stories
+            - listitem [ref=f47e274]:
+              - link "Page setup settings" [ref=f47e280] [cursor=pointer]:
+                - /url: https://www.facebook.com/settings/?tab=pages
+                - generic [ref=f47e281]: Page setup
+            - listitem [ref=f47e290]:
+              - link "Reels settings" [ref=f47e296] [cursor=pointer]:
+                - /url: https://www.facebook.com/settings/?tab=reels
+                - generic [ref=f47e297]: Reels
+            - listitem [ref=f47e306]:
+              - link "Followers and public content settings" [ref=f47e312] [cursor=pointer]:
+                - /url: https://www.facebook.com/settings/?tab=followers_and_public_content
+                - generic [ref=f47e313]: Followers and public content
+            - listitem [ref=f47e322]:
+              - link "Page and tagging settings" [ref=f47e328] [cursor=pointer]:
+                - /url: https://www.facebook.com/settings/?tab=profile_and_tagging
+                - generic [ref=f47e329]: Page and tagging
+            - listitem [ref=f47e338]:
+              - link "Blocking settings" [ref=f47e344] [cursor=pointer]:
+                - /url: https://www.facebook.com/settings/?tab=blocking
+                - generic [ref=f47e345]: Blocking
+        - generic [ref=f47e355]:
+          - generic [ref=f47e362]:
+            - heading "Payments" [level=3] [ref=f47e367]
+            - generic [ref=f47e370]: Manage your payment info and activity.
+          - link "Ads payments" [ref=f47e382] [cursor=pointer]:
+            - /url: https://www.facebook.com/billing_hub/payment_settings/?asset_id=711429609247596&placement=fb_payment_settings
+        - generic [ref=f47e393]:
+          - generic [ref=f47e400]:
+            - heading "Permissions" [level=3] [ref=f47e405]
+            - generic [ref=f47e408]: Manage what info Facebook uses to make your experience better, like your interests and location.
+          - link "Linked accounts settings" [ref=f47e419] [cursor=pointer]:
+            - /url: https://www.facebook.com/settings/?tab=linked_profiles
+            - generic [ref=f47e420]: Linked accounts
+        - generic [ref=f47e430]:
+          - generic [ref=f47e437]:
+            - heading "Your information" [level=3] [ref=f47e442]
+            - generic [ref=f47e445]: Access a log of your activity and controls to manage your Facebook information.
+          - list [ref=f47e450]:
+            - listitem [ref=f47e451]:
+              - link "Activity log" [ref=f47e458] [cursor=pointer]:
+                - /url: https://www.facebook.com/100075537623127/allactivity/?category_key=ALL&entry_point=settings_yfi&should_load_landing_page=1
+            - listitem [ref=f47e468]:
+              - link "Access and control" [ref=f47e475] [cursor=pointer]:
+                - /url: https://www.facebook.com/deactivate_delete_account/
+            - listitem [ref=f47e485]:
+              - link "Download your information" [ref=f47e492] [cursor=pointer]:
+                - /url: https://www.facebook.com/dyi/?referrer=www_settings
+        - generic [ref=f47e503]:
+          - heading "Community Standards and legal policies" [level=3] [ref=f47e515]
+          - list [ref=f47e520]:
+            - listitem [ref=f47e521]:
+              - link "Terms of Service" [ref=f47e528] [cursor=pointer]:
+                - /url: https://www.facebook.com/policies_center/?ref=pf
+            - listitem [ref=f47e538]:
+              - link "Privacy Policy" [ref=f47e545] [cursor=pointer]:
+                - /url: https://www.facebook.com/privacy/policy/?entry_point=facebook_settings
+            - listitem [ref=f47e555]:
+              - link "Cookies policy" [ref=f47e562] [cursor=pointer]:
+                - /url: https://www.facebook.com/privacy/policies/cookies/?entry_point=facebook_settings
+            - listitem [ref=f47e572]:
+              - link "Community Standards" [ref=f47e579] [cursor=pointer]:
+                - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Ftransparency.meta.com%2Fpolicies%2Fcommunity-standards%2F%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgFicmlkETFyMTFlS1BmQVVKT2U1bWxIc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHyADFbZgzG9DiszDADYxg6IvuoMs9T5QU2pqgDU0zFcJX60-G3i1IVauOW1m_aem_z7CzLm4Bvw_E5EFPMUnwGg&h=AUCx5j5sNheZr-B15fNZ0FP2S7bKilE8FCiOUktbAZXautExpL7MR9EYLVgavb61dTYK9_gQ90kvTzlvT5NthA3xItioW0neKVSLiHwi0kALv6Y0VrsHrFtiSRAHarsvYyBVcw
+  - main "Settings" [ref=f47e589]:
+    - generic [ref=f47e599]:
+      - heading "Linked accounts" [level=3] [ref=f47e611]
+      - list [ref=f47e618]:
+        - listitem [ref=f47e619]:
+          - link "Instagram Connected to @nabaaazim1153" [active] [ref=f47e626] [cursor=pointer]:
+            - /url: https://www.facebook.com/settings/?tab=linked_instagram
+            - generic [ref=f47e631]:
+              - generic [ref=f47e632]: Instagram
+              - generic [ref=f47e634]: Connected to @nabaaazim1153
+        - listitem [ref=f47e641]:
+          - link "WhatsApp Not connected" [ref=f47e648] [cursor=pointer]:
+            - /url: https://www.facebook.com/settings/?tab=linked_whatsapp
+            - generic [ref=f47e653]:
+              - generic [ref=f47e654]: WhatsApp
+              - generic [ref=f47e656]: Not connected

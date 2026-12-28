@@ -1,0 +1,42 @@
+- generic [ref=f43e5]:
+  - banner:
+    - generic [ref=f43e6]:
+      - generic:
+        - generic:
+          - button [disabled] [aria-hidden]
+      - link "Facebook" [ref=f43e7] [cursor=pointer]:
+        - /url: /
+    - status "Loading..." [ref=f43e14]
+    - navigation "Facebook" [ref=f43e18]:
+      - list [ref=f43e19]:
+        - listitem [ref=f43e20]:
+          - status "Loading..." [ref=f43e22]
+        - listitem [ref=f43e23]:
+          - status "Loading..." [ref=f43e25]
+        - listitem [ref=f43e26]:
+          - status "Loading..." [ref=f43e28]
+        - listitem [ref=f43e29]:
+          - status "Loading..." [ref=f43e31]
+        - listitem [ref=f43e32]:
+          - status "Loading..." [ref=f43e34]
+    - navigation "Account Controls and Settings" [ref=f43e36]:
+      - button "Facebook menu" [ref=f43e41] [cursor=pointer]
+      - link "Messenger" [ref=f43e45] [cursor=pointer]:
+        - /url: https://business.facebook.com/latest/inbox/all/?nav_ref=manage_page_ap_plus_inbox_message_button&asset_id=111845231307052
+        - link "Messenger" [ref=f43e47]:
+          - /url: https://business.facebook.com/latest/inbox/all/?nav_ref=manage_page_ap_plus_inbox_message_button&asset_id=111845231307052
+      - button "Notifications" [ref=f43e54] [cursor=pointer]
+      - button "Account, your profile" [ref=f43e59] [cursor=pointer]:
+        - img "Your profile" [ref=f43e61]
+  - main [ref=f43e76]:
+    - generic [ref=f43e77]:
+      - generic [ref=f43e78]:
+        - generic [ref=f43e85]:
+          - heading "This Page Isn't Available" [level=2] [ref=f43e87]
+          - generic [ref=f43e89]: The link may be broken, or the page may have been removed. Check to see if the link you're trying to open is correct.
+        - link "Go to Feed" [ref=f43e92] [cursor=pointer]:
+          - /url: /
+      - generic [ref=f43e96]:
+        - button "Go back" [ref=f43e97] [cursor=pointer]
+        - link "Visit Help Center" [ref=f43e100] [cursor=pointer]:
+          - /url: https://www.facebook.com/help

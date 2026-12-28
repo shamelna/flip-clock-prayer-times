@@ -1,0 +1,76 @@
+- generic [ref=f51e21]:
+  - generic [ref=f51e23]:
+    - button "Meta Business Suite" [ref=f51e24] [cursor=pointer]
+    - button "Switch account" [ref=f51e35] [cursor=pointer]:
+      - generic [ref=f51e38]:
+        - img "Instagram" [ref=f51e43]
+        - img "Facebook" [ref=f51e48]
+  - navigation "Links" [ref=f51e53]:
+    - list [ref=f51e55]:
+      - generic [ref=f51e56]:
+        - listitem [ref=f51e60]:
+          - generic [ref=f51e62]:
+            - link "Home" [ref=f51e63] [cursor=pointer]:
+              - /url: https://business.facebook.com/latest/home?business_id=1270023193471211&asset_id=111845231307052
+            - generic: Home
+        - listitem [ref=f51e68]:
+          - generic [ref=f51e70]:
+            - link "Notifications" [ref=f51e71] [cursor=pointer]
+            - generic: Notifications
+        - listitem [ref=f51e76]:
+          - generic [ref=f51e78]:
+            - link "Inbox" [ref=f51e79] [cursor=pointer]:
+              - /url: https://business.facebook.com/latest/inbox?business_id=1270023193471211&asset_id=111845231307052
+            - generic: Inbox
+        - listitem [ref=f51e85]:
+          - generic [ref=f51e87]:
+            - link "Content" [ref=f51e88] [cursor=pointer]:
+              - /url: https://business.facebook.com/latest/posts?business_id=1270023193471211&asset_id=111845231307052
+            - generic: Content
+        - listitem [ref=f51e93]:
+          - generic [ref=f51e95]:
+            - link "Creator Marketing" [ref=f51e96] [cursor=pointer]:
+              - /url: https://business.facebook.com/creator_marketing_hub/overview/?business_id=1270023193471211&asset_id=111845231307052
+            - generic: Creator Marketing
+        - listitem [ref=f51e101]:
+          - generic [ref=f51e103]:
+            - link "Planner" [ref=f51e104] [cursor=pointer]:
+              - /url: https://business.facebook.com/latest/content_calendar?business_id=1270023193471211&asset_id=111845231307052
+            - generic: Planner
+        - listitem [ref=f51e110]:
+          - generic [ref=f51e112]:
+            - link "Ads" [ref=f51e113] [cursor=pointer]:
+              - /url: https://business.facebook.com/latest/ad_center/ads_summary?business_id=1270023193471211&asset_id=111845231307052
+            - generic: Ads
+        - listitem [ref=f51e119]:
+          - generic [ref=f51e121]:
+            - link "Insights" [ref=f51e122] [cursor=pointer]:
+              - /url: https://business.facebook.com/latest/insights?business_id=1270023193471211&asset_id=111845231307052
+            - generic: Insights
+        - listitem [ref=f51e127]:
+          - generic [ref=f51e129]:
+            - link "Monetization" [ref=f51e130] [cursor=pointer]:
+              - /url: https://business.facebook.com/latest/monetization?business_id=1270023193471211&asset_id=111845231307052
+            - generic: Monetization
+        - listitem [ref=f51e135]:
+          - generic [ref=f51e137]:
+            - link "All tools" [ref=f51e138] [cursor=pointer]
+            - generic: All tools
+        - button "Edit sidebar navigation" [ref=f51e142] [cursor=pointer]:
+          - generic [ref=f51e143]: Edit
+  - generic [ref=f51e149]:
+    - listitem [ref=f51e152]:
+      - generic [ref=f51e154]:
+        - link "Search" [ref=f51e155] [cursor=pointer]
+        - generic: Search
+    - navigation "Links" [ref=f51e157]:
+      - list [ref=f51e159]:
+        - listitem [ref=f51e163]:
+          - generic [ref=f51e165]:
+            - link "Settings" [ref=f51e166] [cursor=pointer]:
+              - /url: https://business.facebook.com/latest/settings/business_overview?business_id=1270023193471211&asset_id=111845231307052&settings_default_landing=1
+            - generic: Settings
+    - listitem [ref=f51e174]:
+      - generic [ref=f51e176]:
+        - link "Help" [ref=f51e177] [cursor=pointer]
+        - generic: Help

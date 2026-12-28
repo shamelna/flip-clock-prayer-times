@@ -1,0 +1,218 @@
+- generic [ref=f531e5]:
+  - generic [ref=f531e59]:
+    - generic [ref=f531e62]:
+      - link [ref=f531e64] [cursor=pointer]:
+        - /url: /?no_redirect=true
+      - button [ref=f531e73] [cursor=pointer]:
+        - generic [ref=f531e74]: More
+      - generic [ref=f531e79]:
+        - generic [ref=f531e80]:
+          - generic [ref=f531e81]: Search input
+          - textbox [ref=f531e97]:
+            - /placeholder: Search...
+            - text: eng.a.redwan@gmail.com
+        - link [ref=f531e100] [cursor=pointer]:
+          - /url: "#"
+        - link [ref=f531e105] [cursor=pointer]:
+          - /url: "#"
+    - generic [ref=f531e111]:
+      - generic [ref=f531e113]:
+        - generic [ref=f531e116]:
+          - generic [ref=f531e119]:
+            - generic [ref=f531e120]: Searchable selector for all apps
+            - combobox [ref=f531e130] [cursor=pointer]:
+              - generic [ref=f531e131]: Nabaa Azim Publisher
+          - navigation [ref=f531e144]:
+            - list [ref=f531e145]:
+              - listitem [ref=f531e146]:
+                - link [ref=f531e148] [cursor=pointer]:
+                  - /url: https://developers.facebook.com/apps/2730059094093970/dashboard/
+                - generic:
+                  - listitem:
+                    - generic: Dashboard
+              - listitem [ref=f531e154]:
+                - link [ref=f531e156] [cursor=pointer]:
+                  - /url: https://developers.facebook.com/apps/2730059094093970/required-actions/
+                - generic:
+                  - listitem:
+                    - generic:
+                      - generic:
+                        - generic: Required actions
+                        - generic:
+                          - generic:
+                            - generic: "0"
+                            - status: 0 required actions
+              - listitem [ref=f531e162]:
+                - link [ref=f531e164] [cursor=pointer]:
+                  - /url: https://developers.facebook.com/apps/2730059094093970/use_cases/
+                - generic:
+                  - listitem:
+                    - generic: Use cases
+              - listitem [ref=f531e170]:
+                - generic [ref=f531e171]:
+                  - button [ref=f531e173] [cursor=pointer]
+                  - generic:
+                    - listitem:
+                      - generic:
+                        - generic: Facebook Login for Business
+                        - button [ref=f531e179] [cursor=pointer]:
+                          - generic [ref=f531e180]: Toggle group
+                - list [ref=f531e187]:
+                  - generic [ref=f531e188]:
+                    - link [ref=f531e190] [cursor=pointer]:
+                      - /url: https://developers.facebook.com/apps/2730059094093970/business-login/settings/
+                    - generic:
+                      - listitem:
+                        - generic: Settings
+                  - generic [ref=f531e195]:
+                    - link [ref=f531e197] [cursor=pointer]:
+                      - /url: https://developers.facebook.com/apps/2730059094093970/business-login/quickstart/
+                    - generic:
+                      - listitem:
+                        - generic: Quickstart
+                  - generic [ref=f531e202]:
+                    - link [ref=f531e204] [cursor=pointer]:
+                      - /url: https://developers.facebook.com/apps/2730059094093970/business-login/configurations/
+                    - generic:
+                      - listitem:
+                        - generic: Configurations
+                  - generic [ref=f531e209]:
+                    - link [ref=f531e211] [cursor=pointer]:
+                      - /url: https://developers.facebook.com/apps/2730059094093970/business-login/templates/
+                    - generic:
+                      - listitem:
+                        - generic: Templates
+              - listitem [ref=f531e216]:
+                - link [ref=f531e218] [cursor=pointer]:
+                  - /url: https://developers.facebook.com/apps/2730059094093970/test/
+                - generic:
+                  - listitem:
+                    - generic: Testing
+              - listitem [ref=f531e224]:
+                - link [ref=f531e226] [cursor=pointer]:
+                  - /url: https://developers.facebook.com/apps/2730059094093970/go_live/
+                - generic:
+                  - listitem:
+                    - generic:
+                      - generic:
+                        - generic: Publish
+                        - generic:
+                          - generic:
+                            - generic: Unpublished
+                            - status: App Publish Status
+        - generic [ref=f531e232]:
+          - navigation [ref=f531e233]:
+            - list [ref=f531e234]:
+              - listitem [ref=f531e235]:
+                - generic [ref=f531e236]:
+                  - button [expanded] [ref=f531e238] [cursor=pointer]
+                  - generic:
+                    - listitem:
+                      - generic:
+                        - generic: App settings
+                        - button [ref=f531e244] [cursor=pointer]:
+                          - generic [ref=f531e245]: Toggle group
+                - list [ref=f531e253]:
+                  - generic [ref=f531e254]:
+                    - link [ref=f531e256] [cursor=pointer]:
+                      - /url: https://developers.facebook.com/apps/2730059094093970/settings/basic/
+                    - generic:
+                      - listitem:
+                        - generic: Basic
+                  - generic [ref=f531e261]:
+                    - link [ref=f531e263] [cursor=pointer]:
+                      - /url: https://developers.facebook.com/apps/2730059094093970/settings/advanced/
+                    - generic:
+                      - listitem:
+                        - generic: Advanced
+              - listitem [ref=f531e268]:
+                - generic [ref=f531e269]:
+                  - button [ref=f531e271] [cursor=pointer]
+                  - generic:
+                    - listitem:
+                      - generic:
+                        - generic: App roles
+                        - button [ref=f531e277] [cursor=pointer]:
+                          - generic [ref=f531e278]: Toggle group
+                - list [ref=f531e285]:
+                  - generic [ref=f531e286]:
+                    - link [ref=f531e288] [cursor=pointer]:
+                      - /url: https://developers.facebook.com/apps/2730059094093970/roles/roles/
+                    - generic:
+                      - listitem:
+                        - generic: Roles
+                  - generic [ref=f531e293]:
+                    - link [ref=f531e295] [cursor=pointer]:
+                      - /url: https://developers.facebook.com/apps/2730059094093970/roles/test-users/
+                    - generic:
+                      - listitem:
+                        - generic: Test users
+              - listitem [ref=f531e300]:
+                - link [ref=f531e302] [cursor=pointer]:
+                  - /url: /apps/2730059094093970/alerts/
+                - generic:
+                  - listitem:
+                    - generic: Alert Inbox
+          - separator [ref=f531e308]
+          - generic [ref=f531e309]:
+            - link [ref=f531e310] [cursor=pointer]:
+              - /url: /apps/2730059094093970/activity-log/
+              - generic [ref=f531e311]: Activity Log
+            - button [ref=f531e317] [cursor=pointer]:
+              - generic [ref=f531e318]: Help
+            - button [ref=f531e325] [cursor=pointer]:
+              - generic [ref=f531e326]: Open/close side nav
+      - generic [ref=f531e332]:
+        - generic [ref=f531e333]:
+          - generic [ref=f531e334]: App ID
+          - generic [ref=f531e339]: App secret
+          - button [ref=f531e346] [cursor=pointer]
+          - generic [ref=f531e347]: Display name
+          - generic [ref=f531e354]: Namespace
+          - generic [ref=f531e361]: App domains
+          - combobox [ref=f531e366]
+          - generic [ref=f531e374]: Contact email
+          - generic [ref=f531e381]: Privacy policy URL
+          - generic [ref=f531e388]: Terms of Service URL
+          - generic [ref=f531e395]: User data deletion
+          - generic [ref=f531e403] [cursor=pointer]
+          - generic [ref=f531e407]: User data deletion
+          - generic [ref=f531e414]: App icon
+          - generic [ref=f531e420] [cursor=pointer]:
+            - generic [ref=f531e421]: Drag and drop your file
+            - generic [ref=f531e422]:
+              - text: Or
+              - button [ref=f531e423]: choose file on your device
+          - generic [ref=f531e424]: Category
+          - generic [ref=f531e432] [cursor=pointer]
+        - text: The General Data Protection Regulation (GDPR) requires certain companies doing business in the European Union to designate a Data Protection Officer who people can contact for information about how their data is being processed.
+        - generic [ref=f531e437]:
+          - text: This contact information will be available to people on Facebook along with other information about your app or website.
+          - link [ref=f531e438] [cursor=pointer]:
+            - /url: https://www.facebook.com/business/gdpr/
+            - text: Learn More.
+        - generic [ref=f531e439]: Name∙Optional
+        - generic [ref=f531e446]: Email
+        - generic [ref=f531e453]: Street Address
+        - generic [ref=f531e460]: Apt/Suite/Other∙Optional
+        - generic [ref=f531e465]: City/District
+        - generic [ref=f531e470]: State/Province/Region
+        - generic [ref=f531e475]: ZIP/Postal Code
+        - generic [ref=f531e480]: Country
+        - generic [ref=f531e484] [cursor=pointer]
+        - button [ref=f531e488] [cursor=pointer]
+        - button [ref=f531e492] [cursor=pointer]
+        - button [ref=f531e493] [cursor=pointer]
+  - dialog [ref=f531e584]:
+    - generic [ref=f531e505]:
+      - generic [ref=f531e506]:
+        - generic [ref=f531e507]:
+          - button "Back" [ref=f531e585] [cursor=pointer]
+          - heading "Confirm with password" [level=2] [ref=f531e586]
+          - button "Close" [ref=f531e587] [cursor=pointer]
+        - separator [ref=f531e521]
+      - generic [ref=f531e523]:
+        - generic [ref=f531e524]: For your security, you'll need to re-enter your password to continue.
+        - generic [ref=f531e526]:
+          - button "Cancel" [ref=f531e588] [cursor=pointer]
+          - button "Confirm" [ref=f531e589] [cursor=pointer]

@@ -1,0 +1,144 @@
+- generic [ref=f249e10]:
+  - generic [ref=f249e13]:
+    - generic [ref=f249e14]:
+      - progressbar [ref=f249e16]
+      - generic [ref=f249e17]:
+        - progressbar [ref=f249e18]
+        - progressbar [ref=f249e19]
+        - progressbar [ref=f249e20]
+        - progressbar [ref=f249e21]
+        - progressbar [ref=f249e22]
+    - generic [ref=f249e23]:
+      - progressbar [ref=f249e24]
+      - progressbar [ref=f249e25]
+      - progressbar [ref=f249e26]
+  - generic [ref=f249e27]:
+    - generic [ref=f249e29]:
+      - generic [ref=f249e32]:
+        - generic [ref=f249e35]:
+          - generic [ref=f249e36]: Searchable selector for all apps
+          - combobox "Searchable selector for all apps Nabaa Classic Login" [ref=f249e46] [cursor=pointer]:
+            - generic [ref=f249e47]: Nabaa Classic Login
+        - navigation [ref=f249e55]:
+          - list [ref=f249e56]:
+            - listitem [ref=f249e57]:
+              - link "Dashboard" [ref=f249e59] [cursor=pointer]:
+                - /url: https://developers.facebook.com/apps/1787247626148051/dashboard/
+              - generic:
+                - listitem:
+                  - generic: Dashboard
+            - listitem [ref=f249e65]:
+              - link "Required actions" [ref=f249e67] [cursor=pointer]:
+                - /url: https://developers.facebook.com/apps/1787247626148051/required-actions/
+              - generic:
+                - listitem:
+                  - generic: Required actions
+            - listitem [ref=f249e73]:
+              - link "Use cases" [ref=f249e75] [cursor=pointer]:
+                - /url: https://developers.facebook.com/apps/1787247626148051/use_cases/
+              - generic:
+                - listitem:
+                  - generic: Use cases
+            - listitem [ref=f249e81]:
+              - generic [ref=f249e82]:
+                - button "Review" [ref=f249e84] [cursor=pointer]
+                - generic:
+                  - listitem:
+                    - generic:
+                      - generic: Review
+                      - button "Toggle group" [disabled] [ref=f249e90]
+              - list [ref=f249e98]:
+                - generic [ref=f249e99]:
+                  - link "Testing" [ref=f249e101] [cursor=pointer]:
+                    - /url: https://developers.facebook.com/apps/1787247626148051/test/
+                  - generic:
+                    - listitem:
+                      - generic: Testing
+                - generic [ref=f249e106]:
+                  - link "Verification" [ref=f249e108] [cursor=pointer]:
+                    - /url: https://developers.facebook.com/apps/1787247626148051/verification/
+                  - generic:
+                    - listitem:
+                      - generic: Verification
+                - generic [ref=f249e113]:
+                  - link "App Review" [ref=f249e115] [cursor=pointer]:
+                    - /url: https://developers.facebook.com/apps/1787247626148051/app-review/submissions/
+                  - generic:
+                    - listitem:
+                      - generic: App Review
+            - listitem [ref=f249e120]:
+              - link "Publish" [ref=f249e122] [cursor=pointer]:
+                - /url: https://developers.facebook.com/apps/1787247626148051/go_live/
+              - generic:
+                - listitem:
+                  - generic: Publish
+      - generic [ref=f249e128]:
+        - navigation [ref=f249e129]:
+          - list [ref=f249e130]:
+            - listitem [ref=f249e131]:
+              - generic [ref=f249e132]:
+                - button "App settings" [ref=f249e134] [cursor=pointer]
+                - generic:
+                  - listitem:
+                    - generic:
+                      - generic: App settings
+                      - button "Toggle group" [disabled] [ref=f249e140]
+              - list [ref=f249e148]:
+                - generic [ref=f249e149]:
+                  - link "Basic" [ref=f249e151] [cursor=pointer]:
+                    - /url: https://developers.facebook.com/apps/1787247626148051/settings/basic/
+                  - generic:
+                    - listitem:
+                      - generic: Basic
+                - generic [ref=f249e156]:
+                  - link "Advanced" [ref=f249e158] [cursor=pointer]:
+                    - /url: https://developers.facebook.com/apps/1787247626148051/settings/advanced/
+                  - generic:
+                    - listitem:
+                      - generic: Advanced
+            - listitem [ref=f249e163]:
+              - generic [ref=f249e164]:
+                - button "App roles" [ref=f249e166] [cursor=pointer]
+                - generic:
+                  - listitem:
+                    - generic:
+                      - generic: App roles
+                      - button "Toggle group" [disabled] [ref=f249e172]
+              - list [ref=f249e180]:
+                - generic [ref=f249e181]:
+                  - link "Roles" [ref=f249e183] [cursor=pointer]:
+                    - /url: https://developers.facebook.com/apps/1787247626148051/roles/roles/
+                  - generic:
+                    - listitem:
+                      - generic: Roles
+                - generic [ref=f249e188]:
+                  - link "Test users" [ref=f249e190] [cursor=pointer]:
+                    - /url: https://developers.facebook.com/apps/1787247626148051/roles/test-users/
+                  - generic:
+                    - listitem:
+                      - generic: Test users
+            - listitem [ref=f249e195]:
+              - link "Alert Inbox" [ref=f249e197] [cursor=pointer]:
+                - /url: /apps/1787247626148051/alerts/
+              - generic:
+                - listitem:
+                  - generic: Alert Inbox
+        - separator [ref=f249e203]
+        - generic [ref=f249e204]:
+          - link "Activity Log" [ref=f249e205] [cursor=pointer]:
+            - /url: /apps/1787247626148051/activity-log/
+          - button "Help" [ref=f249e212] [cursor=pointer]
+          - button "Open/close side nav" [ref=f249e220] [cursor=pointer]
+    - generic [ref=f249e230]:
+      - navigation "Breadcrumb" [ref=f249e232]:
+        - generic [ref=f249e233]:
+          - link [ref=f249e234] [cursor=pointer]:
+            - /url: /apps/1787247626148051/use_cases/
+            - heading "Use cases" [level=4] [ref=f249e235]
+          - heading "Customize" [level=4] [ref=f249e239]
+      - generic [ref=f249e242]:
+        - heading "Customize use case" [level=2] [ref=f249e243]
+        - generic [ref=f249e244]: Customize use case settings and permissions to make your app work the way you want it to.
+      - generic [ref=f249e245]:
+        - progressbar [ref=f249e248]
+        - progressbar [ref=f249e254]

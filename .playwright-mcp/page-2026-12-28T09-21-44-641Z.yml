@@ -1,0 +1,309 @@
+- generic [ref=f57e4]:
+  - generic [ref=f57e7]:
+    - generic [ref=f57e18]:
+      - generic [ref=f57e21]:
+        - link [ref=f57e26] [cursor=pointer]:
+          - /url: /
+          - img "Instagram" [ref=f57e31]
+        - generic [ref=f57e33]:
+          - generic [ref=f57e35]:
+            - link [ref=f57e40] [cursor=pointer]:
+              - /url: /
+              - img "Home" [ref=f57e45]
+            - link [ref=f57e50] [cursor=pointer]:
+              - /url: /reels/
+              - img "Reels" [ref=f57e55]
+            - link [ref=f57e64] [cursor=pointer]:
+              - /url: /direct/inbox/
+              - generic [ref=f57e67]:
+                - img "Messages" [ref=f57e69]
+                - generic "Direct messaging - 3 new notifications link" [ref=f57e72]: "3"
+            - link [ref=f57e78] [cursor=pointer]:
+              - /url: /explore/
+              - img "Search" [ref=f57e83]
+            - link [ref=f57e802] [cursor=pointer]:
+              - /url: "#"
+              - img "Notifications" [ref=f57e807]
+            - link [ref=f57e103] [cursor=pointer]:
+              - /url: /ahmed.redwan.10/
+              - link [ref=f57e108]:
+                - img "ahmed.redwan.10's profile picture" [ref=f57e109]
+          - group "Create new" [ref=f57e112]:
+            - link [ref=f57e115] [cursor=pointer]:
+              - /url: "#"
+              - img "Post" [ref=f57e120]
+        - button "More" [expanded] [ref=f57e127] [cursor=pointer]:
+          - img "Settings" [ref=f57e816]
+      - main [ref=f57e135]:
+        - generic [ref=f57e136]:
+          - generic [ref=f57e139]:
+            - heading "Settings" [level=3] [ref=f57e141]
+            - generic [ref=f57e142]:
+              - generic [ref=f57e144]:
+                - img "Search" [ref=f57e146]
+                - textbox "Search" [ref=f57e149]
+              - generic [ref=f57e150]:
+                - generic [ref=f57e154]:
+                  - heading "Your account" [level=4] [ref=f57e158]
+                  - img "Meta logo" [ref=f57e161]
+                - link "Accounts Center , Password, security, personal details, connected experiences, ad preferences" [ref=f57e169] [cursor=pointer]:
+                  - /url: https://accountscenter.instagram.com/?entry_point=app_settings
+                  - generic [ref=f57e179]:
+                    - generic [ref=f57e180]: Accounts Center
+                    - generic [ref=f57e181]: ","
+                    - generic [ref=f57e182]: Password, security, personal details, connected experiences, ad preferences
+              - generic [ref=f57e183]:
+                - heading "How you use Instagram" [level=4] [ref=f57e191]
+                - link "Edit profile" [ref=f57e194] [cursor=pointer]:
+                  - /url: /accounts/edit/
+                - link "Notifications" [ref=f57e208] [cursor=pointer]:
+                  - /url: /accounts/notifications/
+              - generic [ref=f57e220]:
+                - heading "Who can see your content" [level=4] [ref=f57e228]
+                - link "Account privacy" [ref=f57e231] [cursor=pointer]:
+                  - /url: /accounts/settings/v2/account_privacy/
+                - link "Close Friends" [ref=f57e245] [cursor=pointer]:
+                  - /url: /accounts/close_friends/
+                - link "Blocked" [ref=f57e259] [cursor=pointer]:
+                  - /url: /accounts/blocked_accounts/
+                - link "Hide story and live" [ref=f57e273] [cursor=pointer]:
+                  - /url: /accounts/hide_story_and_live/
+              - generic [ref=f57e285]:
+                - heading "How others can interact with you" [level=4] [ref=f57e293]
+                - link "Messages and story replies" [ref=f57e296] [cursor=pointer]:
+                  - /url: /accounts/messages_and_story_replies/
+                - link "Tags and mentions" [ref=f57e311] [cursor=pointer]:
+                  - /url: /accounts/settings/v2/tags_and_mentions/
+                - link "Comments" [ref=f57e326] [cursor=pointer]:
+                  - /url: /accounts/comments/
+                - link "Sharing" [ref=f57e340] [cursor=pointer]:
+                  - /url: /accounts/settings/v2/sharing_and_reuse/
+                - link "Restricted accounts" [ref=f57e354] [cursor=pointer]:
+                  - /url: /accounts/restricted_accounts/
+                - link "Hidden Words" [ref=f57e370] [cursor=pointer]:
+                  - /url: /accounts/settings/v2/hidden_words/
+              - generic [ref=f57e382]:
+                - heading "What you see" [level=4] [ref=f57e390]
+                - link "Muted accounts" [ref=f57e393] [cursor=pointer]:
+                  - /url: /accounts/muted_accounts/
+                - link "Content preferences" [ref=f57e407] [cursor=pointer]:
+                  - /url: /accounts/settings/v2/content_preferences/
+                - link "Like and share counts" [ref=f57e421] [cursor=pointer]:
+                  - /url: /accounts/settings/v2/hidden_feedback/
+                - link "Creator subscriptions" [ref=f57e435] [cursor=pointer]:
+                  - /url: /accounts/subscriptions/
+              - generic [ref=f57e447]:
+                - heading "Your app and media" [level=4] [ref=f57e455]
+                - link "Archiving and downloading" [ref=f57e458] [cursor=pointer]:
+                  - /url: /accounts/settings/v2/archiving_and_downloading/
+                - link "Accessibility" [ref=f57e472] [cursor=pointer]:
+                  - /url: /accounts/accessibility/
+                - link "Language" [ref=f57e486] [cursor=pointer]:
+                  - /url: /language/preferences/
+                - link "App website permissions" [ref=f57e500] [cursor=pointer]:
+                  - /url: /accounts/website_permissions/
+              - generic [ref=f57e513]:
+                - heading "Family Center" [level=4] [ref=f57e521]
+                - link "Supervision for Teen Accounts" [ref=f57e524] [cursor=pointer]:
+                  - /url: /accounts/supervision/?supervision_entrypoint=main_settings_screen
+              - generic [ref=f57e536]:
+                - heading "For professionals" [level=4] [ref=f57e544]
+                - link "Account type and tools" [ref=f57e547] [cursor=pointer]:
+                  - /url: /accounts/account_type_and_tools/
+                - link "Meta Verified" [ref=f57e562] [cursor=pointer]:
+                  - /url: https://accountscenter.instagram.com/meta_verified/?entrypoint=nme_ig_standard_settings_entrypoint_web
+              - generic [ref=f57e580]:
+                - heading "More info and support" [level=4] [ref=f57e588]
+                - link "Help" [ref=f57e591] [cursor=pointer]:
+                  - /url: /settings/help/
+                - link "Privacy Center" [ref=f57e605] [cursor=pointer]:
+                  - /url: https://privacycenter.instagram.com/?entry_point=instagram_settings_page
+                - link "Account Status" [ref=f57e626] [cursor=pointer]:
+                  - /url: /settings/help/account_status/
+          - generic [ref=f57e640]:
+            - generic [ref=f57e642]:
+              - heading "Edit profile" [level=2] [ref=f57e646]
+              - generic [ref=f57e648]:
+                - generic [ref=f57e649]:
+                  - button [ref=f57e652] [cursor=pointer]:
+                    - img "Change profile photo" [ref=f57e653]
+                  - generic [ref=f57e654]:
+                    - generic [ref=f57e655]: ahmed.redwan.10
+                    - generic [ref=f57e656]: Ahmed Redwan
+                - button "Change photo" [ref=f57e658] [cursor=pointer]
+              - generic [ref=f57e659]:
+                - textbox "Website" [disabled] [ref=f57e663]
+                - generic [ref=f57e664]: Editing your links is only available on mobile. Visit the Instagram app and edit your profile to change the websites in your bio.
+              - generic [ref=f57e666]:
+                - generic [ref=f57e670]:
+                  - textbox "Bio" [ref=f57e672]
+                  - generic: Bio
+                - generic [ref=f57e678]:
+                  - generic [ref=f57e679]:
+                    - generic [ref=f57e680]: AI-generated profile
+                    - generic [ref=f57e681]:
+                      - text: Add this label if your profile features an AI-generated person.
+                      - link "Learn more" [ref=f57e682] [cursor=pointer]:
+                        - /url: https://www.meta.com/help/artificial-intelligence/1783222608822690/
+                  - switch "AI-generated profile" [ref=f57e685] [cursor=pointer]
+                - generic [ref=f57e686]:
+                  - generic [ref=f57e687]: Gender
+                  - button "Prefer not to say Down chevron" [ref=f57e690] [cursor=pointer]:
+                    - generic [ref=f57e692]:
+                      - generic [ref=f57e693]: Prefer not to say
+                      - img "Down chevron" [ref=f57e695]
+                  - generic [ref=f57e697]: This won’t be part of your public profile.
+                - generic [ref=f57e704]:
+                  - generic [ref=f57e705]:
+                    - generic [ref=f57e706]: Show account suggestions on profiles
+                    - generic [ref=f57e707]: Choose whether people can see similar account suggestions on your profile, and whether your account can be suggested on other profiles.
+                  - switch "Show account suggestions on profiles" [checked] [ref=f57e710] [cursor=pointer]
+                - generic [ref=f57e711]:
+                  - text: Certain profile info, like your name, bio and links, is visible to everyone.
+                  - link "See what profile info is visible" [ref=f57e712] [cursor=pointer]:
+                    - /url: https://help.instagram.com/347751748650214?ref=igweb
+                - generic [ref=f57e713]:
+                  - button "Submit" [disabled]
+            - contentinfo [ref=f57e714]:
+              - generic [ref=f57e715]:
+                - generic [ref=f57e717]:
+                  - link "Meta" [ref=f57e719] [cursor=pointer]:
+                    - /url: https://about.meta.com/
+                  - link "About" [ref=f57e722] [cursor=pointer]:
+                    - /url: https://about.instagram.com/
+                  - link "Blog" [ref=f57e725] [cursor=pointer]:
+                    - /url: https://about.instagram.com/blog/
+                  - link "Jobs" [ref=f57e728] [cursor=pointer]:
+                    - /url: https://about.instagram.com/about-us/careers
+                  - link "Help" [ref=f57e731] [cursor=pointer]:
+                    - /url: https://help.instagram.com/
+                  - link "API" [ref=f57e734] [cursor=pointer]:
+                    - /url: https://developers.facebook.com/docs/instagram
+                  - link "Privacy" [ref=f57e737] [cursor=pointer]:
+                    - /url: /legal/privacy/
+                  - link "Terms" [ref=f57e740] [cursor=pointer]:
+                    - /url: /legal/terms/
+                  - link "Locations" [ref=f57e743] [cursor=pointer]:
+                    - /url: /explore/locations/
+                  - link "Popular" [ref=f57e746] [cursor=pointer]:
+                    - /url: /popular/
+                  - link "Instagram Lite" [ref=f57e749] [cursor=pointer]:
+                    - /url: /web/lite/
+                  - link "Meta AI" [ref=f57e752] [cursor=pointer]:
+                    - /url: https://www.meta.ai/?utm_source=foa_web_footer
+                  - link "Muse" [ref=f57e755] [cursor=pointer]:
+                    - /url: https://muse.ai/
+                  - link "Threads" [ref=f57e758] [cursor=pointer]:
+                    - /url: https://www.threads.com/
+                  - link "Contact Uploading & Non-Users" [ref=f57e761] [cursor=pointer]:
+                    - /url: https://www.facebook.com/help/instagram/261704639352628
+                - generic [ref=f57e763]:
+                  - generic [ref=f57e764] [cursor=pointer]:
+                    - generic [ref=f57e765]:
+                      - generic [ref=f57e766]: English
+                      - img "Down chevron icon" [ref=f57e769]
+                    - combobox "Switch Display Language" [ref=f57e771]:
+                      - option "Afrikaans"
+                      - option "العربية"
+                      - option "Čeština"
+                      - option "Dansk"
+                      - option "Deutsch"
+                      - option "Ελληνικά"
+                      - option "English" [selected]
+                      - option "English (UK)"
+                      - option "Español (España)"
+                      - option "Español"
+                      - option "فارسی"
+                      - option "Suomi"
+                      - option "Français"
+                      - option "עברית"
+                      - option "Bahasa Indonesia"
+                      - option "Italiano"
+                      - option "日本語"
+                      - option "한국어"
+                      - option "Bahasa Melayu"
+                      - option "Norsk"
+                      - option "Nederlands"
+                      - option "Polski"
+                      - option "Português (Brasil)"
+                      - option "Português (Portugal)"
+                      - option "Русский"
+                      - option "Svenska"
+                      - option "ภาษาไทย"
+                      - option "Filipino"
+                      - option "Türkçe"
+                      - option "中文(简体)"
+                      - option "中文(台灣)"
+                      - option "বাংলা"
+                      - option "ગુજરાતી"
+                      - option "हिन्दी"
+                      - option "Hrvatski"
+                      - option "Magyar"
+                      - option "ಕನ್ನಡ"
+                      - option "മലയാളം"
+                      - option "मराठी"
+                      - option "नेपाली"
+                      - option "ਪੰਜਾਬੀ"
+                      - option "සිංහල"
+                      - option "Slovenčina"
+                      - option "தமிழ்"
+                      - option "తెలుగు"
+                      - option "اردو"
+                      - option "Tiếng Việt"
+                      - option "中文(香港)"
+                      - option "Български"
+                      - option "Français (Canada)"
+                      - option "Română"
+                      - option "Српски"
+                      - option "Українська"
+                  - generic [ref=f57e772]: © 2026 Instagram from Meta
+    - dialog [ref=f57e821]:
+      - generic [ref=f57e827]:
+        - generic [ref=f57e828]:
+          - generic [ref=f57e829]: Also from Meta
+          - link "Meta AI" [active] [ref=f57e833] [cursor=pointer]:
+            - /url: https://www.meta.ai/?utm_source=ig_web_nav
+          - link "AI Studio" [ref=f57e848] [cursor=pointer]:
+            - /url: https://aistudio.instagram.com/?utm_source=ig_web_nav
+          - link "WhatsApp" [ref=f57e864] [cursor=pointer]:
+            - /url: https://www.whatsapp.com/?utm_source=ig_web_nav&utm_campaign=afm
+          - link "Threads" [ref=f57e878] [cursor=pointer]:
+            - /url: https://www.threads.com/?xmt=AQG0QRb3KMIjRA9mfbiNt4vVWDTktKIL9LUwmGtRjrJ4epI
+          - link "Facebook" [ref=f57e895] [cursor=pointer]:
+            - /url: https://www.facebook.com/?utm_source=ig_web_nav&utm_campaign=afm
+        - link "Settings Settings" [ref=f57e909] [cursor=pointer]:
+          - /url: /accounts/edit/
+          - generic [ref=f57e912]:
+            - img "Settings" [ref=f57e915]
+            - generic [ref=f57e918]: Settings
+        - link "Your activity Your activity" [ref=f57e923] [cursor=pointer]:
+          - /url: /your_activity/interactions
+          - generic [ref=f57e926]:
+            - img "Your activity" [ref=f57e929]
+            - generic [ref=f57e931]: Your activity
+        - link "Saved Saved" [ref=f57e936] [cursor=pointer]:
+          - /url: /ahmed.redwan.10/saved/
+          - generic [ref=f57e939]:
+            - img "Saved" [ref=f57e942]
+            - generic [ref=f57e944]: Saved
+        - button "Theme icon Switch appearance" [ref=f57e950] [cursor=pointer]:
+          - generic [ref=f57e953]:
+            - img "Theme icon" [ref=f57e956]
+            - generic [ref=f57e958]: Switch appearance
+        - button "Report a problem Report a problem" [ref=f57e963] [cursor=pointer]:
+          - generic [ref=f57e966]:
+            - img "Report a problem" [ref=f57e969]
+            - generic [ref=f57e971]: Report a problem
+        - button "Switch accounts" [ref=f57e978] [cursor=pointer]
+        - button "Log out" [ref=f57e987] [cursor=pointer]
+  - generic [ref=f57e775]:
+    - button "Messages - 3 new notifications" [ref=f57e776] [cursor=pointer]:
+      - generic [ref=f57e777]:
+        - generic [ref=f57e779]:
+          - img "Messages" [ref=f57e780]
+          - generic "Direct messaging - 3 new notifications link" [ref=f57e783]: "3"
+        - generic [ref=f57e786]: Messages
+    - generic [ref=f57e788]:
+      - button "Mahmoud Abohashem" [ref=f57e790] [cursor=pointer]
+      - button "Shamel Radwan" [ref=f57e794] [cursor=pointer]
+      - button "Mariam Hossam" [ref=f57e798] [cursor=pointer]

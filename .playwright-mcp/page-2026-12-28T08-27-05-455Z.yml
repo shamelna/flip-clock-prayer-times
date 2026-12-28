@@ -1,0 +1,1059 @@
+- generic [ref=f3e1]:
+  - generic [ref=f3e5]:
+    - banner:
+      - generic [ref=f3e6]:
+        - generic:
+          - generic:
+            - button [disabled] [aria-hidden]
+        - link "Facebook" [ref=f3e7] [cursor=pointer]:
+          - /url: /
+      - generic [ref=f3e16]:
+        - generic [ref=f3e17]:
+          - generic:
+            - generic:
+              - generic:
+                - button [aria-hidden]
+        - combobox "Search Facebook" [ref=f3e20] [cursor=pointer]
+      - navigation "Facebook" [ref=f3e975]:
+        - list [ref=f3e25]
+      - navigation "Account Controls and Settings" [ref=f3e27]:
+        - button "Facebook menu" [ref=f3e32] [cursor=pointer]
+        - link "Messenger" [ref=f3e36] [cursor=pointer]:
+          - /url: https://business.facebook.com/latest/inbox/all/?nav_ref=manage_page_ap_plus_inbox_message_button&asset_id=111845231307052
+          - link "Messenger" [ref=f3e38]:
+            - /url: https://business.facebook.com/latest/inbox/all/?nav_ref=manage_page_ap_plus_inbox_message_button&asset_id=111845231307052
+        - generic [ref=f3e44]:
+          - button "Notifications, 1 unread" [ref=f3e45] [cursor=pointer]
+          - button [aria-hidden] [ref=f3e48] [cursor=pointer]:
+            - generic [ref=f3e49]:
+              - generic [ref=f3e50]: Number of unread notifications
+              - generic [aria-hidden] [ref=f3e51]: "1"
+        - button "Account, your profile" [ref=f3e54] [cursor=pointer]:
+          - img "Your profile" [ref=f3e56]
+    - generic [ref=f3e70]:
+      - navigation "Page navigation" [ref=f3e71]:
+        - generic [ref=f3e72]:
+          - generic [ref=f3e75]:
+            - heading "Manage Page" [level=1] [ref=f3e80]
+            - button "Hide menu" [ref=f3e85] [cursor=pointer]
+          - generic [ref=f3e90]:
+            - heading "النبأ العظيم" [level=2] [ref=f3e102]
+            - separator [ref=f3e106]
+            - generic [ref=f3e108]:
+              - link "Business Dashboard" [ref=f3e112] [cursor=pointer]:
+                - /url: /professional_dashboard/?ref=profile_plus_left_nav
+              - link "Insights" [ref=f3e128] [cursor=pointer]:
+                - /url: /professional_dashboard/insights/
+              - link "Planner" [ref=f3e141] [cursor=pointer]:
+                - /url: https://www.facebook.com/professional_dashboard/content_calendar/?ref=profile_plus_left_nav
+              - link "Monetization" [ref=f3e154] [cursor=pointer]:
+                - /url: https://www.facebook.com/professional_dashboard/monetization/?ref=profile_plus_left_nav
+              - link "Ad Center" [ref=f3e167] [cursor=pointer]:
+                - /url: /100075537623127/ad_center/?ref_source=www_profile_plus_left_nav_ad_center_button
+              - link "Create ads" [ref=f3e180] [cursor=pointer]:
+                - /url: /ad_center/create/consolidatedad/?entry_point=www_pages_product_picker&page_id=111845231307052
+              - link "Boost Instagram post" [ref=f3e193] [cursor=pointer]:
+                - /url: https://www.facebook.com/ad_center/boost/?entry_point=www_pages_applus_leftnav_boost_ig_post&page_id=111845231307052&item_picker=boosted_fb_instagram_media_picker
+              - link "Settings" [ref=f3e206] [cursor=pointer]:
+                - /url: https://www.facebook.com/settings/
+              - generic [ref=f3e218]:
+                - generic [ref=f3e223]:
+                  - generic [ref=f3e226]:
+                    - heading "More tools" [level=2] [ref=f3e228]
+                    - generic [ref=f3e235]:
+                      - generic [ref=f3e236]:
+                        - generic [ref=f3e237]: 10 action items
+                        - generic [aria-hidden] [ref=f3e238]: "10"
+                      - button "Collapse" [ref=f3e239] [cursor=pointer]
+                  - generic [ref=f3e242]: Manage your business across Meta apps.
+                - generic [ref=f3e247]:
+                  - link "Leads Center, opens in a new tab" [ref=f3e251] [cursor=pointer]:
+                    - /url: https://www.facebook.com/latest/leads_center?asset_id=111845231307052&nav_ref=manage_page_ap_plus_left_nav_leads_center_button
+                    - generic [ref=f3e252]: Leads Center
+                  - link "Meta Business Suite, 10 notifications, opens in a new tab" [ref=f3e269] [cursor=pointer]:
+                    - /url: https://business.facebook.com/latest/home/?business_id=1270023193471211&asset_id=111845231307052&nav_ref=manage_page_ap_plus_left_nav_mbs_button
+                    - generic [ref=f3e279]:
+                      - generic [ref=f3e280]: Meta Business Suite
+                      - generic [ref=f3e286]:
+                        - generic [ref=f3e287]: notifications
+                        - generic [aria-hidden] [ref=f3e288]: "10"
+          - separator [ref=f3e295]
+          - button "Advertise" [ref=f3e297] [cursor=pointer]
+      - main "Page profile content" [ref=f3e304]:
+        - generic [ref=f3e307]:
+          - generic [ref=f3e308]:
+            - generic [ref=f3e309]:
+              - generic [ref=f3e319]:
+                - link "View profile cover photo" [ref=f3e320] [cursor=pointer]:
+                  - /url: https://www.facebook.com/photo/?fbid=1201890482338861&set=a.179002911294295
+                - button "Edit cover photo" [ref=f3e332] [cursor=pointer]
+              - generic [ref=f3e340]:
+                - button "Profile picture actions" [ref=f3e344] [cursor=pointer]:
+                  - generic [ref=f3e345]:
+                    - img "Profile picture actions" [ref=f3e346]
+                    - button [ref=f3e353]
+                - generic [ref=f3e359]:
+                  - generic [ref=f3e361]:
+                    - generic [ref=f3e364]:
+                      - button "النبأ العظيم" [ref=f3e369] [cursor=pointer]
+                      - generic [ref=f3e372]:
+                        - link [ref=f3e373] [cursor=pointer]:
+                          - /url: https://www.facebook.com/NabaaAzim1153/followers/
+                          - strong [ref=f3e374]: 45K
+                          - text: followers
+                        - text: •
+                        - link [ref=f3e375] [cursor=pointer]:
+                          - /url: https://www.facebook.com/NabaaAzim1153/following/
+                          - strong [ref=f3e376]: "0"
+                          - text: following
+                    - generic [ref=f3e379]:
+                      - link "Business Dashboard" [ref=f3e382] [cursor=pointer]:
+                        - /url: /professional_dashboard/?ref=profile_action
+                      - link "Edit profile" [ref=f3e388] [cursor=pointer]:
+                        - /url: /profile.php?fb_profile_edit_entry_point=%7B%22click_point%22%3A%22edit_profile_button%22%2C%22feature%22%3A%22profile_header%22%7D&id=100075537623127&sk=about
+                        - generic [ref=f3e389]: Edit
+                      - button "Advertise" [ref=f3e394] [cursor=pointer]
+                  - generic [ref=f3e398]: "يُجيب عن شكوكك، ويُوقظ وعيك — تدبُّرٌ وشبهةٌ وجوابٌ كلَّ يوم، على نهج محمد عبد الله دراز في «النبأ العظيم» و«دستور الأخلاق في القرآن».﴿قُلْ هُوَ نَبَأٌ عَظِيمٌ ۝ أَنْتُمْ عَنْهُ مُعْرِضُونَ﴾ [ص: ٦٧]"
+                  - list "Highlighted details" [ref=f3e403]:
+                    - listitem [ref=f3e404]:
+                      - button "Education website, category" [ref=f3e408] [cursor=pointer]: Education website
+            - generic [ref=f3e415]:
+              - link "النبأ العظيم" [ref=f3e424] [cursor=pointer]:
+                - /url: https://www.facebook.com/NabaaAzim1153
+              - button "Profile settings see more options" [ref=f3e441] [cursor=pointer]
+          - generic [ref=f3e450]:
+            - generic [ref=f3e454]:
+              - generic [ref=f3e460]:
+                - generic [ref=f3e461]:
+                  - heading "Details" [level=2] [ref=f3e465]
+                  - link "Edit Details" [ref=f3e467] [cursor=pointer]:
+                    - /url: https://www.facebook.com/NabaaAzim1153/directory_basic_info?fb_profile_edit_entry_point=%7B%22feature%22%3A%22profile_directory%22%2C%22click_point%22%3A%22pencil_edit_directory_section%22%2C%22additional_metadata%22%3A%7B%22section_type%22%3A%22basic_info%22%7D%7D
+                - list "Details" [ref=f3e471]:
+                  - button "Not yet rated (0 reviews)" [ref=f3e472] [cursor=pointer]:
+                    - listitem [ref=f3e477]:
+                      - generic [ref=f3e478]: Not yet rated (0 reviews)
+              - generic [ref=f3e483]:
+                - heading "Highlights" [level=2] [ref=f3e492]
+                - button "Add highlights" [ref=f3e499] [cursor=pointer]
+              - generic [ref=f3e979]:
+                - generic [ref=f3e986]:
+                  - heading [level=2] [ref=f3e988]:
+                    - link "Photos" [ref=f3e991] [cursor=pointer]:
+                      - /url: https://www.facebook.com/NabaaAzim1153/photos
+                  - link "See all photos" [ref=f3e996] [cursor=pointer]:
+                    - /url: https://www.facebook.com/NabaaAzim1153/photos
+                - generic [ref=f3e1001]:
+                  - link [aria-hidden] [ref=f3e1004] [cursor=pointer]:
+                    - /url: /photo/?fbid=1202064832321426&set=pb.100075537623127.-2207520000
+                  - link [aria-hidden] [ref=f3e1010] [cursor=pointer]:
+                    - /url: /photo/?fbid=1201892092338700&set=pb.100075537623127.-2207520000
+                  - link [aria-hidden] [ref=f3e1016] [cursor=pointer]:
+                    - /url: /photo/?fbid=1201890482338861&set=pb.100075537623127.-2207520000
+                  - link [aria-hidden] [ref=f3e1022] [cursor=pointer]:
+                    - /url: /photo/?fbid=308778041650114&set=pb.100075537623127.-2207520000
+                  - link [aria-hidden] [ref=f3e1028] [cursor=pointer]:
+                    - /url: /photo/?fbid=307265021801416&set=pb.100075537623127.-2207520000
+                  - link [aria-hidden] [ref=f3e1034] [cursor=pointer]:
+                    - /url: /photo/?fbid=305259158668669&set=pb.100075537623127.-2207520000
+                  - link [aria-hidden] [ref=f3e1040] [cursor=pointer]:
+                    - /url: /photo/?fbid=303739725487279&set=pb.100075537623127.-2207520000
+                  - link [aria-hidden] [ref=f3e1046] [cursor=pointer]:
+                    - /url: /photo/?fbid=301657639028821&set=pb.100075537623127.-2207520000
+                  - link [aria-hidden] [ref=f3e1052] [cursor=pointer]:
+                    - /url: /photo/?fbid=300068432521075&set=pb.100075537623127.-2207520000
+              - contentinfo "Facebook" [ref=f3e1056]:
+                - list [ref=f3e1058]:
+                  - listitem [ref=f3e1059]:
+                    - link "Privacy" [ref=f3e1060] [cursor=pointer]:
+                      - /url: /privacy/policy/?entry_point=comet_dropdown
+                    - generic [ref=f3e1061]: ·
+                  - listitem [ref=f3e1063]:
+                    - link "Terms" [ref=f3e1064] [cursor=pointer]:
+                      - /url: /policies?ref=pf
+                    - generic [ref=f3e1065]: ·
+                  - listitem [ref=f3e1067]:
+                    - link "Advertising" [ref=f3e1068] [cursor=pointer]:
+                      - /url: /business/
+                    - generic [ref=f3e1069]: ·
+                  - listitem [ref=f3e1071]:
+                    - link "Ad Choices" [ref=f3e1072] [cursor=pointer]:
+                      - /url: /help/568137493302217
+                    - generic [ref=f3e1078]: ·
+                  - listitem [ref=f3e1080]:
+                    - link "Cookies" [ref=f3e1081] [cursor=pointer]:
+                      - /url: /policies/cookies/
+                    - generic [ref=f3e1082]: ·
+                  - listitem [ref=f3e1084]:
+                    - button "More footer links" [ref=f3e1085] [cursor=pointer]: More
+            - generic [ref=f3e548]:
+              - generic [ref=f3e553]:
+                - generic [ref=f3e554]:
+                  - link "النبأ العظيم's Timeline" [ref=f3e555] [cursor=pointer]:
+                    - /url: https://www.facebook.com/NabaaAzim1153
+                  - button "What's on your mind?" [ref=f3e562] [cursor=pointer]
+                - generic [ref=f3e565]:
+                  - button "Channel" [ref=f3e566] [cursor=pointer]
+                  - button "Photo/video" [ref=f3e572] [cursor=pointer]
+                  - button "Reel" [ref=f3e578] [cursor=pointer]
+              - generic [ref=f3e588]:
+                - generic [ref=f3e590]:
+                  - heading "Featured" [level=2] [ref=f3e594]
+                  - button "Manage" [ref=f3e2764] [cursor=pointer]
+                - generic [ref=f3e2769]:
+                  - generic [aria-hidden]:
+                    - button [disabled]
+                  - 'link "النبأ العظيم النبأ العظيم النبأ العظيم Boost o͏ t͏ e͏ S͏ d͏ n͏ s͏ r͏ p͏ o͏ u͏ h͏ c͏ u͏ 6͏ h͏ w͏ h͏ t͏ 9͏ f͏ 6͏ g͏ 6͏ 9͏ a͏ 0͏ 2͏ t͏ h͏ g͏ n͏ i͏ 1͏ J͏ a͏ o͏ ͏ 0͏ s͏ g͏ 6͏ i͏ u͏ 6͏ 3͏ l͏ 7͏ m͏ 1͏ 0͏ c͏ 2͏ f͏ 7͏ 0͏ 0͏ t͏ h͏ 7͏ Shared with Public «أنتم عنه معرضون»: هكذا وصف الله موقفنا من القرآن قبل أن يصف القرآن نفسه.﴿قُلْ هُوَ نَبَأٌ عَظِيمٌ ۝ أَنْتُمْ عَنْهُ مُعْرِضُونَ﴾ [ص: ٦٧-٦٨]من هذه الآية أخذت الصفحة اسمها، ومنها تستأنف طريقها.كل يوم ستجد هنا واحدة من أربع:تدبُّر آية لا يستعجلها الزمن.شبهة معاصرة يجيب عنها القرآن بمنطقه.مفهوم قرآني نظنّ أننا نعرفه فإذا نحن لا نعرفه.وقصة تُروى لزمننا.على نهج د. محمد عبد الله دراز في «النبأ العظيم» و«دستور الأخلاق في القرآن»: أن يُقرأ القرآن بوصفه الجواب الحيّ، لا نصًّا يُحفَظ عن ظهر قلب.السؤال الذي نبدأ به: متى آخر مرة قرأت القرآن وكأنه يُنزَّل عليك اليوم؟#النبأ_العظيم May be an image of text" [ref=f3e2779] [cursor=pointer]':
+                    - /url: https://www.facebook.com/NabaaAzim1153/posts/pfbid0351dtvKNJVPhBeQUvZPq6qYZyTjBHoikzdgaDQYKjvYtUyiGrKTv2kvQ8EkLBusu6l
+                    - generic [ref=f3e2780]:
+                      - generic [ref=f3e2781]:
+                        - link "النبأ العظيم" [ref=f3e2787]:
+                          - /url: https://www.facebook.com/NabaaAzim1153?__tn__=%3C%3C
+                          - img "النبأ العظيم" [ref=f3e2789]
+                        - generic [ref=f3e2800]:
+                          - heading "النبأ العظيم النبأ العظيم Boost" [level=3] [ref=f3e2805]:
+                            - generic [ref=f3e2806]: النبأ العظيم
+                            - generic [ref=f3e2807]:
+                              - link "النبأ العظيم" [ref=f3e2814]:
+                                - /url: https://www.facebook.com/NabaaAzim1153?__tn__=-UC
+                              - generic [ref=f3e2816]:
+                                - generic [ref=f3e2817]: ·
+                                - link "Boost" [ref=f3e2821]:
+                                  - /url: https://www.facebook.com/ad_center/create/boostpost/?ad_account_id=872153959929154&entry_point=www_profile_plus_newsfeed&page_id=111845231307052&target_id=1202143588980217&__tn__=-UC
+                          - generic [ref=f3e2824]:
+                            - link "o͏ t͏ e͏ S͏ d͏ n͏ s͏ r͏ p͏ o͏ u͏ h͏ c͏ u͏ 6͏ h͏ w͏ h͏ t͏ 9͏ f͏ 6͏ g͏ 6͏ 9͏ a͏ 0͏ 2͏ t͏ h͏ g͏ n͏ i͏ 1͏ J͏ a͏ o͏ ͏ 0͏ s͏ g͏ 6͏ i͏ u͏ 6͏ 3͏ l͏ 7͏ m͏ 1͏ 0͏ c͏ 2͏ f͏ 7͏ 0͏ 0͏ t͏ h͏ 7͏" [ref=f3e2829]:
+                              - /url: "?__tn__=%2CO#?aea"
+                              - generic [ref=f3e2832]:
+                                - generic [ref=f3e2833]: o͏
+                                - generic [ref=f3e2834]: t͏
+                                - generic [ref=f3e2835]: e͏
+                                - generic [ref=f3e2836]: S͏
+                                - generic [ref=f3e2837]: d͏
+                                - generic [ref=f3e2838]: n͏
+                                - generic [ref=f3e2839]: s͏
+                                - generic [ref=f3e2840]: r͏
+                                - generic [ref=f3e2841]: p͏
+                                - generic [ref=f3e2842]: o͏
+                                - generic [ref=f3e2843]: u͏
+                                - generic [ref=f3e2844]: h͏
+                                - generic [ref=f3e2845]: c͏
+                                - generic [ref=f3e2846]: u͏
+                                - generic [ref=f3e2847]: 6͏
+                                - generic [ref=f3e2848]: h͏
+                                - generic [ref=f3e2849]: w͏
+                                - generic [ref=f3e2850]: h͏
+                                - generic [ref=f3e2851]: t͏
+                                - generic [ref=f3e2852]: 9͏
+                                - generic [ref=f3e2853]: f͏
+                                - generic [ref=f3e2854]: 6͏
+                                - generic [ref=f3e2855]: g͏
+                                - generic [ref=f3e2856]: 6͏
+                                - generic [ref=f3e2857]: 9͏
+                                - generic [ref=f3e2858]: a͏
+                                - generic [ref=f3e2859]: 0͏
+                                - generic [ref=f3e2860]: 2͏
+                                - generic [ref=f3e2861]: t͏
+                                - generic [ref=f3e2862]: h͏
+                                - generic [ref=f3e2863]: g͏
+                                - generic [ref=f3e2864]: n͏
+                                - generic [ref=f3e2865]: i͏
+                                - generic [ref=f3e2866]: 1͏
+                                - generic [ref=f3e2867]: J͏
+                                - generic [ref=f3e2868]: a͏
+                                - generic [ref=f3e2869]: o͏
+                                - generic [ref=f3e2870]: ͏
+                                - generic [ref=f3e2871]: 0͏
+                                - generic [ref=f3e2872]: s͏
+                                - generic [ref=f3e2873]: g͏
+                                - generic [ref=f3e2874]: 6͏
+                                - generic [ref=f3e2875]: i͏
+                                - generic [ref=f3e2876]: u͏
+                                - generic [ref=f3e2877]: 6͏
+                                - generic [ref=f3e2878]: 3͏
+                                - generic [ref=f3e2879]: l͏
+                                - generic [ref=f3e2880]: 7͏
+                                - generic [ref=f3e2881]: m͏
+                                - generic [ref=f3e2882]: 1͏
+                                - generic [ref=f3e2883]: 0͏
+                                - generic [ref=f3e2884]: c͏
+                                - generic [ref=f3e2885]: 2͏
+                                - generic [ref=f3e2886]: f͏
+                                - generic [ref=f3e2887]: 7͏
+                                - generic [ref=f3e2888]: 0͏
+                                - generic [ref=f3e2889]: 0͏
+                                - generic [ref=f3e2890]: t͏
+                                - generic [ref=f3e2891]: h͏
+                                - generic [ref=f3e2892]: 7͏
+                            - generic [ref=f3e2893]: ·
+                            - img "Shared with Public" [ref=f3e2899]
+                      - generic [ref=f3e2907]:
+                        - generic [ref=f3e2908]: "«أنتم عنه معرضون»: هكذا وصف الله موقفنا من القرآن قبل أن يصف القرآن نفسه.﴿قُلْ هُوَ نَبَأٌ عَظِيمٌ ۝ أَنْتُمْ عَنْهُ مُعْرِضُونَ﴾ [ص: ٦٧-٦٨]من هذه الآية أخذت الصفحة اسمها، ومنها تستأنف طريقها.كل يوم ستجد هنا واحدة من أربع:تدبُّر آية لا يستعجلها الزمن.شبهة معاصرة يجيب عنها القرآن بمنطقه.مفهوم قرآني نظنّ أننا نعرفه فإذا نحن لا نعرفه.وقصة تُروى لزمننا.على نهج د. محمد عبد الله دراز في «النبأ العظيم» و«دستور الأخلاق في القرآن»: أن يُقرأ القرآن بوصفه الجواب الحيّ، لا نصًّا يُحفَظ عن ظهر قلب.السؤال الذي نبدأ به: متى آخر مرة قرأت القرآن وكأنه يُنزَّل عليك اليوم؟#النبأ_العظيم"
+                        - img "May be an image of text" [ref=f3e2913]
+                  - generic [aria-hidden]:
+                    - button [disabled]
+              - generic [ref=f3e607]:
+                - generic [ref=f3e608]:
+                  - heading "Posts" [level=2] [ref=f3e612]
+                  - generic [ref=f3e615]:
+                    - button "Filters" [ref=f3e617] [cursor=pointer]
+                    - link "Manage posts" [ref=f3e625] [cursor=pointer]:
+                      - /url: /professional_dashboard/content/content_library/?ref=profile_manage_post_cta
+                - tablist [ref=f3e633]:
+                  - tab "List view" [selected] [ref=f3e2243] [cursor=pointer]
+                  - tab "Grid view" [ref=f3e2244] [cursor=pointer]
+              - generic [ref=f3e650]:
+                - generic [ref=f3e1098]:
+                  - blockquote [ref=f3e1100]:
+                    - generic [ref=f3e1101]: Facebook
+                  - blockquote [ref=f3e1103]:
+                    - generic [ref=f3e1104]: Facebook
+                  - blockquote [ref=f3e1106]:
+                    - generic [ref=f3e1107]: Facebook
+                  - blockquote [ref=f3e1109]:
+                    - generic [ref=f3e1110]: Facebook
+                  - blockquote [ref=f3e1112]:
+                    - generic [ref=f3e1113]: Facebook
+                  - blockquote [ref=f3e1115]:
+                    - generic [ref=f3e1116]: Facebook
+                  - blockquote [ref=f3e1118]:
+                    - generic [ref=f3e1119]: Facebook
+                  - blockquote [ref=f3e1121]:
+                    - generic [ref=f3e1122]: Facebook
+                  - blockquote [ref=f3e1124]:
+                    - generic [ref=f3e1125]: Facebook
+                  - blockquote [ref=f3e1127]:
+                    - generic [ref=f3e1128]: Facebook
+                  - blockquote [ref=f3e1130]:
+                    - generic [ref=f3e1131]: Facebook
+                  - generic [ref=f3e1134]:
+                    - generic:
+                      - blockquote [ref=f3e1136]:
+                        - generic [ref=f3e1137]: Facebook
+                      - blockquote [ref=f3e1139]:
+                        - generic [ref=f3e1140]: Facebook
+                      - blockquote [ref=f3e1142]:
+                        - generic [ref=f3e1143]: Facebook
+                      - blockquote [ref=f3e1145]:
+                        - generic [ref=f3e1146]: Facebook
+                      - blockquote [ref=f3e1148]:
+                        - generic [ref=f3e1149]: Facebook
+                      - blockquote [ref=f3e1151]:
+                        - generic [ref=f3e1152]: Facebook
+                      - blockquote [ref=f3e1154]:
+                        - generic [ref=f3e1155]: Facebook
+                      - blockquote [ref=f3e1157]:
+                        - generic [ref=f3e1158]: Facebook
+                      - blockquote [ref=f3e1160]:
+                        - generic [ref=f3e1161]: Facebook
+                      - blockquote [ref=f3e1163]:
+                        - generic [ref=f3e1164]: Facebook
+                      - blockquote [ref=f3e1166]:
+                        - generic [ref=f3e1167]: Facebook
+                      - blockquote [ref=f3e1169]:
+                        - generic [ref=f3e1170]: Facebook
+                      - blockquote [ref=f3e1172]:
+                        - generic [ref=f3e1173]: Facebook
+                      - blockquote [ref=f3e1175]:
+                        - generic [ref=f3e1176]: Facebook
+                      - blockquote [ref=f3e1178]:
+                        - generic [ref=f3e1179]: Facebook
+                      - blockquote [ref=f3e1181]:
+                        - generic [ref=f3e1182]: Facebook
+                      - blockquote [ref=f3e1184]:
+                        - generic [ref=f3e1185]: Facebook
+                      - blockquote [ref=f3e1187]:
+                        - generic [ref=f3e1188]: Facebook
+                      - blockquote [ref=f3e1190]:
+                        - generic [ref=f3e1191]: Facebook
+                      - blockquote [ref=f3e1193]:
+                        - generic [ref=f3e1194]: Facebook
+                      - blockquote [ref=f3e1196]:
+                        - generic [ref=f3e1197]: Facebook
+                      - blockquote [ref=f3e1199]:
+                        - generic [ref=f3e1200]: Facebook
+                    - generic [ref=f3e1202]:
+                      - link "النبأ العظيم" [ref=f3e1206] [cursor=pointer]:
+                        - /url: https://www.facebook.com/NabaaAzim1153?__cft__[0]=AZg0kbD-DErq-6T7GmiMsvrgI9NZ32joc2hCtSr6ur9ZYRZBH3VZ2t2r7aS6iwnScXDFYC073Rmk76d_NhlWjTiMtPjC3m0nAA-njyjXx-dzHO268c0MbWbXWOTc854z1pv6KwghrOA&__tn__=%3C%3C%2CP-R
+                        - img "النبأ العظيم" [ref=f3e1208]
+                      - generic [ref=f3e1213]:
+                        - heading "النبأ العظيم Create ad" [level=3] [ref=f3e1217]:
+                          - generic [ref=f3e1218]:
+                            - link "النبأ العظيم" [ref=f3e1224] [cursor=pointer]:
+                              - /url: https://www.facebook.com/NabaaAzim1153?__cft__[0]=AZg0kbD-DErq-6T7GmiMsvrgI9NZ32joc2hCtSr6ur9ZYRZBH3VZ2t2r7aS6iwnScXDFYC073Rmk76d_NhlWjTiMtPjC3m0nAA-njyjXx-dzHO268c0MbWbXWOTc854z1pv6KwghrOA&__tn__=-UC%2CP-R
+                            - generic [ref=f3e1226]:
+                              - generic [ref=f3e1227]: ·
+                              - link "Create ad" [ref=f3e1230] [cursor=pointer]:
+                                - /url: https://www.facebook.com/ad_center/create/consolidatedad/?entry_point=www_profile_plus_create_ad_button&page_id=111845231307052&error_code=1667010&__cft__[0]=AZg0kbD-DErq-6T7GmiMsvrgI9NZ32joc2hCtSr6ur9ZYRZBH3VZ2t2r7aS6iwnScXDFYC073Rmk76d_NhlWjTiMtPjC3m0nAA-njyjXx-dzHO268c0MbWbXWOTc854z1pv6KwghrOA&__tn__=-UC%2CP-R
+                        - generic [ref=f3e1233]:
+                          - text: Published by
+                          - link "Ahmed Redwan" [ref=f3e1238] [cursor=pointer]:
+                            - /url: https://www.facebook.com/ahmed.redwan.10?__cft__[0]=AZg0kbD-DErq-6T7GmiMsvrgI9NZ32joc2hCtSr6ur9ZYRZBH3VZ2t2r7aS6iwnScXDFYC073Rmk76d_NhlWjTiMtPjC3m0nAA-njyjXx-dzHO268c0MbWbXWOTc854z1pv6KwghrOA&__tn__=-]%2CP-R
+                          - img "(tooltip)Only people who manage this Page can see who published" [ref=f3e1240]
+                          - generic [ref=f3e1241]: ·
+                          - link [ref=f3e2245] [cursor=pointer]:
+                            - /url: "?__cft__[0]=AZg0kbD-DErq-6T7GmiMsvrgI9NZ32joc2hCtSr6ur9ZYRZBH3VZ2t2r7aS6iwnScXDFYC073Rmk76d_NhlWjTiMtPjC3m0nAA-njyjXx-dzHO268c0MbWbXWOTc854z1pv6KwghrOA&__tn__=%2CO%2CP-R#?gdf"
+                            - generic "a few seconds ago" [ref=f3e2246]:
+                              - generic [ref=f3e1250]:
+                                - generic [ref=f3e1251]: e͏
+                                - generic [ref=f3e1252]: d͏
+                                - generic [ref=f3e1253]: n͏
+                                - generic [ref=f3e1254]: s͏
+                                - generic [ref=f3e1255]: r͏
+                                - generic [ref=f3e1256]: o͏
+                                - generic [ref=f3e1257]: t͏
+                                - generic [ref=f3e1258]: p͏
+                                - generic [ref=f3e1259]: o͏
+                                - generic [ref=f3e1260]: S͏
+                                - generic [ref=f3e1261]: a͏
+                                - generic [ref=f3e1262]: i͏
+                                - generic [ref=f3e1263]: 0͏
+                                - generic [ref=f3e1264]: h͏
+                                - generic [ref=f3e1265]: 5͏
+                                - generic [ref=f3e1266]: w͏
+                                - generic [ref=f3e1267]: 2͏
+                                - generic [ref=f3e1268]: s͏
+                                - generic [ref=f3e1269]: f͏
+                                - generic [ref=f3e1270]: f͏
+                                - generic [ref=f3e1271]: 9͏
+                                - generic [ref=f3e1272]: ͏
+                                - generic [ref=f3e1273]: 7͏
+                                - generic [ref=f3e1274]: 9͏
+                                - generic [ref=f3e1275]: 9͏
+                                - generic [ref=f3e1276]: 2͏
+                                - generic [ref=f3e1277]: 1͏
+                                - generic [ref=f3e1278]: 1͏
+                                - generic [ref=f3e1279]: 3͏
+                                - generic [ref=f3e1280]: l͏
+                                - generic [ref=f3e1281]: h͏
+                                - generic [ref=f3e1282]: i͏
+                                - generic [ref=f3e1283]: a͏
+                                - generic [ref=f3e1284]: 1͏
+                                - generic [ref=f3e1285]: a͏
+                                - generic [ref=f3e1286]: 5͏
+                                - generic [ref=f3e1287]: g͏
+                                - generic [ref=f3e1288]: 1͏
+                                - generic [ref=f3e1289]: u͏
+                                - generic [ref=f3e1290]: t͏
+                                - generic [ref=f3e1291]: g͏
+                                - generic [ref=f3e1292]: 8͏
+                                - generic [ref=f3e1293]: 5͏
+                                - generic [ref=f3e1294]: c͏
+                                - generic [ref=f3e1295]: t͏
+                                - generic [ref=f3e1296]: 1͏
+                                - generic [ref=f3e1297]: n͏
+                                - generic [ref=f3e1298]: 7͏
+                                - generic [ref=f3e1299]: l͏
+                                - generic [ref=f3e1300]: 3͏
+                                - generic [ref=f3e1301]: 4͏
+                                - generic [ref=f3e1302]: J͏
+                                - generic [ref=f3e1303]: o͏
+                                - generic [ref=f3e1304]: t͏
+                                - generic [ref=f3e1305]: 9͏
+                                - generic [ref=f3e1306]: t͏
+                                - generic [ref=f3e1307]: 4͏
+                                - generic [ref=f3e1308]: 5͏
+                                - generic [ref=f3e1309]: c͏
+                                - generic [ref=f3e1310]: i͏
+                          - generic [ref=f3e1311]: ·
+                          - img "Shared with Public" [ref=f3e1317]
+                      - button "Actions for this post by النبأ العظيم" [active] [ref=f3e1325] [cursor=pointer]
+                    - generic [ref=f3e1329]:
+                      - generic [ref=f3e1338]:
+                        - text: "«أنتم عنه معرضون»: هكذا وصف الله موقفنا من القرآن قبل أن يصف القرآن نفسه.﴿قُلْ هُوَ نَبَأٌ عَظِيمٌ ۝ أَنْتُمْ عَنْهُ مُعْرِضُونَ﴾ [ص: ٦٧-٦٨]من هذه الآية أخذت الصفحة اسم…"
+                        - button "See more" [ref=f3e1339] [cursor=pointer]
+                      - link [ref=f3e1342] [cursor=pointer]:
+                        - /url: https://www.facebook.com/photo/?fbid=1202143245646918&set=a.179002897960963&__cft__[0]=AZg0kbD-DErq-6T7GmiMsvrgI9NZ32joc2hCtSr6ur9ZYRZBH3VZ2t2r7aS6iwnScXDFYC073Rmk76d_NhlWjTiMtPjC3m0nAA-njyjXx-dzHO268c0MbWbXWOTc854z1pv6KwghrOA&__tn__=EH-R
+                        - img "May be an image of text" [ref=f3e1347]
+                    - generic [ref=f3e1350]:
+                      - generic [ref=f3e1354]:
+                        - generic [ref=f3e1355]:
+                          - button "React with Like to النبأ العظيم's post" [ref=f3e1356] [cursor=pointer]
+                          - button "React to النبأ العظيم's post" [ref=f3e1361] [cursor=pointer]
+                        - button "Comment on النبأ العظيم's post" [ref=f3e1365] [cursor=pointer]
+                        - button "Share النبأ العظيم's post" [ref=f3e1370] [cursor=pointer]
+                        - button "0 views" [ref=f3e1375] [cursor=pointer]:
+                          - generic [ref=f3e1382]: "0"
+                      - generic [ref=f3e1390]:
+                        - button "Switch to a different profile or Page" [ref=f3e1392] [cursor=pointer]
+                        - generic [ref=f3e1406]:
+                          - generic [ref=f3e1410]:
+                            - textbox "Comment as ‎النبأ العظيم‎" [ref=f3e1411]:
+                              - paragraph [ref=f3e1412]
+                            - generic: Comment as ‎النبأ العظيم‎
+                          - list [ref=f3e1414]:
+                            - listitem [ref=f3e1415]:
+                              - button "Comment with an avatar sticker" [ref=f3e1417] [cursor=pointer]
+                            - listitem [ref=f3e1419]:
+                              - button "Insert an emoji" [ref=f3e1421] [cursor=pointer]
+                            - listitem [ref=f3e1425]:
+                              - button "Attach a photo or video" [ref=f3e1427] [cursor=pointer]
+                            - listitem [ref=f3e1429]:
+                              - button "Comment with a GIF" [ref=f3e1431] [cursor=pointer]
+                            - listitem [ref=f3e1433]:
+                              - button "Comment with a sticker" [ref=f3e1435] [cursor=pointer]
+                  - blockquote [ref=f3e1438]:
+                    - generic [ref=f3e1439]: Facebook
+                  - blockquote [ref=f3e1441]:
+                    - generic [ref=f3e1442]: Facebook
+                  - blockquote [ref=f3e1444]:
+                    - generic [ref=f3e1445]: Facebook
+                  - blockquote [ref=f3e1447]:
+                    - generic [ref=f3e1448]: Facebook
+                  - blockquote [ref=f3e1450]:
+                    - generic [ref=f3e1451]: Facebook
+                  - blockquote [ref=f3e1453]:
+                    - generic [ref=f3e1454]: Facebook
+                  - blockquote [ref=f3e1456]:
+                    - generic [ref=f3e1457]: Facebook
+                  - blockquote [ref=f3e1459]:
+                    - generic [ref=f3e1460]: Facebook
+                  - blockquote [ref=f3e1462]:
+                    - generic [ref=f3e1463]: Facebook
+                  - blockquote [ref=f3e1465]:
+                    - generic [ref=f3e1466]: Facebook
+                  - blockquote [ref=f3e1468]:
+                    - generic [ref=f3e1469]: Facebook
+                - generic [ref=f3e1473]:
+                  - blockquote [ref=f3e1475]:
+                    - generic [ref=f3e1476]: Facebook
+                  - blockquote [ref=f3e1478]:
+                    - generic [ref=f3e1479]: Facebook
+                  - blockquote [ref=f3e1481]:
+                    - generic [ref=f3e1482]: Facebook
+                  - blockquote [ref=f3e1484]:
+                    - generic [ref=f3e1485]: Facebook
+                  - blockquote [ref=f3e1487]:
+                    - generic [ref=f3e1488]: Facebook
+                  - blockquote [ref=f3e1490]:
+                    - generic [ref=f3e1491]: Facebook
+                  - blockquote [ref=f3e1493]:
+                    - generic [ref=f3e1494]: Facebook
+                  - blockquote [ref=f3e1496]:
+                    - generic [ref=f3e1497]: Facebook
+                  - blockquote [ref=f3e1499]:
+                    - generic [ref=f3e1500]: Facebook
+                  - blockquote [ref=f3e1502]:
+                    - generic [ref=f3e1503]: Facebook
+                  - blockquote [ref=f3e1505]:
+                    - generic [ref=f3e1506]: Facebook
+                  - generic [ref=f3e1509]:
+                    - generic:
+                      - blockquote [ref=f3e1511]:
+                        - generic [ref=f3e1512]: Facebook
+                      - blockquote [ref=f3e1514]:
+                        - generic [ref=f3e1515]: Facebook
+                      - blockquote [ref=f3e1517]:
+                        - generic [ref=f3e1518]: Facebook
+                      - blockquote [ref=f3e1520]:
+                        - generic [ref=f3e1521]: Facebook
+                      - blockquote [ref=f3e1523]:
+                        - generic [ref=f3e1524]: Facebook
+                      - blockquote [ref=f3e1526]:
+                        - generic [ref=f3e1527]: Facebook
+                      - blockquote [ref=f3e1529]:
+                        - generic [ref=f3e1530]: Facebook
+                      - blockquote [ref=f3e1532]:
+                        - generic [ref=f3e1533]: Facebook
+                      - blockquote [ref=f3e1535]:
+                        - generic [ref=f3e1536]: Facebook
+                      - blockquote [ref=f3e1538]:
+                        - generic [ref=f3e1539]: Facebook
+                      - blockquote [ref=f3e1541]:
+                        - generic [ref=f3e1542]: Facebook
+                      - blockquote [ref=f3e1544]:
+                        - generic [ref=f3e1545]: Facebook
+                      - blockquote [ref=f3e1547]:
+                        - generic [ref=f3e1548]: Facebook
+                      - blockquote [ref=f3e1550]:
+                        - generic [ref=f3e1551]: Facebook
+                      - blockquote [ref=f3e1553]:
+                        - generic [ref=f3e1554]: Facebook
+                      - blockquote [ref=f3e1556]:
+                        - generic [ref=f3e1557]: Facebook
+                      - blockquote [ref=f3e1559]:
+                        - generic [ref=f3e1560]: Facebook
+                      - blockquote [ref=f3e1562]:
+                        - generic [ref=f3e1563]: Facebook
+                      - blockquote [ref=f3e1565]:
+                        - generic [ref=f3e1566]: Facebook
+                      - blockquote [ref=f3e1568]:
+                        - generic [ref=f3e1569]: Facebook
+                      - blockquote [ref=f3e1571]:
+                        - generic [ref=f3e1572]: Facebook
+                      - blockquote [ref=f3e1574]:
+                        - generic [ref=f3e1575]: Facebook
+                    - generic [ref=f3e1577]:
+                      - link "النبأ العظيم" [ref=f3e1581] [cursor=pointer]:
+                        - /url: https://www.facebook.com/NabaaAzim1153?__cft__[0]=AZhvNls9b5XJNt8PJ-OOTeG3bQp5hVzierjaATqzsEUdAKA8eTwuJ6mZyKQFj4u-kN9tWLekY6-3sexdVNNS4Ttxd8Kima-i6ReFlUrkClIfSFqhMBUA85-EqB40d6Xx0OSalzcsO3jiD1b-Ro9no3eb6aYwDEDqUWwkpN-Mt97G2lXC59xphiC4kPdLTbRVxSM7Qg&__tn__=%3C%3C%2CP-R
+                        - img "النبأ العظيم" [ref=f3e1583]
+                      - generic [ref=f3e1588]:
+                        - heading [level=3] [ref=f3e1592]:
+                          - generic [ref=f3e1595]:
+                            - text: ‎
+                            - link "النبأ العظيم" [ref=f3e1601] [cursor=pointer]:
+                              - /url: https://www.facebook.com/NabaaAzim1153?__cft__[0]=AZhvNls9b5XJNt8PJ-OOTeG3bQp5hVzierjaATqzsEUdAKA8eTwuJ6mZyKQFj4u-kN9tWLekY6-3sexdVNNS4Ttxd8Kima-i6ReFlUrkClIfSFqhMBUA85-EqB40d6Xx0OSalzcsO3jiD1b-Ro9no3eb6aYwDEDqUWwkpN-Mt97G2lXC59xphiC4kPdLTbRVxSM7Qg&__tn__=-]C%2CP-R
+                            - text: ‎ updated their profile picture.
+                        - generic [ref=f3e1604]:
+                          - text: Published by
+                          - link "Ahmed Redwan" [ref=f3e1609] [cursor=pointer]:
+                            - /url: https://www.facebook.com/ahmed.redwan.10?__cft__[0]=AZhvNls9b5XJNt8PJ-OOTeG3bQp5hVzierjaATqzsEUdAKA8eTwuJ6mZyKQFj4u-kN9tWLekY6-3sexdVNNS4Ttxd8Kima-i6ReFlUrkClIfSFqhMBUA85-EqB40d6Xx0OSalzcsO3jiD1b-Ro9no3eb6aYwDEDqUWwkpN-Mt97G2lXC59xphiC4kPdLTbRVxSM7Qg&__tn__=-]%2CP-R
+                          - img "(tooltip)Only people who manage this Page can see who published" [ref=f3e1611]
+                          - generic [ref=f3e1612]: ·
+                          - link [ref=f3e1618] [cursor=pointer]:
+                            - /url: "?__cft__[0]=AZhvNls9b5XJNt8PJ-OOTeG3bQp5hVzierjaATqzsEUdAKA8eTwuJ6mZyKQFj4u-kN9tWLekY6-3sexdVNNS4Ttxd8Kima-i6ReFlUrkClIfSFqhMBUA85-EqB40d6Xx0OSalzcsO3jiD1b-Ro9no3eb6aYwDEDqUWwkpN-Mt97G2lXC59xphiC4kPdLTbRVxSM7Qg&__tn__=%2CO%2CP-R#?ebd"
+                            - generic "about an hour ago" [ref=f3e1620]
+                          - generic [ref=f3e1623]: ·
+                          - generic [ref=f3e1628]:
+                            - generic [ref=f3e1629]: Shared with Public
+                            - button "Edit audience. Currently sharing with Public." [ref=f3e1630] [cursor=pointer]:
+                              - img "Public" [ref=f3e1633]
+                      - button "Actions for this post by النبأ العظيم" [ref=f3e1636] [cursor=pointer]
+                    - link [ref=f3e1644] [cursor=pointer]:
+                      - /url: https://www.facebook.com/photo/?fbid=1202064832321426&set=a.179002904627629&__cft__[0]=AZhvNls9b5XJNt8PJ-OOTeG3bQp5hVzierjaATqzsEUdAKA8eTwuJ6mZyKQFj4u-kN9tWLekY6-3sexdVNNS4Ttxd8Kima-i6ReFlUrkClIfSFqhMBUA85-EqB40d6Xx0OSalzcsO3jiD1b-Ro9no3eb6aYwDEDqUWwkpN-Mt97G2lXC59xphiC4kPdLTbRVxSM7Qg&__tn__=~H-R
+                      - img "No photo description available." [ref=f3e1646]
+                    - generic [ref=f3e1649]:
+                      - generic [ref=f3e1653]:
+                        - generic [ref=f3e1654]:
+                          - button "React with Like to النبأ العظيم's post" [ref=f3e1655] [cursor=pointer]
+                          - button "React to النبأ العظيم's post" [ref=f3e1660] [cursor=pointer]
+                        - button "Comment on النبأ العظيم's post" [ref=f3e1664] [cursor=pointer]
+                        - button "Share النبأ العظيم's post" [ref=f3e1669] [cursor=pointer]
+                        - button "30 views" [ref=f3e2915] [cursor=pointer]:
+                          - generic [ref=f3e1681]: "30"
+                      - generic [ref=f3e1689]:
+                        - button "Switch to a different profile or Page" [ref=f3e1691] [cursor=pointer]
+                        - generic [ref=f3e1705]:
+                          - textbox "Comment as ‎النبأ العظيم‎" [ref=f3e1710]:
+                            - paragraph [ref=f3e1711]: "«أنتم عنه معرضون»: هكذا وصف الله موقفنا من القرآن قبل أن يصف القرآن نفسه.﴿قُلْ هُوَ نَبَأٌ عَظِيمٌ ۝ أَنْتُمْ عَنْهُ مُعْرِضُونَ﴾ [ص: ٦٧-٦٨]من هذه الآية أخذت الصفحة اسمها، ومنها تستأنف طريقها.كل يوم ستجد هنا واحدة من أربع:تدبُّر آية لا يستعجلها الزمن.شبهة معاصرة يجيب عنها القرآن بمنطقه.مفهوم قرآني نظنّ أننا نعرفه فإذا نحن لا نعرفه.وقصة تُروى لزمننا.على نهج د. محمد عبد الله دراز في «النبأ العظيم» و«دستور الأخلاق في القرآن»: أن يُقرأ القرآن بوصفه الجواب الحيّ، لا نصًّا يُحفَظ عن ظهر قلب.السؤال الذي نبدأ به: متى آخر مرة قرأت القرآن وكأنه يُنزَّل عليك اليوم؟#النبأ_العظيم"
+                          - list [ref=f3e1714]:
+                            - listitem [ref=f3e1715]:
+                              - button "Comment with an avatar sticker" [ref=f3e1717] [cursor=pointer]
+                            - listitem [ref=f3e1719]:
+                              - button "Insert an emoji" [ref=f3e1721] [cursor=pointer]
+                            - listitem [ref=f3e1725]:
+                              - button "Attach a photo or video" [ref=f3e1727] [cursor=pointer]
+                            - listitem [ref=f3e1729]:
+                              - button "Comment with a GIF" [ref=f3e1731] [cursor=pointer]
+                            - listitem [ref=f3e1733]:
+                              - button "Comment with a sticker" [ref=f3e1735] [cursor=pointer]
+                  - blockquote [ref=f3e1738]:
+                    - generic [ref=f3e1739]: Facebook
+                  - blockquote [ref=f3e1741]:
+                    - generic [ref=f3e1742]: Facebook
+                  - blockquote [ref=f3e1744]:
+                    - generic [ref=f3e1745]: Facebook
+                  - blockquote [ref=f3e1747]:
+                    - generic [ref=f3e1748]: Facebook
+                  - blockquote [ref=f3e1750]:
+                    - generic [ref=f3e1751]: Facebook
+                  - blockquote [ref=f3e1753]:
+                    - generic [ref=f3e1754]: Facebook
+                  - blockquote [ref=f3e1756]:
+                    - generic [ref=f3e1757]: Facebook
+                  - blockquote [ref=f3e1759]:
+                    - generic [ref=f3e1760]: Facebook
+                  - blockquote [ref=f3e1762]:
+                    - generic [ref=f3e1763]: Facebook
+                  - blockquote [ref=f3e1765]:
+                    - generic [ref=f3e1766]: Facebook
+                  - blockquote [ref=f3e1768]:
+                    - generic [ref=f3e1769]: Facebook
+                - generic [ref=f3e1782]:
+                  - blockquote [ref=f3e1784]:
+                    - generic [ref=f3e1785]: Facebook
+                  - blockquote [ref=f3e1787]:
+                    - generic [ref=f3e1788]: Facebook
+                  - blockquote [ref=f3e1790]:
+                    - generic [ref=f3e1791]: Facebook
+                  - blockquote [ref=f3e1793]:
+                    - generic [ref=f3e1794]: Facebook
+                  - blockquote [ref=f3e1796]:
+                    - generic [ref=f3e1797]: Facebook
+                  - blockquote [ref=f3e1799]:
+                    - generic [ref=f3e1800]: Facebook
+                  - blockquote [ref=f3e1802]:
+                    - generic [ref=f3e1803]: Facebook
+                  - blockquote [ref=f3e1805]:
+                    - generic [ref=f3e1806]: Facebook
+                  - blockquote [ref=f3e1808]:
+                    - generic [ref=f3e1809]: Facebook
+                  - blockquote [ref=f3e1811]:
+                    - generic [ref=f3e1812]: Facebook
+                  - blockquote [ref=f3e1814]:
+                    - generic [ref=f3e1815]: Facebook
+                  - generic [ref=f3e1818]:
+                    - generic:
+                      - blockquote [ref=f3e1820]:
+                        - generic [ref=f3e1821]: Facebook
+                      - blockquote [ref=f3e1823]:
+                        - generic [ref=f3e1824]: Facebook
+                      - blockquote [ref=f3e1826]:
+                        - generic [ref=f3e1827]: Facebook
+                      - blockquote [ref=f3e1829]:
+                        - generic [ref=f3e1830]: Facebook
+                      - blockquote [ref=f3e1832]:
+                        - generic [ref=f3e1833]: Facebook
+                      - blockquote [ref=f3e1835]:
+                        - generic [ref=f3e1836]: Facebook
+                      - blockquote [ref=f3e1838]:
+                        - generic [ref=f3e1839]: Facebook
+                      - blockquote [ref=f3e1841]:
+                        - generic [ref=f3e1842]: Facebook
+                      - blockquote [ref=f3e1844]:
+                        - generic [ref=f3e1845]: Facebook
+                      - blockquote [ref=f3e1847]:
+                        - generic [ref=f3e1848]: Facebook
+                      - blockquote [ref=f3e1850]:
+                        - generic [ref=f3e1851]: Facebook
+                      - blockquote [ref=f3e1853]:
+                        - generic [ref=f3e1854]: Facebook
+                      - blockquote [ref=f3e1856]:
+                        - generic [ref=f3e1857]: Facebook
+                      - blockquote [ref=f3e1859]:
+                        - generic [ref=f3e1860]: Facebook
+                      - blockquote [ref=f3e1862]:
+                        - generic [ref=f3e1863]: Facebook
+                      - blockquote [ref=f3e1865]:
+                        - generic [ref=f3e1866]: Facebook
+                      - blockquote [ref=f3e1868]:
+                        - generic [ref=f3e1869]: Facebook
+                      - blockquote [ref=f3e1871]:
+                        - generic [ref=f3e1872]: Facebook
+                      - blockquote [ref=f3e1874]:
+                        - generic [ref=f3e1875]: Facebook
+                      - blockquote [ref=f3e1877]:
+                        - generic [ref=f3e1878]: Facebook
+                      - blockquote [ref=f3e1880]:
+                        - generic [ref=f3e1881]: Facebook
+                      - blockquote [ref=f3e1883]:
+                        - generic [ref=f3e1884]: Facebook
+                    - generic [ref=f3e1886]:
+                      - link "النبأ العظيم" [ref=f3e1890] [cursor=pointer]:
+                        - /url: https://www.facebook.com/NabaaAzim1153?__cft__[0]=AZjyQr2XCFJCePTUKKz-e6CyS2TjnCLu9q_o7MFwhUprKi3DE8jhv_PubF7wjNDRyClnPRsp6jtI6PJzm5ujE5Dva_Zo7n1WlA9J2Cqiwn0bZnpU_1mBKIePRKFfEaXgwEEL4vDpjch3MrGyikM6HkLWQq6x4ZnpFbfXWDaEIiUTHhS1L4X9FF4124PVApNNFphUntcvTf5p_jR9or6jxQ&__tn__=%3C%3C%2CP-R
+                        - img "النبأ العظيم" [ref=f3e1892]
+                      - generic [ref=f3e1897]:
+                        - heading "النبأ العظيم Create ad" [level=3] [ref=f3e1901]:
+                          - generic [ref=f3e1902]:
+                            - link "النبأ العظيم" [ref=f3e1908] [cursor=pointer]:
+                              - /url: https://www.facebook.com/NabaaAzim1153?__cft__[0]=AZjyQr2XCFJCePTUKKz-e6CyS2TjnCLu9q_o7MFwhUprKi3DE8jhv_PubF7wjNDRyClnPRsp6jtI6PJzm5ujE5Dva_Zo7n1WlA9J2Cqiwn0bZnpU_1mBKIePRKFfEaXgwEEL4vDpjch3MrGyikM6HkLWQq6x4ZnpFbfXWDaEIiUTHhS1L4X9FF4124PVApNNFphUntcvTf5p_jR9or6jxQ&__tn__=-UC%2CP-R
+                            - generic [ref=f3e1910]:
+                              - generic [ref=f3e1911]: ·
+                              - link "Create ad" [ref=f3e1914] [cursor=pointer]:
+                                - /url: https://www.facebook.com/ad_center/create/consolidatedad/?entry_point=www_profile_plus_create_ad_button&page_id=111845231307052&error_code=1667097&__cft__[0]=AZjyQr2XCFJCePTUKKz-e6CyS2TjnCLu9q_o7MFwhUprKi3DE8jhv_PubF7wjNDRyClnPRsp6jtI6PJzm5ujE5Dva_Zo7n1WlA9J2Cqiwn0bZnpU_1mBKIePRKFfEaXgwEEL4vDpjch3MrGyikM6HkLWQq6x4ZnpFbfXWDaEIiUTHhS1L4X9FF4124PVApNNFphUntcvTf5p_jR9or6jxQ&__tn__=-UC%2CP-R
+                        - generic [ref=f3e1917]:
+                          - text: Published by
+                          - link "Ahmed Redwan" [ref=f3e1922] [cursor=pointer]:
+                            - /url: https://www.facebook.com/ahmed.redwan.10?__cft__[0]=AZjyQr2XCFJCePTUKKz-e6CyS2TjnCLu9q_o7MFwhUprKi3DE8jhv_PubF7wjNDRyClnPRsp6jtI6PJzm5ujE5Dva_Zo7n1WlA9J2Cqiwn0bZnpU_1mBKIePRKFfEaXgwEEL4vDpjch3MrGyikM6HkLWQq6x4ZnpFbfXWDaEIiUTHhS1L4X9FF4124PVApNNFphUntcvTf5p_jR9or6jxQ&__tn__=-]%2CP-R
+                          - img "(tooltip)Only people who manage this Page can see who published" [ref=f3e1924]
+                          - generic [ref=f3e1925]: ·
+                          - link [ref=f3e1931] [cursor=pointer]:
+                            - /url: "?__cft__[0]=AZjyQr2XCFJCePTUKKz-e6CyS2TjnCLu9q_o7MFwhUprKi3DE8jhv_PubF7wjNDRyClnPRsp6jtI6PJzm5ujE5Dva_Zo7n1WlA9J2Cqiwn0bZnpU_1mBKIePRKFfEaXgwEEL4vDpjch3MrGyikM6HkLWQq6x4ZnpFbfXWDaEIiUTHhS1L4X9FF4124PVApNNFphUntcvTf5p_jR9or6jxQ&__tn__=%2CO%2CP-R#?fja"
+                          - generic [ref=f3e1936]: ·
+                          - img "Shared with Public" [ref=f3e1942]
+                      - button "Actions for this post by النبأ العظيم" [ref=f3e1950] [cursor=pointer]
+                    - link "Open reel in Reels Viewer" [ref=f3e1960] [cursor=pointer]:
+                      - /url: /reel/6277013902426044/?s=single_unit&__cft__[0]=AZjyQr2XCFJCePTUKKz-e6CyS2TjnCLu9q_o7MFwhUprKi3DE8jhv_PubF7wjNDRyClnPRsp6jtI6PJzm5ujE5Dva_Zo7n1WlA9J2Cqiwn0bZnpU_1mBKIePRKFfEaXgwEEL4vDpjch3MrGyikM6HkLWQq6x4ZnpFbfXWDaEIiUTHhS1L4X9FF4124PVApNNFphUntcvTf5p_jR9or6jxQ&__tn__=H-R
+                      - generic [ref=f3e1961]:
+                        - group "Video player" [ref=f3e1970]
+                        - generic [ref=f3e1972]:
+                          - generic [ref=f3e1974]: ‏ابتهال الفجر زمان صوت وأداء لا يمكن وصفهما رحمك الله ياشيخ نصر 😥💔
+                          - generic [ref=f3e1978]:
+                            - generic [aria-hidden]:
+                              - button [disabled]
+                            - generic [aria-hidden]:
+                              - button [disabled]
+                        - generic [ref=f3e1985]:
+                          - generic [ref=f3e1988]:
+                            - link [ref=f3e1992]:
+                              - /url: https://www.facebook.com/karwaneleslam?__cft__[0]=AZjyQr2XCFJCePTUKKz-e6CyS2TjnCLu9q_o7MFwhUprKi3DE8jhv_PubF7wjNDRyClnPRsp6jtI6PJzm5ujE5Dva_Zo7n1WlA9J2Cqiwn0bZnpU_1mBKIePRKFfEaXgwEEL4vDpjch3MrGyikM6HkLWQq6x4ZnpFbfXWDaEIiUTHhS1L4X9FF4124PVApNNFphUntcvTf5p_jR9or6jxQ&__cft__[1]=AZjx5Ieh1rTgNIs-ydGaMzhuBB6aFRphWx1-gfwK99zc4nZiLHDBWr-mNrH6FYhaO0ysRy_hHDN3rnAiIOBxcBEBdm6OnxgOd-YC8-p8LO7ZxIvRd1rMXp2TRXQHF8zz5P5RGsby3f5jQEQnT5rVEzoWodpnOp_l1LONeUdzPZM&__tn__=H-R
+                            - generic [ref=f3e1999]:
+                              - generic [ref=f3e2001]:
+                                - heading [level=4] [ref=f3e2002]:
+                                  - link "نصر الدين طوبار" [ref=f3e2007]:
+                                    - /url: https://www.facebook.com/karwaneleslam?__cft__[0]=AZjyQr2XCFJCePTUKKz-e6CyS2TjnCLu9q_o7MFwhUprKi3DE8jhv_PubF7wjNDRyClnPRsp6jtI6PJzm5ujE5Dva_Zo7n1WlA9J2Cqiwn0bZnpU_1mBKIePRKFfEaXgwEEL4vDpjch3MrGyikM6HkLWQq6x4ZnpFbfXWDaEIiUTHhS1L4X9FF4124PVApNNFphUntcvTf5p_jR9or6jxQ&__cft__[1]=AZjx5Ieh1rTgNIs-ydGaMzhuBB6aFRphWx1-gfwK99zc4nZiLHDBWr-mNrH6FYhaO0ysRy_hHDN3rnAiIOBxcBEBdm6OnxgOd-YC8-p8LO7ZxIvRd1rMXp2TRXQHF8zz5P5RGsby3f5jQEQnT5rVEzoWodpnOp_l1LONeUdzPZM&__tn__=-]H-R
+                                - generic [ref=f3e2010]:
+                                  - generic [ref=f3e2011]: ·
+                                  - button "Follow نصر الدين طوبار" [ref=f3e2013]: Follow
+                              - generic [ref=f3e2019]:
+                                - text: Jun 20
+                                - generic [ref=f3e2020]: ·
+                                - 'button "Privacy: Public" [ref=f3e2026]'
+                          - button "Unmute" [ref=f3e2033]
+                    - generic [ref=f3e2039]:
+                      - generic [ref=f3e2043]:
+                        - generic [ref=f3e2044]:
+                          - button "Remove Like from النبأ العظيم's post" [ref=f3e2045] [cursor=pointer]:
+                            - generic [ref=f3e2046]: "3"
+                          - button "Change Like reaction on النبأ العظيم's post" [ref=f3e2052] [cursor=pointer]
+                        - button "Comment on النبأ العظيم's post, 1 comment" [ref=f3e2056] [cursor=pointer]:
+                          - generic [ref=f3e2057]: "1"
+                        - button "Share النبأ العظيم's post" [ref=f3e2063] [cursor=pointer]
+                        - button "12 views" [ref=f3e2068] [cursor=pointer]:
+                          - generic [ref=f3e2075]: "12"
+                      - generic [ref=f3e2077]:
+                        - article "Comment by النبأ العظيم a year ago" [ref=f3e2081]:
+                          - link [aria-hidden] [ref=f3e2085] [cursor=pointer]:
+                            - /url: https://www.facebook.com/NabaaAzim1153?comment_id=Y29tbWVudDo3ODM2NTg1NTA4Mjg3MjVfMTI2MDgxODIwMjQ4NzM1OA%3D%3D&__cft__[0]=AZjyQr2XCFJCePTUKKz-e6CyS2TjnCLu9q_o7MFwhUprKi3DE8jhv_PubF7wjNDRyClnPRsp6jtI6PJzm5ujE5Dva_Zo7n1WlA9J2Cqiwn0bZnpU_1mBKIePRKFfEaXgwEEL4vDpjch3MrGyikM6HkLWQq6x4ZnpFbfXWDaEIiUTHhS1L4X9FF4124PVApNNFphUntcvTf5p_jR9or6jxQ&__tn__=R-R
+                          - generic [ref=f3e2091]:
+                            - generic [ref=f3e2092]:
+                              - generic [ref=f3e2095]:
+                                - generic [ref=f3e2096]:
+                                  - link "النبأ العظيم" [ref=f3e2100] [cursor=pointer]:
+                                    - /url: https://www.facebook.com/NabaaAzim1153?comment_id=Y29tbWVudDo3ODM2NTg1NTA4Mjg3MjVfMTI2MDgxODIwMjQ4NzM1OA%3D%3D&__cft__[0]=AZjyQr2XCFJCePTUKKz-e6CyS2TjnCLu9q_o7MFwhUprKi3DE8jhv_PubF7wjNDRyClnPRsp6jtI6PJzm5ujE5Dva_Zo7n1WlA9J2Cqiwn0bZnpU_1mBKIePRKFfEaXgwEEL4vDpjch3MrGyikM6HkLWQq6x4ZnpFbfXWDaEIiUTHhS1L4X9FF4124PVApNNFphUntcvTf5p_jR9or6jxQ&__tn__=R-R
+                                  - generic [ref=f3e2104]:
+                                    - generic [ref=f3e2105]: ·
+                                    - generic [ref=f3e2109]:
+                                      - generic [aria-hidden] [ref=f3e2110]: Tuesday, August 26, 2025 at 6:48 PM
+                                      - link "1y, a year ago, view comment" [ref=f3e2112] [cursor=pointer]:
+                                        - /url: https://www.facebook.com/NabaaAzim1153/posts/pfbid0pRG4GmxgPa4m6pcVNPoNDFfFtAfchGyYnPrMvowXDQJDAKgoLynWaNmpKyM86NBl?comment_id=1260818202487358&__cft__[0]=AZjyQr2XCFJCePTUKKz-e6CyS2TjnCLu9q_o7MFwhUprKi3DE8jhv_PubF7wjNDRyClnPRsp6jtI6PJzm5ujE5Dva_Zo7n1WlA9J2Cqiwn0bZnpU_1mBKIePRKFfEaXgwEEL4vDpjch3MrGyikM6HkLWQq6x4ZnpFbfXWDaEIiUTHhS1L4X9FF4124PVApNNFphUntcvTf5p_jR9or6jxQ&__tn__=R-R
+                                        - generic [ref=f3e2113]: 1y
+                                  - generic [ref=f3e2115]:
+                                    - generic [ref=f3e2116]: ·
+                                    - button "View information about identity badges" [ref=f3e2120] [cursor=pointer]:
+                                      - generic [ref=f3e2121]: Author
+                                - generic [ref=f3e2124]: يرحمك الله ويرحم أيام الذهنية الخلقية والتراحم
+                              - button "Edit or delete this" [ref=f3e2132] [cursor=pointer]
+                            - generic [ref=f3e2136]:
+                              - generic [ref=f3e2140]:
+                                - button "Like" [ref=f3e2142] [cursor=pointer]:
+                                  - img "Like" [ref=f3e2144]
+                                - button "React" [ref=f3e2146] [cursor=pointer]
+                              - button "Downvote comment" [ref=f3e2150] [cursor=pointer]
+                              - button "Reply" [ref=f3e2157] [cursor=pointer]
+                        - generic [ref=f3e2163]:
+                          - button "Switch to a different profile or Page" [ref=f3e2165] [cursor=pointer]
+                          - generic [ref=f3e2179]:
+                            - generic [ref=f3e2183]:
+                              - textbox "Comment as ‎النبأ العظيم‎" [ref=f3e2184]:
+                                - paragraph [ref=f3e2185]
+                              - generic: Comment as ‎النبأ العظيم‎
+                            - list [ref=f3e2187]:
+                              - listitem [ref=f3e2188]:
+                                - button "Comment with an avatar sticker" [ref=f3e2190] [cursor=pointer]
+                              - listitem [ref=f3e2192]:
+                                - button "Insert an emoji" [ref=f3e2194] [cursor=pointer]
+                              - listitem [ref=f3e2198]:
+                                - button "Attach a photo or video" [ref=f3e2200] [cursor=pointer]
+                              - listitem [ref=f3e2202]:
+                                - button "Comment with a GIF" [ref=f3e2204] [cursor=pointer]
+                              - listitem [ref=f3e2206]:
+                                - button "Comment with a sticker" [ref=f3e2208] [cursor=pointer]
+                  - blockquote [ref=f3e2211]:
+                    - generic [ref=f3e2212]: Facebook
+                  - blockquote [ref=f3e2214]:
+                    - generic [ref=f3e2215]: Facebook
+                  - blockquote [ref=f3e2217]:
+                    - generic [ref=f3e2218]: Facebook
+                  - blockquote [ref=f3e2220]:
+                    - generic [ref=f3e2221]: Facebook
+                  - blockquote [ref=f3e2223]:
+                    - generic [ref=f3e2224]: Facebook
+                  - blockquote [ref=f3e2226]:
+                    - generic [ref=f3e2227]: Facebook
+                  - blockquote [ref=f3e2229]:
+                    - generic [ref=f3e2230]: Facebook
+                  - blockquote [ref=f3e2232]:
+                    - generic [ref=f3e2233]: Facebook
+                  - blockquote [ref=f3e2235]:
+                    - generic [ref=f3e2236]: Facebook
+                  - blockquote [ref=f3e2238]:
+                    - generic [ref=f3e2239]: Facebook
+                  - blockquote [ref=f3e2241]:
+                    - generic [ref=f3e2242]: Facebook
+                - generic [ref=f3e2259]:
+                  - blockquote [ref=f3e2261]:
+                    - generic [ref=f3e2262]: Facebook
+                  - blockquote [ref=f3e2264]:
+                    - generic [ref=f3e2265]: Facebook
+                  - blockquote [ref=f3e2267]:
+                    - generic [ref=f3e2268]: Facebook
+                  - blockquote [ref=f3e2270]:
+                    - generic [ref=f3e2271]: Facebook
+                  - blockquote [ref=f3e2273]:
+                    - generic [ref=f3e2274]: Facebook
+                  - blockquote [ref=f3e2276]:
+                    - generic [ref=f3e2277]: Facebook
+                  - blockquote [ref=f3e2279]:
+                    - generic [ref=f3e2280]: Facebook
+                  - blockquote [ref=f3e2282]:
+                    - generic [ref=f3e2283]: Facebook
+                  - blockquote [ref=f3e2285]:
+                    - generic [ref=f3e2286]: Facebook
+                  - blockquote [ref=f3e2288]:
+                    - generic [ref=f3e2289]: Facebook
+                  - blockquote [ref=f3e2291]:
+                    - generic [ref=f3e2292]: Facebook
+                  - generic [ref=f3e2295]:
+                    - generic:
+                      - blockquote [ref=f3e2297]:
+                        - generic [ref=f3e2298]: Facebook
+                      - blockquote [ref=f3e2300]:
+                        - generic [ref=f3e2301]: Facebook
+                      - blockquote [ref=f3e2303]:
+                        - generic [ref=f3e2304]: Facebook
+                      - blockquote [ref=f3e2306]:
+                        - generic [ref=f3e2307]: Facebook
+                      - blockquote [ref=f3e2309]:
+                        - generic [ref=f3e2310]: Facebook
+                      - blockquote [ref=f3e2312]:
+                        - generic [ref=f3e2313]: Facebook
+                      - blockquote [ref=f3e2315]:
+                        - generic [ref=f3e2316]: Facebook
+                      - blockquote [ref=f3e2318]:
+                        - generic [ref=f3e2319]: Facebook
+                      - blockquote [ref=f3e2321]:
+                        - generic [ref=f3e2322]: Facebook
+                      - blockquote [ref=f3e2324]:
+                        - generic [ref=f3e2325]: Facebook
+                      - blockquote [ref=f3e2327]:
+                        - generic [ref=f3e2328]: Facebook
+                      - blockquote [ref=f3e2330]:
+                        - generic [ref=f3e2331]: Facebook
+                      - blockquote [ref=f3e2333]:
+                        - generic [ref=f3e2334]: Facebook
+                      - blockquote [ref=f3e2336]:
+                        - generic [ref=f3e2337]: Facebook
+                      - blockquote [ref=f3e2339]:
+                        - generic [ref=f3e2340]: Facebook
+                      - blockquote [ref=f3e2342]:
+                        - generic [ref=f3e2343]: Facebook
+                      - blockquote [ref=f3e2345]:
+                        - generic [ref=f3e2346]: Facebook
+                      - blockquote [ref=f3e2348]:
+                        - generic [ref=f3e2349]: Facebook
+                      - blockquote [ref=f3e2351]:
+                        - generic [ref=f3e2352]: Facebook
+                      - blockquote [ref=f3e2354]:
+                        - generic [ref=f3e2355]: Facebook
+                      - blockquote [ref=f3e2357]:
+                        - generic [ref=f3e2358]: Facebook
+                      - blockquote [ref=f3e2360]:
+                        - generic [ref=f3e2361]: Facebook
+                    - generic [ref=f3e2363]:
+                      - link "النبأ العظيم" [ref=f3e2367] [cursor=pointer]:
+                        - /url: https://www.facebook.com/NabaaAzim1153?__cft__[0]=AZitiEaGGYVei4Zq4A46KMah1qqGN5ksl63b1JaC2dHPWwmQMXwXcsGV_Ay4U-ygBE7ULwVUCEQ9P8d8OMBQ-sdszxy7WLY5BfLAw62kGsnBmEV3W51N84EXwGTMJ2oT2cmOELtSguEZMLoYVPtIZcchn-jw5d0Zf7lPt3oRr0H8vvT2WzWnTgkVcgqShTGn2Sam-9SFxt5Q0La3fclf0A&__tn__=%3C%3C%2CP-R
+                        - img "النبأ العظيم" [ref=f3e2369]
+                      - generic [ref=f3e2374]:
+                        - heading "النبأ العظيم Create ad" [level=3] [ref=f3e2378]:
+                          - generic [ref=f3e2379]:
+                            - link "النبأ العظيم" [ref=f3e2385] [cursor=pointer]:
+                              - /url: https://www.facebook.com/NabaaAzim1153?__cft__[0]=AZitiEaGGYVei4Zq4A46KMah1qqGN5ksl63b1JaC2dHPWwmQMXwXcsGV_Ay4U-ygBE7ULwVUCEQ9P8d8OMBQ-sdszxy7WLY5BfLAw62kGsnBmEV3W51N84EXwGTMJ2oT2cmOELtSguEZMLoYVPtIZcchn-jw5d0Zf7lPt3oRr0H8vvT2WzWnTgkVcgqShTGn2Sam-9SFxt5Q0La3fclf0A&__tn__=-UC%2CP-R
+                            - generic [ref=f3e2387]:
+                              - generic [ref=f3e2388]: ·
+                              - link "Create ad" [ref=f3e2391] [cursor=pointer]:
+                                - /url: https://www.facebook.com/ad_center/create/consolidatedad/?entry_point=www_profile_plus_create_ad_button&page_id=111845231307052&error_code=1667097&__cft__[0]=AZitiEaGGYVei4Zq4A46KMah1qqGN5ksl63b1JaC2dHPWwmQMXwXcsGV_Ay4U-ygBE7ULwVUCEQ9P8d8OMBQ-sdszxy7WLY5BfLAw62kGsnBmEV3W51N84EXwGTMJ2oT2cmOELtSguEZMLoYVPtIZcchn-jw5d0Zf7lPt3oRr0H8vvT2WzWnTgkVcgqShTGn2Sam-9SFxt5Q0La3fclf0A&__tn__=-UC%2CP-R
+                        - generic [ref=f3e2394]:
+                          - text: Published by
+                          - link "Ahmed Redwan" [ref=f3e2399] [cursor=pointer]:
+                            - /url: https://www.facebook.com/ahmed.redwan.10?__cft__[0]=AZitiEaGGYVei4Zq4A46KMah1qqGN5ksl63b1JaC2dHPWwmQMXwXcsGV_Ay4U-ygBE7ULwVUCEQ9P8d8OMBQ-sdszxy7WLY5BfLAw62kGsnBmEV3W51N84EXwGTMJ2oT2cmOELtSguEZMLoYVPtIZcchn-jw5d0Zf7lPt3oRr0H8vvT2WzWnTgkVcgqShTGn2Sam-9SFxt5Q0La3fclf0A&__tn__=-]%2CP-R
+                          - img "(tooltip)Only people who manage this Page can see who published" [ref=f3e2401]
+                          - generic [ref=f3e2402]: ·
+                          - link [ref=f3e2408] [cursor=pointer]:
+                            - /url: "?__cft__[0]=AZitiEaGGYVei4Zq4A46KMah1qqGN5ksl63b1JaC2dHPWwmQMXwXcsGV_Ay4U-ygBE7ULwVUCEQ9P8d8OMBQ-sdszxy7WLY5BfLAw62kGsnBmEV3W51N84EXwGTMJ2oT2cmOELtSguEZMLoYVPtIZcchn-jw5d0Zf7lPt3oRr0H8vvT2WzWnTgkVcgqShTGn2Sam-9SFxt5Q0La3fclf0A&__tn__=%2CO%2CP-R#?ikf"
+                          - generic [ref=f3e2413]: ·
+                          - img "Shared with Public" [ref=f3e2419]
+                      - button "Actions for this post by النبأ العظيم" [ref=f3e2427] [cursor=pointer]
+                    - generic [ref=f3e2431]:
+                      - link "https://www.facebook.com/sheikhmohamedalmenshawy/videos/562866306897925/?fs=e&s=TIeQ9V&fs=e&mibextid=wwXIfr" [ref=f3e2442] [cursor=pointer]:
+                        - /url: https://www.facebook.com/sheikhmohamedalmenshawy/videos/562866306897925/?__cft__[0]=AZitiEaGGYVei4Zq4A46KMah1qqGN5ksl63b1JaC2dHPWwmQMXwXcsGV_Ay4U-ygBE7ULwVUCEQ9P8d8OMBQ-sdszxy7WLY5BfLAw62kGsnBmEV3W51N84EXwGTMJ2oT2cmOELtSguEZMLoYVPtIZcchn-jw5d0Zf7lPt3oRr0H8vvT2WzWnTgkVcgqShTGn2Sam-9SFxt5Q0La3fclf0A&__tn__=-UK-R
+                      - link "Open reel in Reels Viewer" [ref=f3e2448] [cursor=pointer]:
+                        - /url: /reel/562866306897925/?s=single_unit&__cft__[0]=AZitiEaGGYVei4Zq4A46KMah1qqGN5ksl63b1JaC2dHPWwmQMXwXcsGV_Ay4U-ygBE7ULwVUCEQ9P8d8OMBQ-sdszxy7WLY5BfLAw62kGsnBmEV3W51N84EXwGTMJ2oT2cmOELtSguEZMLoYVPtIZcchn-jw5d0Zf7lPt3oRr0H8vvT2WzWnTgkVcgqShTGn2Sam-9SFxt5Q0La3fclf0A&__tn__=H-R
+                        - generic [ref=f3e2449]:
+                          - group "Video player" [ref=f3e2458]
+                          - generic [ref=f3e2460]:
+                            - generic [ref=f3e2462]: عجزت النساء أن يلدن مثل المنشاوي...
+                            - generic [ref=f3e2466]:
+                              - generic [aria-hidden]:
+                                - button [disabled]
+                              - generic [aria-hidden]:
+                                - button [disabled]
+                          - generic [ref=f3e2473]:
+                            - generic [ref=f3e2476]:
+                              - link [ref=f3e2480]:
+                                - /url: https://www.facebook.com/sheikhmohamedalmenshawy?__cft__[0]=AZitiEaGGYVei4Zq4A46KMah1qqGN5ksl63b1JaC2dHPWwmQMXwXcsGV_Ay4U-ygBE7ULwVUCEQ9P8d8OMBQ-sdszxy7WLY5BfLAw62kGsnBmEV3W51N84EXwGTMJ2oT2cmOELtSguEZMLoYVPtIZcchn-jw5d0Zf7lPt3oRr0H8vvT2WzWnTgkVcgqShTGn2Sam-9SFxt5Q0La3fclf0A&__cft__[1]=AZjFsMARdHJEqEbVs3V326OmCrWTSsnsqSOHn-vOh0QBkR2Ekm0KmxSPQGPGPdEe9knBw-w6KrIVFYLevId1BJafOHNQjwSiF_WfIelZ38xq4TcapOmv81WgLxGANO9kjrZAN2oCgPjkW7q09VHdC_6HGOfAqepvCdGQlYuAoEY&__tn__=H-R
+                              - generic [ref=f3e2487]:
+                                - generic [ref=f3e2489]:
+                                  - heading [level=4] [ref=f3e2490]:
+                                    - link "الشيخ محمد صديق المنشاوىSheikh Mohammed Sadeek Al Menshawy" [ref=f3e2495]:
+                                      - /url: https://www.facebook.com/sheikhmohamedalmenshawy?__cft__[0]=AZitiEaGGYVei4Zq4A46KMah1qqGN5ksl63b1JaC2dHPWwmQMXwXcsGV_Ay4U-ygBE7ULwVUCEQ9P8d8OMBQ-sdszxy7WLY5BfLAw62kGsnBmEV3W51N84EXwGTMJ2oT2cmOELtSguEZMLoYVPtIZcchn-jw5d0Zf7lPt3oRr0H8vvT2WzWnTgkVcgqShTGn2Sam-9SFxt5Q0La3fclf0A&__cft__[1]=AZjFsMARdHJEqEbVs3V326OmCrWTSsnsqSOHn-vOh0QBkR2Ekm0KmxSPQGPGPdEe9knBw-w6KrIVFYLevId1BJafOHNQjwSiF_WfIelZ38xq4TcapOmv81WgLxGANO9kjrZAN2oCgPjkW7q09VHdC_6HGOfAqepvCdGQlYuAoEY&__tn__=-]H-R
+                                  - generic [ref=f3e2498]:
+                                    - generic [ref=f3e2499]: ·
+                                    - button "Follow الشيخ محمد صديق المنشاوىSheikh Mohammed Sadeek Al Menshawy" [ref=f3e2501]: Follow
+                                - generic [ref=f3e2507]:
+                                  - text: Jun 13
+                                  - generic [ref=f3e2508]: ·
+                                  - 'button "Privacy: Public" [ref=f3e2514]'
+                            - button "Unmute" [ref=f3e2521]
+                    - generic [ref=f3e2527]:
+                      - generic [ref=f3e2531]:
+                        - generic [ref=f3e2532]:
+                          - button "React with Like to النبأ العظيم's post" [ref=f3e2533] [cursor=pointer]
+                          - button "React to النبأ العظيم's post" [ref=f3e2538] [cursor=pointer]
+                        - button "Comment on النبأ العظيم's post" [ref=f3e2542] [cursor=pointer]
+                        - button "Share النبأ العظيم's post" [ref=f3e2547] [cursor=pointer]
+                        - button "10 views" [ref=f3e2552] [cursor=pointer]:
+                          - generic [ref=f3e2559]: "10"
+                      - generic [ref=f3e2567]:
+                        - button "Switch to a different profile or Page" [ref=f3e2569] [cursor=pointer]
+                        - generic [ref=f3e2583]:
+                          - generic [ref=f3e2587]:
+                            - textbox "Comment as ‎النبأ العظيم‎" [ref=f3e2588]:
+                              - paragraph [ref=f3e2589]
+                            - generic: Comment as ‎النبأ العظيم‎
+                          - list [ref=f3e2591]:
+                            - listitem [ref=f3e2592]:
+                              - button "Comment with an avatar sticker" [ref=f3e2594] [cursor=pointer]
+                            - listitem [ref=f3e2596]:
+                              - button "Insert an emoji" [ref=f3e2598] [cursor=pointer]
+                            - listitem [ref=f3e2602]:
+                              - button "Attach a photo or video" [ref=f3e2604] [cursor=pointer]
+                            - listitem [ref=f3e2606]:
+                              - button "Comment with a GIF" [ref=f3e2608] [cursor=pointer]
+                            - listitem [ref=f3e2610]:
+                              - button "Comment with a sticker" [ref=f3e2612] [cursor=pointer]
+                  - blockquote [ref=f3e2615]:
+                    - generic [ref=f3e2616]: Facebook
+                  - blockquote [ref=f3e2618]:
+                    - generic [ref=f3e2619]: Facebook
+                  - blockquote [ref=f3e2621]:
+                    - generic [ref=f3e2622]: Facebook
+                  - blockquote [ref=f3e2624]:
+                    - generic [ref=f3e2625]: Facebook
+                  - blockquote [ref=f3e2627]:
+                    - generic [ref=f3e2628]: Facebook
+                  - blockquote [ref=f3e2630]:
+                    - generic [ref=f3e2631]: Facebook
+                  - blockquote [ref=f3e2633]:
+                    - generic [ref=f3e2634]: Facebook
+                  - blockquote [ref=f3e2636]:
+                    - generic [ref=f3e2637]: Facebook
+                  - blockquote [ref=f3e2639]:
+                    - generic [ref=f3e2640]: Facebook
+                  - blockquote [ref=f3e2642]:
+                    - generic [ref=f3e2643]: Facebook
+                  - blockquote [ref=f3e2645]:
+                    - generic [ref=f3e2646]: Facebook
+                - generic [ref=f3e661]:
+                  - article [ref=f3e662]:
+                    - status "Loading..." [ref=f3e663]
+                  - article [ref=f3e676]:
+                    - status "Loading..." [ref=f3e677]
+  - button "Choose File" [ref=f3e690]
+  - img:
+    - generic: about an hour ago
+  - img:
+    - generic: Learn More
+  - img:
+    - generic: August 24, 2025
+  - img:
+    - generic: Learn More
+  - img:
+    - generic: August 14, 2025
+  - img:
+    - generic: Learn More
+  - generic:
+    - list:
+      - listitem [ref=f3e2916]:
+        - generic [ref=f3e2917]:
+          - alert [ref=f3e2919]:
+            - generic [ref=f3e2920]: Your post has been pinned
+          - button "Close" [ref=f3e2923] [cursor=pointer]

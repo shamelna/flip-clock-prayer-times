@@ -1,0 +1,290 @@
+- generic [ref=f21e1]:
+  - generic [ref=f21e2]:
+    - generic [ref=f21e3]:
+      - link "Skip to main content" [ref=f21e4] [cursor=pointer]:
+        - /url: "#main"
+      - banner
+      - generic [ref=f21e5]:
+        - status [ref=f21e6]
+        - navigation "Sidebar" [ref=f21e7]:
+          - generic [ref=f21e9]:
+            - generic [ref=f21e11]:
+              - generic [ref=f21e12]:
+                - generic [ref=f21e13]:
+                  - link "Go to home" [ref=f21e14] [cursor=pointer]:
+                    - /url: /
+                  - button "33 View Streak" [ref=f21e18] [cursor=pointer]:
+                    - generic [ref=f21e19]: "33"
+                    - generic [ref=f21e24]: View Streak
+                - button "New" [ref=f21e25] [cursor=pointer]
+              - list "Primary" [ref=f21e28]:
+                - listitem [ref=f21e29]:
+                  - link "Home" [ref=f21e31] [cursor=pointer]:
+                    - /url: /home
+                - listitem [ref=f21e37]:
+                  - link "Create" [ref=f21e38] [cursor=pointer]:
+                    - /url: /create/ideas
+                - listitem [ref=f21e43]:
+                  - link "Publish 4 posts" [ref=f21e44] [cursor=pointer]:
+                    - /url: /schedule
+                    - generic [ref=f21e48]: Publish
+                    - generic [ref=f21e49]:
+                      - generic [ref=f21e50]: "4"
+                      - generic [ref=f21e51]: posts
+                - listitem [ref=f21e52]:
+                  - link "Community 7 unanswered comments and mentions" [ref=f21e53] [cursor=pointer]:
+                    - /url: /community
+                    - generic [ref=f21e58]: Community
+                    - generic [ref=f21e60]:
+                      - text: "7"
+                      - generic [ref=f21e61]: unanswered comments and mentions
+                - listitem [ref=f21e62]:
+                  - link "Insights" [ref=f21e63] [cursor=pointer]:
+                    - /url: /insights
+            - generic [ref=f21e69]:
+              - generic [ref=f21e72]:
+                - generic [ref=f21e73]: Channels
+                - generic [ref=f21e74]:
+                  - link "Settings" [ref=f21e75] [cursor=pointer]:
+                    - /url: /settings/channels
+                  - button "Connect Channel" [ref=f21e80] [cursor=pointer]
+              - generic [ref=f21e83]:
+                - list "Channels" [ref=f21e84]:
+                  - listitem [ref=f21e85]:
+                    - generic [ref=f21e87]:
+                      - generic [ref=f21e88]:
+                        - button "Drag to reorder KAIZEN Made Easy" [ref=f21e89]
+                        - link "KAIZEN Made Easy" [ref=f21e1248] [cursor=pointer]:
+                          - /url: /channels/6aa5ecc6cd8b9c702c5cefe1/schedule
+                        - generic:
+                          - button "New post" [ref=f21e1249] [cursor=pointer]
+                          - button "Pages for KAIZEN Made Easy" [expanded] [ref=f21e1252] [cursor=pointer]
+                      - list "KAIZEN Made Easy pages" [ref=f21e1258]:
+                        - listitem [ref=f21e1259]:
+                          - link "Publish" [ref=f21e1260] [cursor=pointer]:
+                            - /url: /channels/6aa5ecc6cd8b9c702c5cefe1/schedule
+                        - listitem [ref=f21e1265]:
+                          - link "Community" [ref=f21e1266] [cursor=pointer]:
+                            - /url: /channels/6aa5ecc6cd8b9c702c5cefe1/community
+                        - listitem [ref=f21e1272]:
+                          - link "Insights" [ref=f21e1273] [cursor=pointer]:
+                            - /url: /insights/6aa5ecc6cd8b9c702c5cefe1
+                  - listitem [ref=f21e112]:
+                    - generic [ref=f21e115]:
+                      - button "Drag to reorder أكاديمية التحسين المستمر" [ref=f21e116]
+                      - link "أكاديمية التحسين المستمر Melbourne, VIC, Australia 3 scheduled posts" [ref=f21e124] [cursor=pointer]:
+                        - /url: /channels/6a42e0385ab6d2f106871ae8/schedule
+                        - generic [ref=f21e134]:
+                          - generic [ref=f21e135]: أكاديمية التحسين المستمر
+                          - generic [ref=f21e136]: Melbourne, VIC, Australia
+                        - generic [ref=f21e140]:
+                          - text: "3"
+                          - generic [ref=f21e141]: scheduled posts
+                      - generic:
+                        - button "New post"
+                        - button "Pages for أكاديمية التحسين المستمر"
+                  - listitem [ref=f21e142]:
+                    - generic [ref=f21e145]:
+                      - button "Drag to reorder kaizenarabic" [ref=f21e146]
+                      - link "kaizenarabic 1 scheduled posts" [ref=f21e154] [cursor=pointer]:
+                        - /url: /channels/6a31d0e938b5579345a25ad3/schedule
+                        - generic [ref=f21e162]: kaizenarabic
+                        - generic [ref=f21e168]:
+                          - text: "1"
+                          - generic [ref=f21e169]: scheduled posts
+                      - generic:
+                        - button "New post"
+                        - button "Pages for kaizenarabic"
+                - status [ref=f21e170]
+                - generic [ref=f21e171]:
+                  - generic [ref=f21e172]: Connect more channels
+                  - generic [ref=f21e173]:
+                    - button "Connect Instagram" [ref=f21e174] [cursor=pointer]
+                    - button "Connect Threads" [ref=f21e178] [cursor=pointer]
+                    - button "Connect Bluesky" [ref=f21e182] [cursor=pointer]
+                    - button "More channels" [ref=f21e186] [cursor=pointer]
+            - generic [ref=f21e190]:
+              - generic [ref=f21e191]:
+                - paragraph [ref=f21e192]: 3/3 channels connected
+                - button "Dismiss" [ref=f21e193] [cursor=pointer]
+              - generic [aria-hidden] [ref=f21e198]:
+                - progressbar
+                - progressbar
+                - progressbar
+              - button "Upgrade for More" [ref=f21e200] [cursor=pointer]
+            - generic [ref=f21e204]:
+              - button "My Organization" [ref=f21e205] [cursor=pointer]:
+                - generic [ref=f21e210]:
+                  - generic [ref=f21e211]: My Organization
+                  - generic [ref=f21e212]: free plan
+              - button "Close sidebar" [expanded] [ref=f21e213] [cursor=pointer]
+            - button "Close sidebar" [expanded] [ref=f21e218] [cursor=pointer]
+      - generic [ref=f21e219]:
+        - status [ref=f21e221]:
+          - paragraph [ref=f21e223]:
+            - generic [ref=f21e227]:
+              - strong [ref=f21e228]: "Buffer Status:"
+              - text: YouTube Shorts may fail to publish until the daily reset at 08:00 UTC —
+              - link "More details" [ref=f21e229] [cursor=pointer]:
+                - /url: https://status.buffer.com/
+          - button "Dismiss" [ref=f21e230] [cursor=pointer]
+        - main [ref=f21e235]:
+          - generic [ref=f21e1278]:
+            - status [ref=f21e1280]:
+              - paragraph [ref=f21e1285]:
+                - text: YouTube Shorts on the Free plan are limited to 1 post per channel a day for now, so any extra Shorts queued for the same day won't publish.
+                - link "Learn more" [ref=f21e1286] [cursor=pointer]:
+                  - /url: https://support.buffer.com/en-us/articles/temporary-youtube-shorts-limits-Ao73PFhXaG
+              - button "Dismiss" [ref=f21e1291] [cursor=pointer]
+            - generic [ref=f21e1296]:
+              - generic [ref=f21e1297]:
+                - generic [ref=f21e1298]:
+                  - img "youtube" [ref=f21e1301]
+                  - 'heading "KAIZEN Made Easy : Publish" [active] [level=1] [ref=f21e1304]':
+                    - text: KAIZEN Made Easy
+                    - generic [ref=f21e1305]: ": Publish"
+                  - generic [ref=f21e1306]:
+                    - button "Save current view" [ref=f21e1307] [cursor=pointer]
+                    - link "Channel settings" [ref=f21e1311] [cursor=pointer]:
+                      - /url: /channels/6aa5ecc6cd8b9c702c5cefe1/settings
+                  - button "+ Set a posting goal" [ref=f21e1318] [cursor=pointer]
+                - generic [ref=f21e1320]:
+                  - button "Share Feedback" [ref=f21e1321] [cursor=pointer]
+                  - radiogroup "View" [ref=f21e1327]:
+                    - radio "List" [checked] [ref=f21e1328] [cursor=pointer]
+                    - radio "Calendar" [ref=f21e1331] [cursor=pointer]
+                  - button "New Post" [ref=f21e1335] [cursor=pointer]
+              - generic [ref=f21e1337]:
+                - tablist [ref=f21e1339]:
+                  - tab "Queue 0 posts" [selected] [ref=f21e1340] [cursor=pointer]:
+                    - text: Queue
+                    - generic:
+                      - text: "0"
+                      - generic: posts
+                  - tab "Drafts 0 posts" [ref=f21e1341] [cursor=pointer]:
+                    - text: Drafts
+                    - generic:
+                      - text: "0"
+                      - generic: posts
+                  - tab "Approvals Upgrade" [ref=f21e1342] [cursor=pointer]:
+                    - text: Approvals
+                    - generic [ref=f21e1343]: Upgrade
+                  - tab "Sent 80 posts" [ref=f21e1347] [cursor=pointer]:
+                    - text: Sent
+                    - generic:
+                      - text: "80"
+                      - generic: posts
+                - generic [ref=f21e1348]:
+                  - button "Filter by Tags" [ref=f21e1349] [cursor=pointer]:
+                    - generic [ref=f21e1353]: Filter by
+                    - text: Tags
+                  - link [ref=f21e1356] [cursor=pointer]:
+                    - /url: /channels/6aa5ecc6cd8b9c702c5cefe1/settings?tab=posting-schedule
+                    - img "Time zone" [ref=f21e1357]
+                    - text: Sydney
+                  - button "More actions" [ref=f21e1360] [cursor=pointer]
+            - tabpanel "Queue 0 posts" [ref=f21e1367]:
+              - feed [ref=f21e1368]:
+                - heading "Queue" [level=2] [ref=f21e1369]
+                - heading "Today, December 28" [level=3] [ref=f21e1370]
+                - generic [ref=f21e1371]:
+                  - time [ref=f21e1374]:
+                    - generic [ref=f21e1375]: 9:49 PM
+                  - button "Add a post to YouTube at Dec 28, 9:49 PM (Australia/Melbourne)" [ref=f21e1377] [cursor=pointer]: New
+                - generic [ref=f21e1382]:
+                  - time [ref=f21e1385]:
+                    - generic [ref=f21e1386]: 10:33 PM
+                  - button "Add a post to YouTube at Dec 28, 10:33 PM (Australia/Melbourne)" [ref=f21e1388] [cursor=pointer]: New
+                - heading "Tomorrow, December 29" [level=3] [ref=f21e1393]
+                - generic [ref=f21e1394]:
+                  - time [ref=f21e1397]:
+                    - generic [ref=f21e1398]: 8:34 PM
+                  - button "Add a post to YouTube at Dec 29, 8:34 PM (Australia/Melbourne)" [ref=f21e1400] [cursor=pointer]: New
+                - generic [ref=f21e1405]:
+                  - time [ref=f21e1408]:
+                    - generic [ref=f21e1409]: 9:18 PM
+                  - button "Add a post to YouTube at Dec 29, 9:18 PM (Australia/Melbourne)" [ref=f21e1411] [cursor=pointer]: New
+                - heading "Wednesday, December 30" [level=3] [ref=f21e1416]
+                - generic [ref=f21e1417]:
+                  - time [ref=f21e1420]:
+                    - generic [ref=f21e1421]: 8:58 PM
+                  - button "Add a post to YouTube at Dec 30, 8:58 PM (Australia/Melbourne)" [ref=f21e1423] [cursor=pointer]: New
+                - generic [ref=f21e1428]:
+                  - time [ref=f21e1431]:
+                    - generic [ref=f21e1432]: 9:43 PM
+                  - button "Add a post to YouTube at Dec 30, 9:43 PM (Australia/Melbourne)" [ref=f21e1434] [cursor=pointer]: New
+                - heading "Thursday, December 31" [level=3] [ref=f21e1439]
+                - generic [ref=f21e1440]:
+                  - time [ref=f21e1443]:
+                    - generic [ref=f21e1444]: 8:22 PM
+                  - button "Add a post to YouTube at Dec 31, 8:22 PM (Australia/Melbourne)" [ref=f21e1446] [cursor=pointer]: New
+                - generic [ref=f21e1451]:
+                  - time [ref=f21e1454]:
+                    - generic [ref=f21e1455]: 9:38 PM
+                  - button "Add a post to YouTube at Dec 31, 9:38 PM (Australia/Melbourne)" [ref=f21e1457] [cursor=pointer]: New
+                - heading "Friday, January 1, 2027" [level=3] [ref=f21e1462]
+                - generic [ref=f21e1463]:
+                  - time [ref=f21e1466]:
+                    - generic [ref=f21e1467]: 6:55 PM
+                  - button "Add a post to YouTube at Jan 1, 6:55 PM (Australia/Melbourne)" [ref=f21e1469] [cursor=pointer]: New
+                - generic [ref=f21e1474]:
+                  - time [ref=f21e1477]:
+                    - generic [ref=f21e1478]: 7:10 PM
+                  - button "Add a post to YouTube at Jan 1, 7:10 PM (Australia/Melbourne)" [ref=f21e1480] [cursor=pointer]: New
+                - heading "Saturday, January 2, 2027" [level=3] [ref=f21e1485]
+                - generic [ref=f21e1486]:
+                  - time [ref=f21e1489]:
+                    - generic [ref=f21e1490]: 9:33 AM
+                  - button "Add a post to YouTube at Jan 2, 9:33 AM (Australia/Melbourne)" [ref=f21e1492] [cursor=pointer]: New
+                - generic [ref=f21e1497]:
+                  - time [ref=f21e1500]:
+                    - generic [ref=f21e1501]: 7:24 PM
+                  - button "Add a post to YouTube at Jan 2, 7:24 PM (Australia/Melbourne)" [ref=f21e1503] [cursor=pointer]: New
+                - heading "Sunday, January 3, 2027" [level=3] [ref=f21e1508]
+                - generic [ref=f21e1509]:
+                  - time [ref=f21e1512]:
+                    - generic [ref=f21e1513]: 7:36 PM
+                  - button "Add a post to YouTube at Jan 3, 7:36 PM (Australia/Melbourne)" [ref=f21e1515] [cursor=pointer]: New
+                - generic [ref=f21e1520]:
+                  - time [ref=f21e1523]:
+                    - generic [ref=f21e1524]: 8:10 PM
+                  - button "Add a post to YouTube at Jan 3, 8:10 PM (Australia/Melbourne)" [ref=f21e1526] [cursor=pointer]: New
+                - heading "Monday, January 4, 2027" [level=3] [ref=f21e1531]
+                - generic [ref=f21e1532]:
+                  - time [ref=f21e1535]:
+                    - generic [ref=f21e1536]: 9:49 PM
+                  - button "Add a post to YouTube at Jan 4, 9:49 PM (Australia/Melbourne)" [ref=f21e1538] [cursor=pointer]: New
+                - generic [ref=f21e1543]:
+                  - time [ref=f21e1546]:
+                    - generic [ref=f21e1547]: 10:33 PM
+                  - button "Add a post to YouTube at Jan 4, 10:33 PM (Australia/Melbourne)" [ref=f21e1549] [cursor=pointer]: New
+                - heading "Tuesday, January 5, 2027" [level=3] [ref=f21e1554]
+                - generic [ref=f21e1555]:
+                  - time [ref=f21e1558]:
+                    - generic [ref=f21e1559]: 8:34 PM
+                  - button "Add a post to YouTube at Jan 5, 8:34 PM (Australia/Melbourne)" [ref=f21e1561] [cursor=pointer]: New
+                - generic [ref=f21e1566]:
+                  - time [ref=f21e1569]:
+                    - generic [ref=f21e1570]: 9:18 PM
+                  - button "Add a post to YouTube at Jan 5, 9:18 PM (Australia/Melbourne)" [ref=f21e1572] [cursor=pointer]: New
+                - heading "Wednesday, January 6, 2027" [level=3] [ref=f21e1577]
+                - generic [ref=f21e1578]:
+                  - time [ref=f21e1581]:
+                    - generic [ref=f21e1582]: 8:58 PM
+                  - button "Add a post to YouTube at Jan 6, 8:58 PM (Australia/Melbourne)" [ref=f21e1584] [cursor=pointer]: New
+                - generic [ref=f21e1589]:
+                  - time [ref=f21e1592]:
+                    - generic [ref=f21e1593]: 9:43 PM
+                  - button "Add a post to YouTube at Jan 6, 9:43 PM (Australia/Melbourne)" [ref=f21e1595] [cursor=pointer]: New
+                - progressbar [ref=f21e1600]
+              - status [ref=f21e1603]
+          - generic [ref=f21e1235]:
+            - button "Open" [ref=f21e1236] [cursor=pointer]
+            - generic:
+              - generic:
+                - generic: New
+                - text: Mention companies by name on LinkedIn
+            - button "Dismiss" [ref=f21e1238] [cursor=pointer]
+    - button "Help center" [ref=f21e1243] [cursor=pointer]
+  - region "Notifications (F8)":
+    - list

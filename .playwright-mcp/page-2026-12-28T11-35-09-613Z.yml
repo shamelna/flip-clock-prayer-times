@@ -1,0 +1,256 @@
+- generic [ref=f215e66]:
+  - generic [ref=f215e69]:
+    - generic [ref=f215e70]:
+      - link [ref=f215e72] [cursor=pointer]:
+        - /url: /?no_redirect=true
+        - img "Meta logo" [ref=f215e74]
+      - tablist [ref=f215e83]:
+        - link "My Apps" [ref=f215e84] [cursor=pointer]:
+          - /url: /apps/
+        - link "Required actions" [ref=f215e88] [cursor=pointer]:
+          - /url: /required-actions/
+        - tab "Docs" [ref=f215e92] [cursor=pointer]
+        - tab "Tools" [ref=f215e98] [cursor=pointer]
+        - tab "Support" [ref=f215e104] [cursor=pointer]
+    - generic [ref=f215e110]:
+      - generic [ref=f215e111]:
+        - generic [ref=f215e112]: Search input
+        - textbox "Search input" [ref=f215e128]:
+          - /placeholder: Search...
+      - link [ref=f215e131] [cursor=pointer]:
+        - /url: "#"
+      - link "Facebook" [ref=f215e136] [cursor=pointer]:
+        - /url: "#"
+        - img "Facebook" [ref=f215e141]
+  - generic [ref=f215e142]:
+    - generic [ref=f215e144]:
+      - generic [ref=f215e147]:
+        - generic [ref=f215e150]:
+          - generic [ref=f215e151]: Searchable selector for all apps
+          - combobox "Searchable selector for all apps Nabaa Azim Publisher" [ref=f215e161] [cursor=pointer]:
+            - generic [ref=f215e162]: Nabaa Azim Publisher
+        - navigation [ref=f215e175]:
+          - list [ref=f215e176]:
+            - listitem [ref=f215e177]:
+              - link "Dashboard" [ref=f215e179] [cursor=pointer]:
+                - /url: https://developers.facebook.com/apps/2730059094093970/dashboard/
+              - generic:
+                - listitem:
+                  - generic: Dashboard
+            - listitem [ref=f215e185]:
+              - link "Required actions" [ref=f215e187] [cursor=pointer]:
+                - /url: https://developers.facebook.com/apps/2730059094093970/required-actions/
+              - generic:
+                - listitem:
+                  - generic:
+                    - generic:
+                      - generic: Required actions
+                      - generic:
+                        - generic:
+                          - generic: "0"
+                          - status: 0 required actions
+            - listitem [ref=f215e193]:
+              - link "Use cases" [ref=f215e195] [cursor=pointer]:
+                - /url: https://developers.facebook.com/apps/2730059094093970/use_cases/
+              - generic:
+                - listitem:
+                  - generic: Use cases
+            - listitem [ref=f215e201]:
+              - generic [ref=f215e202]:
+                - button "Facebook Login for Business" [expanded] [ref=f215e204] [cursor=pointer]
+                - generic:
+                  - listitem:
+                    - generic:
+                      - generic: Facebook Login for Business
+                      - button "Toggle group" [ref=f215e210] [cursor=pointer]
+              - list [ref=f215e219]:
+                - generic [ref=f215e220]:
+                  - link "Settings" [ref=f215e222] [cursor=pointer]:
+                    - /url: https://developers.facebook.com/apps/2730059094093970/business-login/settings/
+                  - generic:
+                    - listitem:
+                      - generic: Settings
+                - generic [ref=f215e227]:
+                  - link "Quickstart" [ref=f215e229] [cursor=pointer]:
+                    - /url: https://developers.facebook.com/apps/2730059094093970/business-login/quickstart/
+                  - generic:
+                    - listitem:
+                      - generic: Quickstart
+                - generic [ref=f215e234]:
+                  - link "Configurations" [ref=f215e236] [cursor=pointer]:
+                    - /url: https://developers.facebook.com/apps/2730059094093970/business-login/configurations/
+                  - generic:
+                    - listitem:
+                      - generic: Configurations
+                - generic [ref=f215e241]:
+                  - link "Templates" [ref=f215e243] [cursor=pointer]:
+                    - /url: https://developers.facebook.com/apps/2730059094093970/business-login/templates/
+                  - generic:
+                    - listitem:
+                      - generic: Templates
+            - listitem [ref=f215e248]:
+              - link "Testing" [ref=f215e250] [cursor=pointer]:
+                - /url: https://developers.facebook.com/apps/2730059094093970/test/
+              - generic:
+                - listitem:
+                  - generic: Testing
+            - listitem [ref=f215e256]:
+              - link "Publish" [ref=f215e258] [cursor=pointer]:
+                - /url: https://developers.facebook.com/apps/2730059094093970/go_live/
+              - generic:
+                - listitem:
+                  - generic:
+                    - generic:
+                      - generic: Publish
+                      - generic:
+                        - generic:
+                          - generic: Unpublished
+                          - status: App Publish Status
+      - generic [ref=f215e264]:
+        - navigation [ref=f215e265]:
+          - list [ref=f215e266]:
+            - listitem [ref=f215e267]:
+              - generic [ref=f215e268]:
+                - button "App settings" [ref=f215e270] [cursor=pointer]
+                - generic:
+                  - listitem:
+                    - generic:
+                      - generic: App settings
+                      - button "Toggle group" [ref=f215e276] [cursor=pointer]
+              - list [ref=f215e284]:
+                - generic [ref=f215e285]:
+                  - link "Basic" [ref=f215e287] [cursor=pointer]:
+                    - /url: https://developers.facebook.com/apps/2730059094093970/settings/basic/
+                  - generic:
+                    - listitem:
+                      - generic: Basic
+                - generic [ref=f215e292]:
+                  - link "Advanced" [ref=f215e294] [cursor=pointer]:
+                    - /url: https://developers.facebook.com/apps/2730059094093970/settings/advanced/
+                  - generic:
+                    - listitem:
+                      - generic: Advanced
+            - listitem [ref=f215e299]:
+              - generic [ref=f215e300]:
+                - button "App roles" [ref=f215e302] [cursor=pointer]
+                - generic:
+                  - listitem:
+                    - generic:
+                      - generic: App roles
+                      - button "Toggle group" [ref=f215e308] [cursor=pointer]
+              - list [ref=f215e316]:
+                - generic [ref=f215e317]:
+                  - link "Roles" [ref=f215e319] [cursor=pointer]:
+                    - /url: https://developers.facebook.com/apps/2730059094093970/roles/roles/
+                  - generic:
+                    - listitem:
+                      - generic: Roles
+                - generic [ref=f215e324]:
+                  - link "Test users" [ref=f215e326] [cursor=pointer]:
+                    - /url: https://developers.facebook.com/apps/2730059094093970/roles/test-users/
+                  - generic:
+                    - listitem:
+                      - generic: Test users
+            - listitem [ref=f215e331]:
+              - link "Alert Inbox" [ref=f215e333] [cursor=pointer]:
+                - /url: /apps/2730059094093970/alerts/
+              - generic:
+                - listitem:
+                  - generic: Alert Inbox
+        - separator [ref=f215e339]
+        - generic [ref=f215e340]:
+          - link "Activity Log" [ref=f215e341] [cursor=pointer]:
+            - /url: /apps/2730059094093970/activity-log/
+          - button "Help" [ref=f215e348] [cursor=pointer]
+          - button "Open/close side nav" [ref=f215e356] [cursor=pointer]
+    - generic [ref=f215e366]:
+      - generic [ref=f215e367]:
+        - group [ref=f215e368]:
+          - generic [ref=f215e369]:
+            - generic [ref=f215e371]:
+              - heading "Client OAuth settings" [level=3] [ref=f215e375]
+              - generic [ref=f215e379]:
+                - generic [ref=f215e381]:
+                  - switch "Client OAuth login" [checked] [ref=f215e383] [cursor=pointer]
+                  - generic [ref=f215e387]:
+                    - generic [ref=f215e388]: Client OAuth login
+                    - generic [ref=f215e394]: Enables the standard OAuth client token flow. Secure your application and prevent abuse by locking down which token redirect URIs are allowed with the options below. Disable globally if not used.
+                - generic [ref=f215e398]:
+                  - switch "Web OAuth login" [checked] [ref=f215e400] [cursor=pointer]
+                  - generic [ref=f215e404]:
+                    - generic [ref=f215e405]: Web OAuth login
+                    - generic [ref=f215e411]: Enables web-based Client OAuth Login.
+                - generic [ref=f215e413]:
+                  - generic [ref=f215e414]:
+                    - switch "Enforce HTTPS" [checked] [disabled]
+                  - generic [ref=f215e418]:
+                    - generic [ref=f215e419]: Enforce HTTPS
+                    - generic [ref=f215e425]: Enforce the use of HTTPS for redirect URIs and the JavaScript SDK. Strongly recommended.
+                - generic [ref=f215e427]:
+                  - switch "Force Web OAuth reauthentication" [ref=f215e429] [cursor=pointer]
+                  - generic [ref=f215e433]:
+                    - generic [ref=f215e434]: Force Web OAuth reauthentication
+                    - generic [ref=f215e440]: When on, prompts people to enter their Facebook password in order to log in on the web.
+                - generic [ref=f215e442]:
+                  - switch "Embedded browser OAuth login" [ref=f215e444] [cursor=pointer]
+                  - generic [ref=f215e448]:
+                    - generic [ref=f215e449]: Embedded browser OAuth login
+                    - generic [ref=f215e455]: Enable webview Redirect URIs for Client OAuth Login.
+                - generic [ref=f215e457]:
+                  - generic [ref=f215e458]:
+                    - switch "Use Strict Mode for redirect URIs" [checked] [disabled]
+                  - generic [ref=f215e462]:
+                    - generic [ref=f215e463]: Use Strict Mode for redirect URIs
+                    - generic [ref=f215e469]: Only allow redirects that exactly match the Valid OAuth Redirect URIs. Strongly recommended.
+                - generic [ref=f215e470]:
+                  - generic [ref=f215e471]:
+                    - generic [aria-hidden] [ref=f215e473]: Valid OAuth Redirect URIs
+                    - generic [ref=f215e482]: A manually specified redirect_uri used with Login on the web must exactly match one of the URIs listed here. This list is also used by the JavaScript SDK for in-app browsers that suppress popups.
+                  - generic [ref=f215e484]:
+                    - generic [ref=f215e487]:
+                      - generic [ref=f215e488]: Valid OAuth Redirect URIs
+                      - generic [ref=f215e491]: A manually specified redirect_uri used with Login on the web must exactly match one of the URIs listed here. This list is also used by the JavaScript SDK for in-app browsers that suppress popups.
+                    - combobox "Valid OAuth Redirect URIs" [active] [ref=f215e507]
+                  - button "Copy to clipboard" [ref=f215e510] [cursor=pointer]
+                - generic [ref=f215e516]:
+                  - switch "Login from devices" [ref=f215e518] [cursor=pointer]
+                  - generic [ref=f215e522]:
+                    - generic [ref=f215e523]: Login from devices
+                    - generic [ref=f215e529]: Enables the OAuth client login flow for devices like a smart TV
+                - generic [ref=f215e531]:
+                  - switch "Login with the JavaScript SDK" [ref=f215e533] [cursor=pointer]
+                  - generic [ref=f215e537]:
+                    - generic [ref=f215e538]: Login with the JavaScript SDK
+                    - generic [ref=f215e544]: Enables Login and signed-in functionality with the JavaScript SDK.
+                - generic [ref=f215e545]:
+                  - generic [ref=f215e546]:
+                    - generic [aria-hidden] [ref=f215e548]: Allowed Domains for the JavaScript SDK
+                    - generic [ref=f215e557]: Login and signed-in functionality of the JavaScript SDK will only be available on these domains.
+                  - generic [ref=f215e559]:
+                    - generic [ref=f215e562]:
+                      - generic [ref=f215e563]: Allowed Domains for the JavaScript SDK
+                      - generic [ref=f215e566]: Login and signed-in functionality of the JavaScript SDK will only be available on these domains.
+                    - combobox "Allowed Domains for the JavaScript SDK" [ref=f215e582]
+            - generic [ref=f215e584]:
+              - heading "Deauthorize" [level=3] [ref=f215e588]
+              - generic [ref=f215e594]:
+                - generic [ref=f215e595]: Deauthorize callback URL
+                - textbox "Deauthorize callback URL" [ref=f215e609]:
+                  - /placeholder: What should we ping when a user deauthorizes your app?
+            - generic [ref=f215e611]:
+              - heading "Data Deletion Requests" [level=3] [ref=f215e615]
+              - generic [ref=f215e621]:
+                - generic [ref=f215e622]: Data Deletion Request URL
+                - textbox "Data Deletion Request URL" [ref=f215e636]:
+                  - /placeholder: What should we ping when someone requests you delete their data?
+        - generic [ref=f215e637]:
+          - button "Discard" [ref=f215e638] [cursor=pointer]
+          - button "Save Changes" [ref=f215e643] [cursor=pointer]
+      - generic [ref=f215e649]:
+        - heading "Redirect URI Validator" [level=3] [ref=f215e653]
+        - generic [ref=f215e658]:
+          - generic [ref=f215e660]:
+            - generic [ref=f215e661]: Redirect URI to check
+            - textbox "Redirect URI to check" [ref=f215e675]:
+              - /placeholder: https://example.com/oauth.php
+          - button "Check URI" [ref=f215e677] [cursor=pointer]

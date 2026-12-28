@@ -1,0 +1,7 @@
+- generic [ref=f248e11]:
+  - img "Facebook" [ref=f248e15]
+  - generic [ref=f248e16]:
+    - generic [ref=f248e22]:
+      - generic [ref=f248e23]: This content isn't available right now
+      - text: "Invalid Scopes: pages_manage_posts, pages_read_engagement, pages_show_list, instagram_basic, instagram_content_publish, business_management. This message is only shown to developers. Users of your app will ignore these permissions if present. Please read the documentation for valid permissions at: https://developers.facebook.com/docs/facebook-login/permissions"
+    - button "OK" [ref=f248e26] [cursor=pointer]

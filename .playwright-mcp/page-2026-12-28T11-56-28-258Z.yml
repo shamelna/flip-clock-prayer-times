@@ -1,0 +1,41 @@
+- generic [ref=f438e2]:
+  - generic:
+    - iframe
+  - generic:
+    - iframe
+  - generic:
+    - iframe
+  - generic:
+    - iframe
+  - generic [ref=f438e3]:
+    - generic [ref=f438e9]:
+      - generic [ref=f438e10]:
+        - link [ref=f438e12] [cursor=pointer]:
+          - /url: /?no_redirect=true
+          - img "Meta logo" [ref=f438e14]
+        - tablist [ref=f438e23]:
+          - link "My Apps" [ref=f438e24] [cursor=pointer]:
+            - /url: /apps/
+          - link "Required actions" [ref=f438e28] [cursor=pointer]:
+            - /url: /required-actions/
+          - tab "Docs" [ref=f438e32] [cursor=pointer]
+          - tab "Tools" [ref=f438e38] [cursor=pointer]
+          - tab "Support" [ref=f438e44] [cursor=pointer]
+      - generic [ref=f438e50]:
+        - generic [ref=f438e51]:
+          - generic [ref=f438e52]: Search input
+          - textbox "Search input" [ref=f438e68]:
+            - /placeholder: Search...
+        - link [ref=f438e71] [cursor=pointer]:
+          - /url: "#"
+        - link "Loading... Facebook" [ref=f438e76] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=f438e78]:
+            - progressbar
+            - img "Facebook" [ref=f438e81]
+    - generic [ref=f438e83]:
+      - generic [ref=f438e84]:
+        - heading "Edit Configuration" [level=1] [ref=f438e86]
+        - link "Cancel" [ref=f438e87] [cursor=pointer]:
+          - /url: /apps/2730059094093970/business-login/configurations/
+      - progressbar [ref=f438e95]

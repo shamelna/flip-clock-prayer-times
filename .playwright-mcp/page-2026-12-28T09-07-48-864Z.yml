@@ -1,0 +1,154 @@
+- generic [ref=f45e10]:
+  - navigation "Navigation within settings" [ref=f45e11]:
+    - generic [ref=f45e12]:
+      - heading "Settings & privacy" [level=1] [ref=f45e20]
+      - combobox "Search settings" [ref=f45e28]
+      - generic [ref=f45e35]:
+        - heading "Settings & privacy" [level=2] [ref=f45e47]
+        - generic [ref=f45e53]:
+          - generic [ref=f45e60]:
+            - heading "Preferences" [level=3] [ref=f45e65]
+            - generic [ref=f45e68]: Customize your experience on Facebook.
+          - list [ref=f45e73]:
+            - listitem [ref=f45e74]:
+              - link "Reaction preferences settings" [ref=f45e80] [cursor=pointer]:
+                - /url: https://www.facebook.com/settings/?tab=reaction_preferences
+                - generic [ref=f45e81]: Reaction preferences
+            - listitem [ref=f45e90]:
+              - link "Notifications settings" [ref=f45e96] [cursor=pointer]:
+                - /url: https://www.facebook.com/settings/?tab=notifications
+                - generic [ref=f45e97]: Notifications
+            - listitem [ref=f45e106]:
+              - link "Accessibility settings" [ref=f45e112] [cursor=pointer]:
+                - /url: https://www.facebook.com/settings/?tab=accessibility
+                - generic [ref=f45e113]: Accessibility
+            - listitem [ref=f45e122]:
+              - link "Media settings" [ref=f45e128] [cursor=pointer]:
+                - /url: https://www.facebook.com/settings/?tab=videos
+                - generic [ref=f45e129]: Media
+            - listitem [ref=f45e138]:
+              - link "Dark mode settings" [ref=f45e144] [cursor=pointer]:
+                - /url: https://www.facebook.com/settings/?tab=dark_mode_category
+                - generic [ref=f45e145]: Dark mode
+            - listitem [ref=f45e154]:
+              - button "Dashboards" [ref=f45e161] [cursor=pointer]
+            - listitem [ref=f45e171]:
+              - link "Ads in content you create settings" [ref=f45e177] [cursor=pointer]:
+                - /url: https://www.facebook.com/settings/?tab=creator_in_content_ads
+                - generic [ref=f45e178]: Ads in content you create
+        - generic [ref=f45e188]:
+          - generic [ref=f45e195]:
+            - heading "Audience and visibility" [level=3] [ref=f45e200]
+            - generic [ref=f45e203]: Control who can see what you share on Facebook.
+          - list [ref=f45e208]:
+            - listitem [ref=f45e209]:
+              - link "Page details" [ref=f45e216] [cursor=pointer]:
+                - /url: https://www.facebook.com/me/about/
+            - listitem [ref=f45e226]:
+              - link "How people find and contact you settings" [ref=f45e232] [cursor=pointer]:
+                - /url: https://www.facebook.com/settings/?tab=how_people_find_and_contact_you
+                - generic [ref=f45e233]: How people find and contact you
+            - listitem [ref=f45e242]:
+              - link "Posts settings" [ref=f45e248] [cursor=pointer]:
+                - /url: https://www.facebook.com/settings/?tab=posts
+                - generic [ref=f45e249]: Posts
+            - listitem [ref=f45e258]:
+              - link "Stories settings" [ref=f45e264] [cursor=pointer]:
+                - /url: https://www.facebook.com/settings/?tab=stories
+                - generic [ref=f45e265]: Stories
+            - listitem [ref=f45e274]:
+              - link "Page setup settings" [ref=f45e280] [cursor=pointer]:
+                - /url: https://www.facebook.com/settings/?tab=pages
+                - generic [ref=f45e281]: Page setup
+            - listitem [ref=f45e290]:
+              - link "Reels settings" [ref=f45e296] [cursor=pointer]:
+                - /url: https://www.facebook.com/settings/?tab=reels
+                - generic [ref=f45e297]: Reels
+            - listitem [ref=f45e306]:
+              - link "Followers and public content settings" [ref=f45e312] [cursor=pointer]:
+                - /url: https://www.facebook.com/settings/?tab=followers_and_public_content
+                - generic [ref=f45e313]: Followers and public content
+            - listitem [ref=f45e322]:
+              - link "Page and tagging settings" [ref=f45e328] [cursor=pointer]:
+                - /url: https://www.facebook.com/settings/?tab=profile_and_tagging
+                - generic [ref=f45e329]: Page and tagging
+            - listitem [ref=f45e338]:
+              - link "Blocking settings" [ref=f45e344] [cursor=pointer]:
+                - /url: https://www.facebook.com/settings/?tab=blocking
+                - generic [ref=f45e345]: Blocking
+        - generic [ref=f45e355]:
+          - generic [ref=f45e362]:
+            - heading "Payments" [level=3] [ref=f45e367]
+            - generic [ref=f45e370]: Manage your payment info and activity.
+          - link "Ads payments" [ref=f45e382] [cursor=pointer]:
+            - /url: https://www.facebook.com/billing_hub/payment_settings/?asset_id=711429609247596&placement=fb_payment_settings
+        - generic [ref=f45e393]:
+          - generic [ref=f45e400]:
+            - heading "Permissions" [level=3] [ref=f45e405]
+            - generic [ref=f45e408]: Manage what info Facebook uses to make your experience better, like your interests and location.
+          - link "Linked accounts settings" [ref=f45e419] [cursor=pointer]:
+            - /url: https://www.facebook.com/settings/?tab=linked_profiles
+            - generic [ref=f45e420]: Linked accounts
+        - generic [ref=f45e430]:
+          - generic [ref=f45e437]:
+            - heading "Your information" [level=3] [ref=f45e442]
+            - generic [ref=f45e445]: Access a log of your activity and controls to manage your Facebook information.
+          - list [ref=f45e450]:
+            - listitem [ref=f45e451]:
+              - link "Activity log" [ref=f45e458] [cursor=pointer]:
+                - /url: https://www.facebook.com/100075537623127/allactivity/?category_key=ALL&entry_point=settings_yfi&should_load_landing_page=1
+            - listitem [ref=f45e468]:
+              - link "Access and control" [ref=f45e475] [cursor=pointer]:
+                - /url: https://www.facebook.com/deactivate_delete_account/
+            - listitem [ref=f45e485]:
+              - link "Download your information" [ref=f45e492] [cursor=pointer]:
+                - /url: https://www.facebook.com/dyi/?referrer=www_settings
+        - generic [ref=f45e503]:
+          - heading "Community Standards and legal policies" [level=3] [ref=f45e515]
+          - list [ref=f45e520]:
+            - listitem [ref=f45e521]:
+              - link "Terms of Service" [ref=f45e528] [cursor=pointer]:
+                - /url: https://www.facebook.com/policies_center/?ref=pf
+            - listitem [ref=f45e538]:
+              - link "Privacy Policy" [ref=f45e545] [cursor=pointer]:
+                - /url: https://www.facebook.com/privacy/policy/?entry_point=facebook_settings
+            - listitem [ref=f45e555]:
+              - link "Cookies policy" [ref=f45e562] [cursor=pointer]:
+                - /url: https://www.facebook.com/privacy/policies/cookies/?entry_point=facebook_settings
+            - listitem [ref=f45e572]:
+              - link "Community Standards" [ref=f45e579] [cursor=pointer]:
+                - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Ftransparency.meta.com%2Fpolicies%2Fcommunity-standards%2F%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgFicmlkETFyMTFlS1BmQVVKT2U1bWxIc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHxzRHVrMuaOKssT79wYEZSxFIEfR1OdDoGxXSrZZCvi-E9kDTAm_r2-RhwBT_aem_8_P5Lhsdy-_BRhW1eBvwHg&h=AUDl9-OZ_bZQPqtiO5HbDLThbtlZ5LAeBj_bCK6lwf_rONdknaIIC8rhlOxMeKtmeWfJvSko1ubEYRCIzjzKC5nPeC0458VHBjgS0XNwqt5C1TI3HV6WftE22OABxgTNH7evYQ
+  - main "Settings" [ref=f45e589]:
+    - generic [ref=f45e591]:
+      - generic [ref=f45e597]:
+        - heading "Find the setting you need" [level=2] [ref=f45e607]
+        - textbox "Search settings" [ref=f45e612]
+      - generic [ref=f45e614]:
+        - generic [ref=f45e617]:
+          - heading "Most visited settings" [level=2] [ref=f45e618]
+          - generic [ref=f45e621]:
+            - link "Blocking Review people you've previously blocked or add someone to your blocked list." [ref=f45e624] [cursor=pointer]:
+              - /url: https://www.facebook.com/settings/?tab=blocking
+              - generic [ref=f45e634]:
+                - generic [ref=f45e635]: Blocking
+                - generic [ref=f45e638]: Review people you've previously blocked or add someone to your blocked list.
+            - link "Activity log View and manage your activity on Facebook." [ref=f45e643] [cursor=pointer]:
+              - /url: https://www.facebook.com/100075537623127/allactivity/?category_key=ALL&entry_point=settings_yfi&should_load_landing_page=1
+              - generic [ref=f45e653]:
+                - generic [ref=f45e654]: Activity log
+                - generic [ref=f45e657]: View and manage your activity on Facebook.
+            - link "Dark mode" [ref=f45e662] [cursor=pointer]:
+              - /url: https://www.facebook.com/settings/?tab=dark_mode_category
+        - generic [ref=f45e679]:
+          - heading "Looking for something else?" [level=2] [ref=f45e689]
+          - generic [ref=f45e693]:
+            - link "Privacy Center Learn how to manage and control your privacy across Meta products." [ref=f45e695] [cursor=pointer]:
+              - /url: /privacy/center/?entry_point=facebook_settings
+              - generic [ref=f45e704]:
+                - generic [ref=f45e705]: Privacy Center
+                - generic [ref=f45e707]: Learn how to manage and control your privacy across Meta products.
+            - link "Facebook Help Center Learn more about our updated settings experience on Facebook." [ref=f45e712] [cursor=pointer]:
+              - /url: https://www.facebook.com/help/2127174237420552
+              - generic [ref=f45e721]:
+                - generic [ref=f45e722]: Facebook Help Center
+                - generic [ref=f45e724]: Learn more about our updated settings experience on Facebook.

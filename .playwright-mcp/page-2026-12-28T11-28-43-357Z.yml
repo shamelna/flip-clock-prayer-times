@@ -1,0 +1,79 @@
+- generic [ref=f184e2]:
+  - generic:
+    - iframe
+  - generic:
+    - iframe
+  - generic:
+    - iframe
+  - generic:
+    - iframe
+  - generic [ref=f184e3]:
+    - generic [ref=f184e9]:
+      - generic [ref=f184e10]:
+        - link [ref=f184e12] [cursor=pointer]:
+          - /url: /?no_redirect=true
+          - img "Meta logo" [ref=f184e14]
+        - tablist [ref=f184e23]:
+          - link "My Apps" [ref=f184e24] [cursor=pointer]:
+            - /url: /apps/
+          - link "Required actions" [ref=f184e28] [cursor=pointer]:
+            - /url: /required-actions/
+          - tab "Docs" [ref=f184e32] [cursor=pointer]
+          - tab "Tools" [ref=f184e38] [cursor=pointer]
+          - tab "Support" [ref=f184e44] [cursor=pointer]
+      - generic [ref=f184e50]:
+        - generic [ref=f184e51]:
+          - generic [ref=f184e52]: Search input
+          - textbox "Search input" [ref=f184e68]:
+            - /placeholder: Search...
+        - link [ref=f184e71] [cursor=pointer]:
+          - /url: "#"
+        - link "Facebook" [ref=f184e76] [cursor=pointer]:
+          - /url: "#"
+          - img "Facebook" [ref=f184e81]
+    - generic [ref=f184e83]:
+      - generic [ref=f184e84]:
+        - heading "Create a Configuration" [level=1] [ref=f184e86]
+        - link "Cancel" [ref=f184e87] [cursor=pointer]:
+          - /url: /apps/2730059094093970/business-login/configurations/
+      - generic [ref=f184e95]:
+        - list [ref=f184e102]:
+          - listitem [ref=f184e103]:
+            - button "Name completed status" [ref=f184e194] [cursor=pointer]:
+              - generic [ref=f184e105]: Name
+          - listitem [ref=f184e113]:
+            - button "Login variation incomplete status" [ref=f184e199] [cursor=pointer]:
+              - generic [ref=f184e115]: Login variation
+          - listitem [ref=f184e123]:
+            - button "Products pending status" [disabled] [ref=f184e124]:
+              - generic [ref=f184e125]: Products
+          - listitem [ref=f184e133]:
+            - button "Access token pending status" [disabled] [ref=f184e134]:
+              - generic [ref=f184e135]: Access token
+          - listitem [ref=f184e143]:
+            - button "Assets pending status" [disabled] [ref=f184e144]:
+              - generic [ref=f184e145]: Assets
+          - listitem [ref=f184e153]:
+            - button "Permissions pending status" [disabled] [ref=f184e154]:
+              - generic [ref=f184e155]: Permissions
+        - generic [ref=f184e205]:
+          - generic [ref=f184e208]:
+            - heading "Choose login variation" [level=3] [ref=f184e209]
+            - generic [ref=f184e210]: Select a variation of Facebook Login for Business that will present different login experiences for your clients. This can't be changed later.
+          - generic [ref=f184e213]:
+            - generic [ref=f184e214]:
+              - generic [ref=f184e215]: Label
+              - radiogroup "Label" [ref=f184e224]:
+                - generic [ref=f184e227] [cursor=pointer]:
+                  - radio "General" [checked] [ref=f184e232]
+                  - generic [ref=f184e235]:
+                    - generic [ref=f184e236]: General
+                    - generic [ref=f184e238]: The standard experience of Facebook Login for Business.
+            - alert [ref=f184e242]:
+              - generic [ref=f184e249]:
+                - text: Some options are not available because your app isn't associated with a business portfolio.
+                - link "How to add apps to a business portfolio." [ref=f184e251] [cursor=pointer]:
+                  - /url: https://www.facebook.com/business/help/2199735813629697
+          - generic [ref=f184e253]:
+            - button "Previous" [ref=f184e254] [cursor=pointer]
+            - button "Next" [ref=f184e259] [cursor=pointer]

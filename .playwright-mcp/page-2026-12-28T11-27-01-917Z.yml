@@ -1,0 +1,55 @@
+- generic [ref=f171e10]:
+  - generic [ref=f171e13]:
+    - generic [ref=f171e14]:
+      - link [ref=f171e16] [cursor=pointer]:
+        - /url: /?no_redirect=true
+        - img "Meta logo" [ref=f171e18]
+      - tablist [ref=f171e27]:
+        - link "My Apps" [ref=f171e28] [cursor=pointer]:
+          - /url: /apps/
+        - link "Required actions" [ref=f171e32] [cursor=pointer]:
+          - /url: /required-actions/
+        - tab "Docs" [ref=f171e36] [cursor=pointer]
+        - tab "Tools" [ref=f171e42] [cursor=pointer]
+        - tab "Support" [ref=f171e48] [cursor=pointer]
+    - generic [ref=f171e54]:
+      - generic [ref=f171e55]:
+        - generic [ref=f171e56]: Search input
+        - textbox "Search input" [ref=f171e72]:
+          - /placeholder: Search...
+      - link [ref=f171e75] [cursor=pointer]:
+        - /url: "#"
+      - link "Facebook" [ref=f171e80] [cursor=pointer]:
+        - /url: "#"
+        - img "Facebook" [ref=f171e85]
+  - generic [ref=f171e86]:
+    - generic [ref=f171e88]:
+      - progressbar [ref=f171e89]
+      - progressbar [ref=f171e127]
+    - generic [ref=f171e152]:
+      - generic [ref=f171e154]:
+        - generic [ref=f171e155]:
+          - heading "Use cases" [level=1] [ref=f171e156]
+          - generic [ref=f171e157]: Select each use case to customize how it works and add extensions for more functionality.
+        - button "Add use cases" [ref=f171e159] [cursor=pointer]
+      - generic [ref=f171e166]:
+        - button [ref=f171e168] [cursor=pointer]:
+          - generic [ref=f171e175]:
+            - generic [ref=f171e177]:
+              - heading "Manage everything on your Page" [level=4] [ref=f171e178]
+              - generic [ref=f171e179]:
+                - text: Publish content and videos, moderate posts and comments from followers on your Page and get insights on engagement.
+                - link "About the Pages API" [ref=f171e180]:
+                  - /url: https://www.facebook.com/docs/pages-api/
+            - link "Customize" [ref=f171e182]:
+              - /url: /apps/2730059094093970/use_cases/customize/?use_case_enum=PAGES_API
+        - button [ref=f171e189] [cursor=pointer]:
+          - generic [ref=f171e196]:
+            - generic [ref=f171e198]:
+              - heading "Manage messaging & content on Instagram" [level=4] [ref=f171e199]
+              - generic [ref=f171e200]:
+                - text: Publish posts, share stories, respond to comments, answer direct messages and more with the Instagram API.
+                - link "About the Instagram API" [ref=f171e201]:
+                  - /url: https://www.facebook.com/docs/development/create-an-app/instagram-use-case/
+            - link "Customize" [ref=f171e203]:
+              - /url: /apps/2730059094093970/use_cases/customize/?use_case_enum=INSTAGRAM_BUSINESS&selected_tab=Unified-Login-API-Setup

@@ -1,0 +1,111 @@
+- generic [ref=f3e1]:
+  - generic [ref=f3e5]:
+    - banner:
+      - generic [ref=f3e6]:
+        - button "Close" [ref=f3e693] [cursor=pointer]
+        - link "Facebook" [ref=f3e7] [cursor=pointer]:
+          - /url: /
+      - navigation [ref=f3e696]:
+        - list [ref=f3e25]
+      - navigation "Account Controls and Settings" [ref=f3e27]:
+        - button "Facebook menu" [ref=f3e32] [cursor=pointer]
+        - link "Messenger" [ref=f3e36] [cursor=pointer]:
+          - /url: https://business.facebook.com/latest/inbox/all/?nav_ref=manage_page_ap_plus_inbox_message_button&asset_id=111845231307052
+          - link "Messenger" [ref=f3e38]:
+            - /url: https://business.facebook.com/latest/inbox/all/?nav_ref=manage_page_ap_plus_inbox_message_button&asset_id=111845231307052
+        - generic [ref=f3e44]:
+          - button "Notifications, 1 unread" [ref=f3e45] [cursor=pointer]
+          - button [aria-hidden] [ref=f3e48] [cursor=pointer]:
+            - generic [ref=f3e49]:
+              - generic [ref=f3e50]: Number of unread notifications
+              - generic [aria-hidden] [ref=f3e51]: "1"
+        - button "Account, your profile" [ref=f3e54] [cursor=pointer]:
+          - img "Your profile" [ref=f3e56]
+    - dialog "Create post" [ref=f3e702]:
+      - generic [ref=f3e703]:
+        - button "Close" [ref=f3e704] [cursor=pointer]
+        - link "Facebook" [ref=f3e707] [cursor=pointer]:
+          - /url: /
+      - generic [ref=f3e713]:
+        - generic [ref=f3e715]:
+          - main [ref=f3e716]:
+            - generic [ref=f3e717]:
+              - generic [ref=f3e723]:
+                - img "Profile picture of النبأ العظيم" [ref=f3e724]
+                - generic [ref=f3e725]: Create post
+              - form "Posts" [ref=f3e730]:
+                - generic [ref=f3e734]:
+                  - generic [ref=f3e735]:
+                    - button "People" [ref=f3e737] [cursor=pointer]
+                    - button "Location" [ref=f3e743] [cursor=pointer]
+                    - button "Collaborator" [ref=f3e749] [cursor=pointer]
+                    - button "Feeling/activity" [ref=f3e755] [cursor=pointer]
+                  - textbox "What's on your mind?" [ref=f3e763]:
+                    - paragraph [ref=f3e764]: "«أنتم عنه معرضون»: هكذا وصف الله موقفنا من القرآن قبل أن يصف القرآن نفسه.﴿قُلْ هُوَ نَبَأٌ عَظِيمٌ ۝ أَنْتُمْ عَنْهُ مُعْرِضُونَ﴾ [ص: ٦٧-٦٨]من هذه الآية أخذت الصفحة اسمها، ومنها تستأنف طريقها.كل يوم ستجد هنا واحدة من أربع:تدبُّر آية لا يستعجلها الزمن.شبهة معاصرة يجيب عنها القرآن بمنطقه.مفهوم قرآني نظنّ أننا نعرفه فإذا نحن لا نعرفه.وقصة تُروى لزمننا.على نهج د. محمد عبد الله دراز في «النبأ العظيم» و«دستور الأخلاق في القرآن»: أن يُقرأ القرآن بوصفه الجواب الحيّ، لا نصًّا يُحفَظ عن ظهر قلب.السؤال الذي نبدأ به: متى آخر مرة قرأت القرآن وكأنه يُنزَّل عليك اليوم؟#النبأ_العظيم"
+                  - button "Emoji" [ref=f3e774] [cursor=pointer]:
+                    - img "Emoji" [ref=f3e780]
+                  - generic [ref=f3e939]:
+                    - generic [ref=f3e940]:
+                      - generic [ref=f3e941]: Uploaded media
+                      - button "Add more" [ref=f3e944] [cursor=pointer]
+                    - list [ref=f3e947]:
+                      - listitem [ref=f3e948]:
+                        - generic [ref=f3e950]:
+                          - img "day0-relaunch-card.png" [ref=f3e952]
+                          - button "Edit photo" [ref=f3e954] [cursor=pointer]:
+                            - generic [ref=f3e955]: Edit
+                          - button "Remove photo" [ref=f3e957] [cursor=pointer]
+                  - generic [ref=f3e790]:
+                    - generic [ref=f3e791]:
+                      - button "Get messages on Messenger" [ref=f3e804] [cursor=pointer]:
+                        - generic [ref=f3e805]: Get messages
+                      - button "Get WhatsApp messages" [ref=f3e813] [cursor=pointer]
+                      - button "Get calls" [ref=f3e823] [cursor=pointer]
+                      - button "GIF" [disabled] [ref=f3e962]
+                    - button [ref=f3e831] [cursor=pointer]:
+                      - img "Next" [ref=f3e833]
+                  - generic [ref=f3e834]:
+                    - generic [ref=f3e835]: Share
+                    - generic [ref=f3e839]:
+                      - button "Post audience Public" [ref=f3e845] [cursor=pointer]:
+                        - generic [ref=f3e851]:
+                          - generic [ref=f3e852]: Post audience
+                          - generic [ref=f3e854]: Public
+                      - switch "Add AI label" [ref=f3e862] [cursor=pointer]:
+                        - generic [ref=f3e864]:
+                          - generic [ref=f3e869]:
+                            - generic [ref=f3e870]: Add AI label
+                            - generic [ref=f3e874]:
+                              - text: We require you to label certain realistic content that’s made with AI.
+                              - link "Learn more about AI content labeling" [ref=f3e875]:
+                                - /url: https://www.facebook.com/help/7434563519957988/
+                                - text: Learn more
+                          - switch [aria-hidden] [ref=f3e880]
+                      - button "Share to story Off" [ref=f3e884] [cursor=pointer]:
+                        - generic [ref=f3e891]:
+                          - generic [ref=f3e892]: Share to story
+                          - generic [ref=f3e894]: "Off"
+                      - switch "Boost post" [ref=f3e903] [cursor=pointer]:
+                        - generic [ref=f3e905]:
+                          - generic [ref=f3e911]:
+                            - generic [ref=f3e912]: Boost post
+                            - generic [ref=f3e914]: You'll choose settings after you click Post.
+                          - switch [aria-hidden] [ref=f3e921]
+              - generic [ref=f3e925]:
+                - button "More post options" [disabled] [ref=f3e926]
+                - button "Preview" [ref=f3e929] [cursor=pointer]
+                - button "Post" [disabled] [active] [ref=f3e935]
+          - complementary "Post Preview"
+        - generic [ref=f3e969]:
+          - alert [ref=f3e970]: Posting
+          - status "Loading..." [ref=f3e971]
+          - generic [ref=f3e973]: Posting
+  - button "Choose File" [ref=f3e690]
+  - img:
+    - generic: 5 hours ago
+  - img:
+    - generic: Learn More
+  - img:
+    - generic: 5 hours ago
+  - img:
+    - generic: Learn More

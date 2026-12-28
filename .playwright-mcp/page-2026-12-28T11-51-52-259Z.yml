@@ -1,0 +1,366 @@
+- generic [ref=f364e5]:
+  - banner:
+    - generic [ref=f364e6]:
+      - generic:
+        - generic:
+          - button [disabled] [aria-hidden]
+      - link "Facebook" [ref=f364e7] [cursor=pointer]:
+        - /url: /
+    - generic [ref=f364e16]:
+      - generic [ref=f364e17]:
+        - generic:
+          - generic:
+            - generic:
+              - button [aria-hidden]
+      - combobox "Search Facebook" [ref=f364e20]
+    - navigation "Facebook" [ref=f364e24]:
+      - list [ref=f364e25]:
+        - listitem [ref=f364e26]:
+          - link "Home" [ref=f364e29] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=f364e33]:
+          - link "Reels" [ref=f364e36] [cursor=pointer]:
+            - /url: /watch/?ref=tab
+        - listitem [ref=f364e41]:
+          - link "Marketplace" [ref=f364e44] [cursor=pointer]:
+            - /url: /marketplace/?ref=app_tab
+        - listitem [ref=f364e48]:
+          - link "Groups" [ref=f364e51] [cursor=pointer]:
+            - /url: /groups/
+        - listitem [ref=f364e55]:
+          - link "Gaming" [ref=f364e58] [cursor=pointer]:
+            - /url: /gaming/play/?store_visit_source=gaming_tab
+    - navigation "Account Controls and Settings" [ref=f364e64]:
+      - button "Facebook menu" [ref=f364e69] [cursor=pointer]
+      - generic [ref=f364e75]:
+        - button "Notifications, 5 unread" [ref=f364e76] [cursor=pointer]
+        - button [aria-hidden] [ref=f364e79] [cursor=pointer]:
+          - generic [ref=f364e80]:
+            - generic [ref=f364e81]: Number of unread notifications
+            - generic [aria-hidden] [ref=f364e82]: "5"
+      - button "Account, your profile" [ref=f364e85] [cursor=pointer]:
+        - img "Your profile" [ref=f364e87]
+  - generic [ref=f364e101]:
+    - navigation "Navigation within settings" [ref=f364e102]:
+      - generic [ref=f364e103]:
+        - heading "Settings & privacy" [level=1] [ref=f364e111]
+        - combobox "Search settings" [ref=f364e119]
+        - generic [ref=f364e126]:
+          - heading "Settings & privacy" [level=2] [ref=f364e138]
+          - generic [ref=f364e148]:
+            - generic [ref=f364e149]:
+              - heading "Your account" [level=3] [ref=f364e158]
+              - img "Meta logo" [ref=f364e162]
+            - link "Accounts Center Password, security, personal details, connected experiences, ad preferences, verification" [ref=f364e171] [cursor=pointer]:
+              - /url: https://accountscenter.facebook.com/?entry_point=app_settings
+              - generic [ref=f364e180]:
+                - generic [ref=f364e181]: Accounts Center
+                - generic [ref=f364e183]: Password, security, personal details, connected experiences, ad preferences, verification
+          - generic [ref=f364e186]:
+            - generic [ref=f364e193]:
+              - heading "Tools and resources" [level=3] [ref=f364e198]
+              - generic [ref=f364e201]: Our tools help you control and manage your privacy.
+            - list [ref=f364e206]:
+              - listitem [ref=f364e207]:
+                - link "Privacy Checkup" [ref=f364e214] [cursor=pointer]:
+                  - /url: https://www.facebook.com/privacy/unified_checkup/
+              - listitem [ref=f364e224]:
+                - link "Family Center" [ref=f364e231] [cursor=pointer]:
+                  - /url: https://familycenter.facebook.com/dashboard/?entrypoint=supervision_settings
+          - generic [ref=f364e242]:
+            - generic [ref=f364e249]:
+              - heading "Preferences" [level=3] [ref=f364e254]
+              - generic [ref=f364e257]: Customize your experience on Facebook.
+            - list [ref=f364e262]:
+              - listitem [ref=f364e263]:
+                - link "Reaction preferences settings" [ref=f364e269] [cursor=pointer]:
+                  - /url: https://www.facebook.com/settings/?tab=reaction_preferences
+                  - generic [ref=f364e270]: Reaction preferences
+              - listitem [ref=f364e279]:
+                - link "Notifications settings" [ref=f364e285] [cursor=pointer]:
+                  - /url: https://www.facebook.com/settings/?tab=notifications
+                  - generic [ref=f364e286]: Notifications
+              - listitem [ref=f364e295]:
+                - link "Accessibility settings" [ref=f364e301] [cursor=pointer]:
+                  - /url: https://www.facebook.com/settings/?tab=accessibility
+                  - generic [ref=f364e302]: Accessibility
+              - listitem [ref=f364e311]:
+                - link "Language and region settings" [ref=f364e317] [cursor=pointer]:
+                  - /url: https://www.facebook.com/settings/?tab=language_and_region
+                  - generic [ref=f364e318]: Language and region
+              - listitem [ref=f364e327]:
+                - link "Media settings" [ref=f364e333] [cursor=pointer]:
+                  - /url: https://www.facebook.com/settings/?tab=media
+                  - generic [ref=f364e334]: Media
+              - listitem [ref=f364e343]:
+                - link "Dark mode settings" [ref=f364e349] [cursor=pointer]:
+                  - /url: https://www.facebook.com/settings/?tab=dark_mode_category
+                  - generic [ref=f364e350]: Dark mode
+          - generic [ref=f364e360]:
+            - generic [ref=f364e367]:
+              - heading "Audience and visibility" [level=3] [ref=f364e372]
+              - generic [ref=f364e375]: Control who can see what you share on Facebook.
+            - list [ref=f364e380]:
+              - listitem [ref=f364e381]:
+                - link "Profile locking" [ref=f364e388] [cursor=pointer]:
+                  - /url: https://www.facebook.com/private_sharing/home_view_dialog/?entry_point=settings
+              - listitem [ref=f364e398]:
+                - link "Profile details" [ref=f364e405] [cursor=pointer]:
+                  - /url: https://www.facebook.com/me/about/
+              - listitem [ref=f364e415]:
+                - link "How people find and contact you settings" [ref=f364e421] [cursor=pointer]:
+                  - /url: https://www.facebook.com/settings/?tab=how_people_find_and_contact_you
+                  - generic [ref=f364e422]: How people find and contact you
+              - listitem [ref=f364e431]:
+                - link "Posts settings" [ref=f364e437] [cursor=pointer]:
+                  - /url: https://www.facebook.com/settings/?tab=posts
+                  - generic [ref=f364e438]: Posts
+              - listitem [ref=f364e447]:
+                - link "Stories settings" [ref=f364e453] [cursor=pointer]:
+                  - /url: https://www.facebook.com/settings/?tab=stories
+                  - generic [ref=f364e454]: Stories
+              - listitem [ref=f364e463]:
+                - link "Reels settings" [ref=f364e469] [cursor=pointer]:
+                  - /url: https://www.facebook.com/settings/?tab=reels
+                  - generic [ref=f364e470]: Reels
+              - listitem [ref=f364e479]:
+                - link "Followers and public content settings" [ref=f364e485] [cursor=pointer]:
+                  - /url: https://www.facebook.com/settings/?tab=followers_and_public_content
+                  - generic [ref=f364e486]: Followers and public content
+              - listitem [ref=f364e495]:
+                - link "Profile and tagging settings" [ref=f364e501] [cursor=pointer]:
+                  - /url: https://www.facebook.com/settings/?tab=profile_and_tagging
+                  - generic [ref=f364e502]: Profile and tagging
+              - listitem [ref=f364e511]:
+                - link "Blocking settings" [ref=f364e517] [cursor=pointer]:
+                  - /url: https://www.facebook.com/settings/?tab=blocking
+                  - generic [ref=f364e518]: Blocking
+          - generic [ref=f364e528]:
+            - generic [ref=f364e535]:
+              - heading "Payments" [level=3] [ref=f364e540]
+              - generic [ref=f364e543]: Manage your payment info and activity.
+            - link "Ads payments" [ref=f364e555] [cursor=pointer]:
+              - /url: https://www.facebook.com/billing_hub/payment_settings/?asset_id=711429609247596&placement=fb_payment_settings
+          - generic [ref=f364e566]:
+            - generic [ref=f364e573]:
+              - heading "Your activity" [level=3] [ref=f364e578]
+              - generic [ref=f364e581]: Review your activity and content you're tagged in.
+            - list [ref=f364e586]:
+              - listitem [ref=f364e587]:
+                - link "Activity log" [ref=f364e594] [cursor=pointer]:
+                  - /url: https://www.facebook.com/1319786141/allactivity/?category_key=ALL&entry_point=settings_yfi&should_load_landing_page=1
+              - listitem [ref=f364e604]:
+                - link "Apps and websites" [ref=f364e611] [cursor=pointer]:
+                  - /url: https://www.facebook.com/settings/?tab=applications
+              - listitem [ref=f364e621]:
+                - link "Business integrations" [ref=f364e628] [cursor=pointer]:
+                  - /url: https://www.facebook.com/settings/?tab=business_tools
+              - listitem [ref=f364e638]:
+                - link "Learn how to manage your information" [ref=f364e645] [cursor=pointer]:
+                  - /url: https://www.facebook.com/help/contact/367438723733209
+          - generic [ref=f364e656]:
+            - generic [ref=f364e663]:
+              - heading "Your activity" [level=3] [ref=f364e668]
+              - generic [ref=f364e671]: Access a log of your activity and control storage of your voice searches.
+            - link "Reactivate a Page" [ref=f364e683] [cursor=pointer]:
+              - /url: https://www.facebook.com/settings/reactivation/
+          - generic [ref=f364e694]:
+            - heading "Community Standards and legal policies" [level=3] [ref=f364e706]
+            - list [ref=f364e711]:
+              - listitem [ref=f364e712]:
+                - link "Terms of Service" [ref=f364e719] [cursor=pointer]:
+                  - /url: https://www.facebook.com/policies_center/?ref=pf
+              - listitem [ref=f364e729]:
+                - link "Privacy Policy" [ref=f364e736] [cursor=pointer]:
+                  - /url: https://www.facebook.com/privacy/policy/?entry_point=facebook_settings
+              - listitem [ref=f364e746]:
+                - link "Cookies policy" [ref=f364e753] [cursor=pointer]:
+                  - /url: https://www.facebook.com/privacy/policies/cookies/?entry_point=facebook_settings
+              - listitem [ref=f364e763]:
+                - link "Community Standards" [ref=f364e770] [cursor=pointer]:
+                  - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Ftransparency.meta.com%2Fpolicies%2Fcommunity-standards%2F%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFMZWd1c2pXVUx3c0tmUEZZc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH2T8WIecMKJSYw-E3iPDH91O7IekaCaseGBkFBTKLsJTCKkz7ExRUlBLrjRI_aem_2OqJaJoper5KcD7zoNdeNQ&h=AUCbNtfaFfSbeTrVRUa4Q4wo7jC_VGOYLlfB9KuzbjiLycxH9KSuj_6uSPB8Jii2gRuWp1qPqLT8CFzJkuZN6_smV98eI2NFooA8KF49BcRO6QJXtIJhNGXKAZ6LxGwl4f0
+    - main "Settings" [ref=f364e781]:
+      - iframe [ref=f364e784]:
+        - generic [ref=f367e2]:
+          - generic [ref=f367e3]:
+            - main [ref=f367e4]:
+              - generic [ref=f367e7]:
+                - generic [ref=f367e10]:
+                  - heading "Business Integrations" [level=2] [ref=f367e11]
+                  - heading [level=2] [aria-hidden] [ref=f367e13]: Business Integrations
+                - main [ref=f367e14]:
+                  - generic [ref=f367e16]:
+                    - generic [ref=f367e17]: Connected to Your Account
+                    - generic [ref=f367e18]:
+                      - generic [ref=f367e20]:
+                        - generic:
+                          - heading [level=3]
+                        - generic [ref=f367e21]:
+                          - generic [ref=f367e23]:
+                            - text: Business integrations are apps and services that you've logged into with Facebook to manage your Facebook business assets and information like Ads, Pages, Groups and Messages. You can review what information a business integration has access to or remove it.
+                            - link "Learn more" [ref=f367e24] [cursor=pointer]:
+                              - /url: https://www.facebook.com/help/615546898822465
+                          - generic [ref=f367e27]: A business integration's access to your personal, non-public information (like your email address) automatically expires after 90 days of inactivity. However, this expired access does not affect a business integration's connection to your business assets and information.
+                          - generic [ref=f367e32]:
+                            - text: To manage apps and websites you've connected to your Facebook profile, go to
+                            - link [ref=f367e33] [cursor=pointer]:
+                              - /url: /settings/applications/overview/
+                              - strong [ref=f367e34]: Apps and websites
+                            - text: .
+                          - generic [ref=f367e37]: An app may have ongoing access to non-public information you shared from Facebook. You can change or remove access by turning off permission to certain information or removing the app.
+                      - generic [ref=f367e39]:
+                        - tablist [ref=f367e41]:
+                          - tab "Active" [selected] [ref=f367e42] [cursor=pointer]:
+                            - generic [ref=f367e43]:
+                              - generic [ref=f367e45]: Active
+                              - generic [ref=f367e46]:
+                                - generic [ref=f367e47]: "6"
+                                - status [ref=f367e49]: Number of apps
+                          - tab "Removed" [ref=f367e50] [cursor=pointer]
+                        - generic [ref=f367e55]:
+                          - generic [ref=f367e56]: Search business integrations
+                          - combobox "Search business integrations" [ref=f367e74]
+                      - generic [ref=f367e75]:
+                        - generic [ref=f367e76]: Manage the non-public information a business integration can access and what you've given them permission to do. You can remove any integrations you no longer want to use.
+                        - grid "Apps" [ref=f367e82]:
+                          - rowgroup
+                          - rowgroup [ref=f367e83]:
+                            - row [ref=f367e84]:
+                              - gridcell [ref=f367e85]:
+                                - generic [ref=f367e87]:
+                                  - button "Nabaa Azim Publisher Added on Dec 28, 2026 View and edit" [ref=f367e88]:
+                                    - generic [ref=f367e89]:
+                                      - generic [ref=f367e90]: Nabaa Azim Publisher
+                                      - generic [ref=f367e91]: Added on Dec 28, 2026
+                                    - generic [ref=f367e92]: View and edit
+                                  - button "Remove" [ref=f367e94] [cursor=pointer]
+                            - row [ref=f367e99]:
+                              - gridcell [ref=f367e100]:
+                                - generic [ref=f367e102]:
+                                  - button "Buffer Some permissions have expired Added on Jun 30, 2026 View and edit" [ref=f367e103]:
+                                    - generic [ref=f367e104]:
+                                      - generic [ref=f367e105]:
+                                        - text: Buffer
+                                        - generic [ref=f367e106]: Some permissions have expired
+                                      - generic [ref=f367e109]: Added on Jun 30, 2026
+                                    - generic [ref=f367e110]: View and edit
+                                  - button "Remove" [ref=f367e112] [cursor=pointer]
+                            - row [ref=f367e117]:
+                              - gridcell [ref=f367e118]:
+                                - generic [ref=f367e120]:
+                                  - button "Ahmed - KME Added on May 21, 2026 View and edit" [ref=f367e121]:
+                                    - generic [ref=f367e122]:
+                                      - generic [ref=f367e123]: Ahmed - KME
+                                      - generic [ref=f367e124]: Added on May 21, 2026
+                                    - generic [ref=f367e125]: View and edit
+                                  - button "Remove" [ref=f367e127] [cursor=pointer]
+                            - row [ref=f367e132]:
+                              - gridcell [ref=f367e133]:
+                                - generic [ref=f367e135]:
+                                  - button "Hootsuite Some permissions have expired Added on May 8, 2011 View and edit" [ref=f367e136]:
+                                    - generic [ref=f367e137]:
+                                      - generic [ref=f367e138]:
+                                        - text: Hootsuite
+                                        - generic [ref=f367e139]: Some permissions have expired
+                                      - generic [ref=f367e142]: Added on May 8, 2011
+                                    - generic [ref=f367e143]: View and edit
+                                  - button "Remove" [ref=f367e145] [cursor=pointer]
+                            - row [ref=f367e150]:
+                              - gridcell [ref=f367e151]:
+                                - generic [ref=f367e153]:
+                                  - button "TweetDeck Some permissions have expired Added on Apr 24, 2011 View and edit" [ref=f367e154]:
+                                    - generic [ref=f367e155]:
+                                      - generic [ref=f367e156]:
+                                        - text: TweetDeck
+                                        - generic [ref=f367e157]: Some permissions have expired
+                                      - generic [ref=f367e160]: Added on Apr 24, 2011
+                                    - generic [ref=f367e161]: View and edit
+                                  - button "Remove" [ref=f367e163] [cursor=pointer]
+                            - row [ref=f367e168]:
+                              - gridcell [ref=f367e169]:
+                                - generic [ref=f367e171]:
+                                  - button "Vodafone Buzz Some permissions have expired Added on Apr 23, 2011 View and edit" [ref=f367e172]:
+                                    - generic [ref=f367e173]:
+                                      - generic [ref=f367e174]:
+                                        - text: Vodafone Buzz
+                                        - generic [ref=f367e175]: Some permissions have expired
+                                      - generic [ref=f367e178]: Added on Apr 23, 2011
+                                    - generic [ref=f367e179]: View and edit
+                                  - button "Remove" [ref=f367e181] [cursor=pointer]
+            - generic [ref=f367e188]:
+              - contentinfo "Facebook site links" [ref=f367e190]:
+                - list [ref=f367e191]:
+                  - listitem [ref=f367e192]:
+                    - link "About" [ref=f367e193] [cursor=pointer]:
+                      - /url: https://about.meta.com/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgVicmlkETFMZWd1c2pXVUx3c0tmUEZZc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH2X5Ld1-h59wAcdZT4pDuss1oCrUSDIv9cRV9_8YJO2_Sob0SjhvYo9AERKh_aem_gy2xBTS7xHYcqiO7_cbUuQ
+                  - listitem [ref=f367e194]:
+                    - link "Create ad" [ref=f367e195] [cursor=pointer]:
+                      - /url: /ad_campaign/landing.php?placement=pf&campaign_id=466780656697650&nav_source=unknown&extra_1=auto
+                  - listitem [ref=f367e196]:
+                    - link "Create Page" [ref=f367e197] [cursor=pointer]:
+                      - /url: /pages/create/?ref_type=site_footer
+                  - listitem [ref=f367e198]:
+                    - link "Developers" [ref=f367e199] [cursor=pointer]:
+                      - /url: https://developers.facebook.com/?ref=pf
+                  - listitem [ref=f367e200]:
+                    - link "Careers" [ref=f367e201] [cursor=pointer]:
+                      - /url: /careers/?ref=pf
+                  - listitem [ref=f367e202]:
+                    - link "Privacy Policy" [ref=f367e203] [cursor=pointer]:
+                      - /url: /privacy/policy/?entry_point=facebook_page_footer
+                  - listitem [ref=f367e204]:
+                    - link "Cookies" [ref=f367e205] [cursor=pointer]:
+                      - /url: /policies/cookies/
+                  - listitem [ref=f367e206]:
+                    - link "Ad choices" [ref=f367e207] [cursor=pointer]:
+                      - /url: https://www.facebook.com/help/568137493302217
+                  - listitem [ref=f367e209]:
+                    - link "Terms" [ref=f367e210] [cursor=pointer]:
+                      - /url: /policies?ref=pf
+                  - listitem [ref=f367e211]:
+                    - link "Help" [ref=f367e212] [cursor=pointer]:
+                      - /url: /help/?ref=pf
+                  - listitem:
+                    - link "Settings" [ref=f367e213] [cursor=pointer]:
+                      - /url: /settings
+                  - listitem:
+                    - link "Activity log" [ref=f367e214] [cursor=pointer]:
+                      - /url: https://www.facebook.com/ahmed.redwan.10/allactivity?privacy_source=activity_log_top_menu
+              - generic [ref=f367e216]:
+                - text: Meta © 2026
+                - list [ref=f367e218]:
+                  - listitem [ref=f367e219]: English (US)
+                  - listitem [ref=f367e220]:
+                    - link "العربية" [ref=f367e221] [cursor=pointer]:
+                      - /url: https://ar-ar.facebook.com/settings?tab=business_tools
+                  - listitem [ref=f367e222]:
+                    - link "中文(简体)" [ref=f367e223] [cursor=pointer]:
+                      - /url: https://zh-cn.facebook.com/settings?tab=business_tools
+                  - listitem [ref=f367e224]:
+                    - link "한국어" [ref=f367e225] [cursor=pointer]:
+                      - /url: https://ko-kr.facebook.com/settings?tab=business_tools
+                  - listitem [ref=f367e226]:
+                    - link "日本語" [ref=f367e227] [cursor=pointer]:
+                      - /url: https://ja-jp.facebook.com/settings?tab=business_tools
+                  - listitem [ref=f367e228]:
+                    - link "Français (France)" [ref=f367e229] [cursor=pointer]:
+                      - /url: https://fr-fr.facebook.com/settings?tab=business_tools
+                  - listitem [ref=f367e230]:
+                    - link "Español" [ref=f367e231] [cursor=pointer]:
+                      - /url: https://es-la.facebook.com/settings?tab=business_tools
+                  - listitem [ref=f367e232]:
+                    - link "Deutsch" [ref=f367e233] [cursor=pointer]:
+                      - /url: https://de-de.facebook.com/settings?tab=business_tools
+                  - listitem [ref=f367e234]:
+                    - link "Italiano" [ref=f367e235] [cursor=pointer]:
+                      - /url: https://it-it.facebook.com/settings?tab=business_tools
+                  - listitem [ref=f367e236]:
+                    - link "Português (Brasil)" [ref=f367e237] [cursor=pointer]:
+                      - /url: https://pt-br.facebook.com/settings?tab=business_tools
+                  - listitem [ref=f367e238]:
+                    - link "हिन्दी" [ref=f367e239] [cursor=pointer]:
+                      - /url: https://hi-in.facebook.com/settings?tab=business_tools
+                  - listitem [ref=f367e240]:
+                    - button "Show more languages" [ref=f367e241] [cursor=pointer]
+          - link "Translations" [ref=f367e246] [cursor=pointer]:
+            - /url: https://www.facebook.com/translations/?ref=trans_nub

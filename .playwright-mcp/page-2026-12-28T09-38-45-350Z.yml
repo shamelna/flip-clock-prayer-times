@@ -1,0 +1,4 @@
+- button "Messages Messages" [ref=f87e9] [cursor=pointer]:
+  - generic [ref=f87e11]:
+    - img "Messages" [ref=f87e13]
+    - generic [ref=f87e16]: Messages

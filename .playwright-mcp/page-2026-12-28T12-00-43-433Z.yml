@@ -1,0 +1,123 @@
+- generic:
+  - generic [ref=f520e1]:
+    - banner "Facebook" [ref=f520e5]:
+      - generic [ref=f520e7]:
+        - heading [level=1] [ref=f520e10]:
+          - link "Go to Facebook home" [ref=f520e11] [cursor=pointer]:
+            - /url: https://www.facebook.com/?ref=logo
+        - navigation "Facebook" [ref=f520e13]:
+          - generic [ref=f520e14]:
+            - link "Ahmed" [ref=f520e17] [cursor=pointer]:
+              - /url: https://www.facebook.com/ahmed.redwan.10
+            - link "Home" [ref=f520e22] [cursor=pointer]:
+              - /url: https://www.facebook.com/?ref=tn_tnmn
+          - button "Account settings" [ref=f520e27] [cursor=pointer]
+    - generic [ref=f520e29]:
+      - main [ref=f520e30]
+      - generic [ref=f520e34]:
+        - contentinfo "Facebook site links" [ref=f520e36]:
+          - list [ref=f520e37]:
+            - listitem [ref=f520e38]:
+              - link "About" [ref=f520e39] [cursor=pointer]:
+                - /url: https://about.meta.com/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgVicmlkETFMZWd1c2pXVUx3c0tmUEZZc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAEfnTKVX5LraTk-Ni6Po3ofPlntoYW5A6-AOfQ566IpZX_rJnH2VlmEGP2fDrk_aem_Lwq-mHrquJ7V-bcb46cGYQ
+            - listitem [ref=f520e40]:
+              - link "Create ad" [ref=f520e41] [cursor=pointer]:
+                - /url: /ad_campaign/landing.php?placement=pf&campaign_id=466780656697650&nav_source=unknown&extra_1=auto
+            - listitem [ref=f520e42]:
+              - link "Create Page" [ref=f520e43] [cursor=pointer]:
+                - /url: /pages/create/?ref_type=site_footer
+            - listitem [ref=f520e44]:
+              - link "Developers" [ref=f520e45] [cursor=pointer]:
+                - /url: https://developers.facebook.com/?ref=pf
+            - listitem [ref=f520e46]:
+              - link "Careers" [ref=f520e47] [cursor=pointer]:
+                - /url: /careers/?ref=pf
+            - listitem [ref=f520e48]:
+              - link "Privacy Policy" [ref=f520e49] [cursor=pointer]:
+                - /url: /privacy/policy/?entry_point=facebook_page_footer
+            - listitem [ref=f520e50]:
+              - link "Cookies" [ref=f520e51] [cursor=pointer]:
+                - /url: /policies/cookies/
+            - listitem [ref=f520e52]:
+              - link "Ad choices" [ref=f520e53] [cursor=pointer]:
+                - /url: https://www.facebook.com/help/568137493302217
+            - listitem [ref=f520e55]:
+              - link "Terms" [ref=f520e56] [cursor=pointer]:
+                - /url: /policies?ref=pf
+            - listitem [ref=f520e57]:
+              - link "Help" [ref=f520e58] [cursor=pointer]:
+                - /url: /help/?ref=pf
+            - listitem:
+              - link "Settings" [ref=f520e59] [cursor=pointer]:
+                - /url: /settings
+            - listitem:
+              - link "Activity log" [ref=f520e60] [cursor=pointer]:
+                - /url: https://www.facebook.com/ahmed.redwan.10/allactivity?privacy_source=activity_log_top_menu
+        - generic [ref=f520e62]:
+          - text: Meta © 2026
+          - list [ref=f520e64]:
+            - listitem [ref=f520e65]: English (US)
+            - listitem [ref=f520e66]:
+              - link "العربية" [ref=f520e67] [cursor=pointer]:
+                - /url: https://ar-ar.facebook.com/v27.0/dialog/oauth?encrypted_query_string=AeK79GrZyOue1n8GBuWiY1vgac2u3sGNun7yt6hsouxG-iLKo2ikGdgUGNbSOsaVxcE6qRPARuWtvR7jwg8s553ZXeFwCubKZdmvG1oimDAB7vp2UH-BsJz52795cgbSSw7Y6KmNxpuhXNRvAsrS9JcolcfvK1hrbazVelPEsPJpNnzgOuhzcyes-YH8pZ24KgY07YZtOtRAxjRQ_a40HHrZQj_JfSK3nkiNaju7K_iWu8-TXTwiRdq_OGdow9owIsWW0xvWe0Rv4-mh75cIcCc
+            - listitem [ref=f520e68]:
+              - link "中文(简体)" [ref=f520e69] [cursor=pointer]:
+                - /url: https://zh-cn.facebook.com/v27.0/dialog/oauth?encrypted_query_string=AeK79GrZyOue1n8GBuWiY1vgac2u3sGNun7yt6hsouxG-iLKo2ikGdgUGNbSOsaVxcE6qRPARuWtvR7jwg8s553ZXeFwCubKZdmvG1oimDAB7vp2UH-BsJz52795cgbSSw7Y6KmNxpuhXNRvAsrS9JcolcfvK1hrbazVelPEsPJpNnzgOuhzcyes-YH8pZ24KgY07YZtOtRAxjRQ_a40HHrZQj_JfSK3nkiNaju7K_iWu8-TXTwiRdq_OGdow9owIsWW0xvWe0Rv4-mh75cIcCc
+            - listitem [ref=f520e70]:
+              - link "한국어" [ref=f520e71] [cursor=pointer]:
+                - /url: https://ko-kr.facebook.com/v27.0/dialog/oauth?encrypted_query_string=AeK79GrZyOue1n8GBuWiY1vgac2u3sGNun7yt6hsouxG-iLKo2ikGdgUGNbSOsaVxcE6qRPARuWtvR7jwg8s553ZXeFwCubKZdmvG1oimDAB7vp2UH-BsJz52795cgbSSw7Y6KmNxpuhXNRvAsrS9JcolcfvK1hrbazVelPEsPJpNnzgOuhzcyes-YH8pZ24KgY07YZtOtRAxjRQ_a40HHrZQj_JfSK3nkiNaju7K_iWu8-TXTwiRdq_OGdow9owIsWW0xvWe0Rv4-mh75cIcCc
+            - listitem [ref=f520e72]:
+              - link "日本語" [ref=f520e73] [cursor=pointer]:
+                - /url: https://ja-jp.facebook.com/v27.0/dialog/oauth?encrypted_query_string=AeK79GrZyOue1n8GBuWiY1vgac2u3sGNun7yt6hsouxG-iLKo2ikGdgUGNbSOsaVxcE6qRPARuWtvR7jwg8s553ZXeFwCubKZdmvG1oimDAB7vp2UH-BsJz52795cgbSSw7Y6KmNxpuhXNRvAsrS9JcolcfvK1hrbazVelPEsPJpNnzgOuhzcyes-YH8pZ24KgY07YZtOtRAxjRQ_a40HHrZQj_JfSK3nkiNaju7K_iWu8-TXTwiRdq_OGdow9owIsWW0xvWe0Rv4-mh75cIcCc
+            - listitem [ref=f520e74]:
+              - link "Français (France)" [ref=f520e75] [cursor=pointer]:
+                - /url: https://fr-fr.facebook.com/v27.0/dialog/oauth?encrypted_query_string=AeK79GrZyOue1n8GBuWiY1vgac2u3sGNun7yt6hsouxG-iLKo2ikGdgUGNbSOsaVxcE6qRPARuWtvR7jwg8s553ZXeFwCubKZdmvG1oimDAB7vp2UH-BsJz52795cgbSSw7Y6KmNxpuhXNRvAsrS9JcolcfvK1hrbazVelPEsPJpNnzgOuhzcyes-YH8pZ24KgY07YZtOtRAxjRQ_a40HHrZQj_JfSK3nkiNaju7K_iWu8-TXTwiRdq_OGdow9owIsWW0xvWe0Rv4-mh75cIcCc
+            - listitem [ref=f520e76]:
+              - link "Español" [ref=f520e77] [cursor=pointer]:
+                - /url: https://es-la.facebook.com/v27.0/dialog/oauth?encrypted_query_string=AeK79GrZyOue1n8GBuWiY1vgac2u3sGNun7yt6hsouxG-iLKo2ikGdgUGNbSOsaVxcE6qRPARuWtvR7jwg8s553ZXeFwCubKZdmvG1oimDAB7vp2UH-BsJz52795cgbSSw7Y6KmNxpuhXNRvAsrS9JcolcfvK1hrbazVelPEsPJpNnzgOuhzcyes-YH8pZ24KgY07YZtOtRAxjRQ_a40HHrZQj_JfSK3nkiNaju7K_iWu8-TXTwiRdq_OGdow9owIsWW0xvWe0Rv4-mh75cIcCc
+            - listitem [ref=f520e78]:
+              - link "Deutsch" [ref=f520e79] [cursor=pointer]:
+                - /url: https://de-de.facebook.com/v27.0/dialog/oauth?encrypted_query_string=AeK79GrZyOue1n8GBuWiY1vgac2u3sGNun7yt6hsouxG-iLKo2ikGdgUGNbSOsaVxcE6qRPARuWtvR7jwg8s553ZXeFwCubKZdmvG1oimDAB7vp2UH-BsJz52795cgbSSw7Y6KmNxpuhXNRvAsrS9JcolcfvK1hrbazVelPEsPJpNnzgOuhzcyes-YH8pZ24KgY07YZtOtRAxjRQ_a40HHrZQj_JfSK3nkiNaju7K_iWu8-TXTwiRdq_OGdow9owIsWW0xvWe0Rv4-mh75cIcCc
+            - listitem [ref=f520e80]:
+              - link "Italiano" [ref=f520e81] [cursor=pointer]:
+                - /url: https://it-it.facebook.com/v27.0/dialog/oauth?encrypted_query_string=AeK79GrZyOue1n8GBuWiY1vgac2u3sGNun7yt6hsouxG-iLKo2ikGdgUGNbSOsaVxcE6qRPARuWtvR7jwg8s553ZXeFwCubKZdmvG1oimDAB7vp2UH-BsJz52795cgbSSw7Y6KmNxpuhXNRvAsrS9JcolcfvK1hrbazVelPEsPJpNnzgOuhzcyes-YH8pZ24KgY07YZtOtRAxjRQ_a40HHrZQj_JfSK3nkiNaju7K_iWu8-TXTwiRdq_OGdow9owIsWW0xvWe0Rv4-mh75cIcCc
+            - listitem [ref=f520e82]:
+              - link "Português (Brasil)" [ref=f520e83] [cursor=pointer]:
+                - /url: https://pt-br.facebook.com/v27.0/dialog/oauth?encrypted_query_string=AeK79GrZyOue1n8GBuWiY1vgac2u3sGNun7yt6hsouxG-iLKo2ikGdgUGNbSOsaVxcE6qRPARuWtvR7jwg8s553ZXeFwCubKZdmvG1oimDAB7vp2UH-BsJz52795cgbSSw7Y6KmNxpuhXNRvAsrS9JcolcfvK1hrbazVelPEsPJpNnzgOuhzcyes-YH8pZ24KgY07YZtOtRAxjRQ_a40HHrZQj_JfSK3nkiNaju7K_iWu8-TXTwiRdq_OGdow9owIsWW0xvWe0Rv4-mh75cIcCc
+            - listitem [ref=f520e84]:
+              - link "हिन्दी" [ref=f520e85] [cursor=pointer]:
+                - /url: https://hi-in.facebook.com/v27.0/dialog/oauth?encrypted_query_string=AeK79GrZyOue1n8GBuWiY1vgac2u3sGNun7yt6hsouxG-iLKo2ikGdgUGNbSOsaVxcE6qRPARuWtvR7jwg8s553ZXeFwCubKZdmvG1oimDAB7vp2UH-BsJz52795cgbSSw7Y6KmNxpuhXNRvAsrS9JcolcfvK1hrbazVelPEsPJpNnzgOuhzcyes-YH8pZ24KgY07YZtOtRAxjRQ_a40HHrZQj_JfSK3nkiNaju7K_iWu8-TXTwiRdq_OGdow9owIsWW0xvWe0Rv4-mh75cIcCc
+            - listitem [ref=f520e86]:
+              - button "Show more languages" [ref=f520e87] [cursor=pointer]
+    - link "Translations" [ref=f520e92] [cursor=pointer]:
+      - /url: https://www.facebook.com/translations/?ref=trans_nub
+  - dialog "Dialog content" [ref=f520e96]:
+    - generic [ref=f520e104]:
+      - generic [ref=f520e105]:
+        - button "Open Dropdown Facebook" [ref=f520e113] [cursor=pointer]:
+          - generic [ref=f520e115]:
+            - generic [ref=f520e116]: Open Dropdown
+            - img "Facebook" [ref=f520e121]
+        - progressbar [ref=f520e125]
+      - generic [ref=f520e129]:
+        - generic [ref=f520e130]:
+          - heading "Continue as Ahmed Redwan?" [level=2] [ref=f520e131]
+          - generic [ref=f520e132]: Nabaa Azim Publisher will receive your name and profile picture.
+        - generic [ref=f520e133]:
+          - button "Cancel" [ref=f520e134] [cursor=pointer]
+          - button "Continue" [ref=f520e139] [cursor=pointer]
+        - generic [ref=f520e144]:
+          - text: Not Ahmed Redwan?
+          - link "Log into another account" [ref=f520e145] [cursor=pointer]:
+            - /url: "#"
+      - generic [ref=f520e149]:
+        - generic [ref=f520e151]:
+          - text: By continuing, Nabaa Azim Publisher will receive ongoing access to the information you share and Meta will record when Nabaa Azim Publisher accesses it.
+          - link "Learn more" [ref=f520e152] [cursor=pointer]:
+            - /url: https://www.facebook.com/how_your_facebook_login_info_is_shared/?back_uri=https%3A%2F%2Fwww.facebook.com%2Fv27.0%2Fdialog%2Foauth%3Fresponse_type%3Dtoken%26display%3Dpage%26client_id%3D2730059094093970%26redirect_uri%3Dhttps%253A%252F%252Fdevelopers.facebook.com%252Ftools%252Fexplorer%252Fcallback%26config_id%3D2238019993466353&is_business_login=true
+          - text: about this sharing and the settings you have.
+        - separator [ref=f520e153]
+        - generic [ref=f520e156]:
+          - text: Nabaa Azim Publisher's
+          - link "Privacy Policy" [ref=f520e157] [cursor=pointer]:
+            - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fdawah-project.com%2F%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFMZWd1c2pXVUx3c0tmUEZZc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAEfkLvrIc5NtBT5NnxhLITlOvDouSUtwP0Skear-TnRO7lp47z3YgDDxiPT1iw_aem_Vf8PIsRvMgtvzt3ilIr7AA&h=AUBACxyOz1-W0skSvUi4h7GIg8nrpaQD2LK3nD28dkJDpGExBTgh3jVE4r2bh7ww3kBnFYGei6tUlYRjLXqhlpjbOEBCZQJ8mlrZcFYVONZZ--cYPHDEEMGjzyqMA3q7U1I

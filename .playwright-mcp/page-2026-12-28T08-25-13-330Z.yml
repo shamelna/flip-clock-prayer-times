@@ -1,0 +1,121 @@
+- generic [ref=f3e5]:
+  - banner:
+    - generic [ref=f3e6]:
+      - generic:
+        - generic:
+          - button [disabled] [aria-hidden]
+      - link "Facebook" [ref=f3e7] [cursor=pointer]:
+        - /url: /
+    - generic [ref=f3e16]:
+      - generic [ref=f3e17]:
+        - generic:
+          - generic:
+            - generic:
+              - button [aria-hidden]
+      - combobox "Search Facebook" [ref=f3e20] [cursor=pointer]
+    - navigation "Facebook" [ref=f3e24]:
+      - list [ref=f3e25]
+    - navigation "Account Controls and Settings" [ref=f3e27]:
+      - button "Facebook menu" [ref=f3e32] [cursor=pointer]
+      - link "Messenger" [ref=f3e36] [cursor=pointer]:
+        - /url: https://business.facebook.com/latest/inbox/all/?nav_ref=manage_page_ap_plus_inbox_message_button&asset_id=111845231307052
+        - link "Messenger" [ref=f3e38]:
+          - /url: https://business.facebook.com/latest/inbox/all/?nav_ref=manage_page_ap_plus_inbox_message_button&asset_id=111845231307052
+      - generic [ref=f3e44]:
+        - button "Notifications, 1 unread" [ref=f3e45] [cursor=pointer]
+        - button [aria-hidden] [ref=f3e48] [cursor=pointer]:
+          - generic [ref=f3e49]:
+            - generic [ref=f3e50]: Number of unread notifications
+            - generic [aria-hidden] [ref=f3e51]: "1"
+      - button "Account, your profile" [ref=f3e54] [cursor=pointer]:
+        - img "Your profile" [ref=f3e56]
+  - generic [ref=f3e70]:
+    - navigation "Page navigation" [ref=f3e71]:
+      - generic [ref=f3e72]:
+        - generic [ref=f3e75]:
+          - heading "Manage Page" [level=1] [ref=f3e80]
+          - button "Hide menu" [ref=f3e85] [cursor=pointer]
+        - generic [ref=f3e90]:
+          - heading "النبأ العظيم" [level=2] [ref=f3e102]
+          - separator [ref=f3e106]
+          - generic [ref=f3e108]:
+            - link "Business Dashboard" [ref=f3e112] [cursor=pointer]:
+              - /url: /professional_dashboard/?ref=profile_plus_left_nav
+            - link "Insights" [ref=f3e128] [cursor=pointer]:
+              - /url: /professional_dashboard/insights/
+            - link "Planner" [ref=f3e141] [cursor=pointer]:
+              - /url: https://www.facebook.com/professional_dashboard/content_calendar/?ref=profile_plus_left_nav
+            - link "Monetization" [ref=f3e154] [cursor=pointer]:
+              - /url: https://www.facebook.com/professional_dashboard/monetization/?ref=profile_plus_left_nav
+            - link "Ad Center" [ref=f3e167] [cursor=pointer]:
+              - /url: /100075537623127/ad_center/?ref_source=www_profile_plus_left_nav_ad_center_button
+            - link "Create ads" [ref=f3e180] [cursor=pointer]:
+              - /url: /ad_center/create/consolidatedad/?entry_point=www_pages_product_picker&page_id=111845231307052
+            - link "Boost Instagram post" [ref=f3e193] [cursor=pointer]:
+              - /url: https://www.facebook.com/ad_center/boost/?entry_point=www_pages_applus_leftnav_boost_ig_post&page_id=111845231307052&item_picker=boosted_fb_instagram_media_picker
+            - link "Settings" [ref=f3e206] [cursor=pointer]:
+              - /url: https://www.facebook.com/settings/
+            - generic [ref=f3e218]:
+              - generic [ref=f3e223]:
+                - generic [ref=f3e226]:
+                  - heading "More tools" [level=2] [ref=f3e228]
+                  - generic [ref=f3e235]:
+                    - generic [ref=f3e236]:
+                      - generic [ref=f3e237]: 10 action items
+                      - generic [aria-hidden] [ref=f3e238]: "10"
+                    - button "Collapse" [ref=f3e239] [cursor=pointer]
+                - generic [ref=f3e242]: Manage your business across Meta apps.
+              - generic [ref=f3e247]:
+                - link "Leads Center, opens in a new tab" [ref=f3e251] [cursor=pointer]:
+                  - /url: https://www.facebook.com/latest/leads_center?asset_id=111845231307052&nav_ref=manage_page_ap_plus_left_nav_leads_center_button
+                  - generic [ref=f3e252]: Leads Center
+                - link "Meta Business Suite, 10 notifications, opens in a new tab" [ref=f3e269] [cursor=pointer]:
+                  - /url: https://business.facebook.com/latest/home/?business_id=1270023193471211&asset_id=111845231307052&nav_ref=manage_page_ap_plus_left_nav_mbs_button
+                  - generic [ref=f3e279]:
+                    - generic [ref=f3e280]: Meta Business Suite
+                    - generic [ref=f3e286]:
+                      - generic [ref=f3e287]: notifications
+                      - generic [aria-hidden] [ref=f3e288]: "10"
+        - separator [ref=f3e295]
+        - button "Advertise" [ref=f3e297] [cursor=pointer]
+    - main "Page profile content" [ref=f3e304]:
+      - generic [ref=f3e308]:
+        - generic [ref=f3e309]:
+          - generic [ref=f3e319]:
+            - link "View profile cover photo" [ref=f3e320] [cursor=pointer]:
+              - /url: https://www.facebook.com/photo/?fbid=1201890482338861&set=a.179002911294295
+            - button "Edit cover photo" [ref=f3e332] [cursor=pointer]
+          - generic [ref=f3e340]:
+            - button "Profile picture actions" [ref=f3e344] [cursor=pointer]:
+              - generic [ref=f3e345]:
+                - img "Profile picture actions" [ref=f3e346]
+                - button [ref=f3e353]
+            - generic [ref=f3e359]:
+              - generic [ref=f3e361]:
+                - generic [ref=f3e364]:
+                  - button "النبأ العظيم" [ref=f3e369] [cursor=pointer]
+                  - generic [ref=f3e372]:
+                    - link [ref=f3e373] [cursor=pointer]:
+                      - /url: https://www.facebook.com/NabaaAzim1153/followers/
+                      - strong [ref=f3e374]: 45K
+                      - text: followers
+                    - text: •
+                    - link [ref=f3e375] [cursor=pointer]:
+                      - /url: https://www.facebook.com/NabaaAzim1153/following/
+                      - strong [ref=f3e376]: "0"
+                      - text: following
+                - generic [ref=f3e379]:
+                  - link "Business Dashboard" [ref=f3e382] [cursor=pointer]:
+                    - /url: /professional_dashboard/?ref=profile_action
+                  - link "Edit profile" [ref=f3e388] [cursor=pointer]:
+                    - /url: /profile.php?fb_profile_edit_entry_point=%7B%22click_point%22%3A%22edit_profile_button%22%2C%22feature%22%3A%22profile_header%22%7D&id=100075537623127&sk=about
+                    - generic [ref=f3e389]: Edit
+                  - button "Advertise" [ref=f3e394] [cursor=pointer]
+              - generic [ref=f3e398]: "يُجيب عن شكوكك، ويُوقظ وعيك — تدبُّرٌ وشبهةٌ وجوابٌ كلَّ يوم، على نهج محمد عبد الله دراز في «النبأ العظيم» و«دستور الأخلاق في القرآن».﴿قُلْ هُوَ نَبَأٌ عَظِيمٌ ۝ أَنْتُمْ عَنْهُ مُعْرِضُونَ﴾ [ص: ٦٧]"
+              - list "Highlighted details" [ref=f3e403]:
+                - listitem [ref=f3e404]:
+                  - button "Education website, category" [ref=f3e408] [cursor=pointer]: Education website
+        - generic [ref=f3e415]:
+          - link "النبأ العظيم" [ref=f3e424] [cursor=pointer]:
+            - /url: https://www.facebook.com/NabaaAzim1153
+          - button "Profile settings see more options" [ref=f3e441] [cursor=pointer]

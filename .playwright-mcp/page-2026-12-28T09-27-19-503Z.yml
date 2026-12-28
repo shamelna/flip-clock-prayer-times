@@ -1,0 +1,124 @@
+- generic [ref=f61e10]:
+  - generic [ref=f61e13]:
+    - generic [ref=f61e14]:
+      - link [ref=f61e16] [cursor=pointer]:
+        - /url: /?no_redirect=true
+        - img "Meta logo" [ref=f61e18]
+      - tablist [ref=f61e27]:
+        - link "My Apps" [ref=f61e28] [cursor=pointer]:
+          - /url: /apps/
+        - link "Required actions" [ref=f61e32] [cursor=pointer]:
+          - /url: /required-actions/
+        - tab "Docs" [ref=f61e36] [cursor=pointer]
+        - tab "Tools" [ref=f61e42] [cursor=pointer]
+        - tab "Support" [ref=f61e48] [cursor=pointer]
+    - generic [ref=f61e54]:
+      - generic [ref=f61e55]:
+        - generic [ref=f61e56]: Search input
+        - textbox "Search input" [ref=f61e72]:
+          - /placeholder: Search...
+      - link [ref=f61e75] [cursor=pointer]:
+        - /url: "#"
+      - link "Facebook" [ref=f61e186] [cursor=pointer]:
+        - /url: "#"
+        - img "Facebook" [ref=f61e85]
+  - generic [ref=f61e367]:
+    - heading "Create an app" [level=1] [ref=f61e369]
+    - generic [ref=f61e371]:
+      - list [ref=f61e383]:
+        - listitem [ref=f61e384]:
+          - button "App details completed status" [ref=f61e517] [cursor=pointer]:
+            - generic [ref=f61e386]: App details
+        - listitem [ref=f61e394]:
+          - button "Use cases incomplete status" [ref=f61e1001] [cursor=pointer]:
+            - generic [ref=f61e396]: Use cases
+        - listitem [ref=f61e404]:
+          - button "Business pending status" [disabled] [ref=f61e405]:
+            - generic [ref=f61e406]: Business
+        - listitem [ref=f61e414]:
+          - button "Requirements pending status" [disabled] [ref=f61e415]:
+            - generic [ref=f61e416]: Requirements
+        - listitem [ref=f61e424]:
+          - button "Overview pending status" [disabled] [ref=f61e425]:
+            - generic [ref=f61e426]: Overview
+      - generic [ref=f61e538]:
+        - generic [ref=f61e541]:
+          - heading "Add use cases" [level=2] [ref=f61e543]
+          - generic [ref=f61e545]:
+            - generic [ref=f61e546]:
+              - heading "Filter by" [level=3] [ref=f61e548]
+              - grid [ref=f61e550]:
+                - row [ref=f61e551]:
+                  - gridcell "Featured (6)" [ref=f61e552] [cursor=pointer]:
+                    - generic [ref=f61e554]:
+                      - radio "Featured (6)" [ref=f61e559]
+                      - generic [ref=f61e562]: Featured (6)
+                - row [ref=f61e565]:
+                  - gridcell "All (20)" [ref=f61e566] [cursor=pointer]:
+                    - generic [ref=f61e568]:
+                      - radio "All (20)" [ref=f61e573]
+                      - generic [ref=f61e574]: All (20)
+                - row [ref=f61e577]:
+                  - gridcell "Ads and monetization (7)" [ref=f61e578] [cursor=pointer]:
+                    - generic [ref=f61e580]:
+                      - radio "Ads and monetization (7)" [ref=f61e585]
+                      - generic [ref=f61e586]: Ads and monetization (7)
+                - row [ref=f61e589]:
+                  - gridcell "Content management (5)" [ref=f61e590] [cursor=pointer]:
+                    - generic [ref=f61e592]:
+                      - radio "Content management (5)" [ref=f61e597]
+                      - generic [ref=f61e598]: Content management (5)
+                - row [ref=f61e601]:
+                  - gridcell "Business messaging (3)" [ref=f61e602] [cursor=pointer]:
+                    - generic [ref=f61e604]:
+                      - radio "Business messaging (3)" [ref=f61e609]
+                      - generic [ref=f61e610]: Business messaging (3)
+                - row [ref=f61e613]:
+                  - gridcell "Others (5)" [selected] [ref=f61e614] [cursor=pointer]:
+                    - generic [ref=f61e616]:
+                      - radio "Others (5)" [checked] [ref=f61e621]
+                      - generic [ref=f61e622]: Others (5)
+            - generic [ref=f61e625]:
+              - generic [ref=f61e626]:
+                - generic [ref=f61e627]:
+                  - button [disabled] [ref=f61e693]:
+                    - generic [ref=f61e701]:
+                      - heading "Authenticate and request data from users with Facebook Login" [level=3] [ref=f61e705]
+                      - generic [ref=f61e706]: Our most common use case. A secure, fast way for users to log into your app or game and for the app to ask for permissions to access their data to personalize their experience. About Facebook Login
+                  - button [disabled] [ref=f61e914]:
+                    - generic [ref=f61e922]:
+                      - heading "Allow users to transfer their data to other apps" [level=3] [ref=f61e926]
+                      - generic [ref=f61e927]: Give users the ability to transfer their information from Meta apps to other services. About data portability apps
+                  - button [disabled] [ref=f61e930]:
+                    - generic [ref=f61e938]:
+                      - heading "Share or create fundraisers on Facebook and Instagram" [level=3] [ref=f61e942]
+                      - generic [ref=f61e943]: Raise money and reach more people with Meta’s Fundraiser API. Create or share existing fundraising campaigns on Facebook and Instagram. About the Fundraiser API
+                  - button [disabled] [ref=f61e946]:
+                    - generic [ref=f61e954]:
+                      - heading "Join ThreatExchange" [level=3] [ref=f61e958]
+                      - generic [ref=f61e959]: Join ThreatExchange to share signals with other members about online threats, including terrorism, malware, CSAM, and other harmful content, to help keep people safe on the internet. About ThreatExchange
+                - button [active] [ref=f61e964] [cursor=pointer]:
+                  - generic [ref=f61e972]:
+                    - heading "Create an app without a use case" [level=3] [ref=f61e976]
+                    - generic [ref=f61e977]: Select this option if you’d like to get an app ID without adding any permissions, features or products.
+                - alert [ref=f61e1008]:
+                  - generic [ref=f61e1009]: Some use cases can’t be combined on the same app. Create another app if you need to add use cases that aren’t combinable.
+              - generic [ref=f61e978]:
+                - heading "Looking for something else?" [level=3] [ref=f61e979]
+                - generic [ref=f61e980]: If you need a use case that isn't on the list, select an App Type and add the permissions and products you need.
+              - button [disabled] [ref=f61e984]:
+                - generic [ref=f61e991]:
+                  - heading "Other This option is going away soon" [level=3] [ref=f61e995]:
+                    - text: Other
+                    - generic [ref=f61e996]:
+                      - generic [ref=f61e997]: This option is going away soon
+                      - status [ref=f61e999]: This option is going away soon
+                  - generic [ref=f61e1000]: Your app will be created in the old experience. Then, you’ll choose from all available permissions, features and products.
+        - generic [ref=f61e724]:
+          - generic [ref=f61e726]:
+            - button "Cancel" [ref=f61e727] [cursor=pointer]
+            - link "1 use case added" [ref=f61e1016] [cursor=pointer]:
+              - /url: "#"
+          - generic [ref=f61e732]:
+            - button "Previous" [ref=f61e733] [cursor=pointer]
+            - button "Next" [ref=f61e738] [cursor=pointer]

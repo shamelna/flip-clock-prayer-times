@@ -1,0 +1,188 @@
+- generic [ref=f29e12]:
+  - generic [ref=f29e13]:
+    - generic [ref=f29e102]:
+      - generic [ref=f29e105]:
+        - heading "Create post" [level=1] [ref=f29e106]
+        - generic:
+          - toolbar
+      - generic [ref=f29e107]:
+        - generic [ref=f29e109]:
+          - generic [ref=f29e111]:
+            - generic [ref=f29e112]:
+              - generic [ref=f29e114]:
+                - heading "Post to" [level=3] [ref=f29e118]
+                - generic [ref=f29e122]:
+                  - generic [ref=f29e123]: Post to
+                  - combobox "Post to nabaaazim1153" [ref=f29e795] [cursor=pointer]:
+                    - generic [ref=f29e138]:
+                      - img "Instagram" [ref=f29e799]
+                      - generic [ref=f29e156]: nabaaazim1153
+              - generic [ref=f29e163]:
+                - generic [ref=f29e166]:
+                  - heading "Media" [level=3] [ref=f29e167]
+                  - generic [ref=f29e168]: Share photos and videos on Instagram. Posts can’t exceed 10 photos or videos.
+                - generic [ref=f29e171]:
+                  - list [ref=f29e832]:
+                    - listitem [ref=f29e833]:
+                      - listitem [ref=f29e835]:
+                        - generic [ref=f29e836]:
+                          - generic [ref=f29e837]: 1080 x 1350
+                          - generic [ref=f29e845]:
+                            - generic [ref=f29e847]:
+                              - button "Edit photo" [ref=f29e849] [cursor=pointer]
+                              - button "Edit" [ref=f29e858] [cursor=pointer]
+                            - button "Remove photo" [ref=f29e865] [cursor=pointer]
+                  - button "Add photo/video" [ref=f29e175] [cursor=pointer]
+              - generic [ref=f29e186]:
+                - heading "Post details" [level=3] [ref=f29e190]
+                - generic [ref=f29e193]:
+                  - generic [ref=f29e206]:
+                    - heading "Text" [level=4] [ref=f29e209]
+                    - generic [ref=f29e218]:
+                      - combobox "Write into the dialogue box to include text with your post." [ref=f29e222]:
+                        - generic [ref=f29e225]:
+                          - generic [ref=f29e898]: "«أنتم عنه معرضون»: هكذا وصف الله موقفنا من القرآن قبل أن يصف القرآن نفسه. ﴿قُلْ هُوَ نَبَأٌ عَظِيمٌ ۝ أَنْتُمْ عَنْهُ مُعْرِضُونَ﴾ [ص: ٦٧-٦٨] من هذه الآية أخذت الصفحة اسمها، ومنها تستأنف طريقها. كل يوم ستجد هنا واحدة من أربع: تدبُّر آية لا يستعجلها الزمن. شبهة معاصرة يجيب عنها القرآن بمنطقه. مفهوم قرآني نظنّ أننا نعرفه فإذا نحن لا نعرفه. وقصة تُروى لزمننا. على نهج د. محمد عبد الله دراز في «النبأ العظيم» و«دستور الأخلاق في القرآن»: أن يُقرأ القرآن بوصفه الجواب الحيّ، لا نصًّا يُحفَظ عن ظهر قلب. السؤال الذي نبدأ به: متى آخر مرة قرأت القرآن وكأنه يُنزَّل عليك اليوم؟"
+                          - generic [ref=f29e899]: "#النبأ_العظيم"
+                      - generic [ref=f29e233]:
+                        - button "Add hashtags" [ref=f29e234] [cursor=pointer]
+                        - button "Choose emoji" [ref=f29e239] [cursor=pointer]
+                  - generic [ref=f29e902]:
+                    - strong [ref=f29e908]: Write with AI
+                    - generic [ref=f29e909]:
+                      - link "Fix grammar" [ref=f29e910] [cursor=pointer]:
+                        - /url: "#"
+                      - link "Shorter" [ref=f29e911] [cursor=pointer]:
+                        - /url: "#"
+                      - link "Longer" [ref=f29e912] [cursor=pointer]:
+                        - /url: "#"
+                      - link "Funny" [ref=f29e913] [cursor=pointer]:
+                        - /url: "#"
+                      - link "Professional" [ref=f29e914] [cursor=pointer]:
+                        - /url: "#"
+                      - link "More" [ref=f29e916] [cursor=pointer]:
+                        - /url: "#"
+                  - button "Location" [ref=f29e259]
+              - generic [ref=f29e302]:
+                - heading "Schedule" [level=3] [ref=f29e303]
+                - generic [ref=f29e305]:
+                  - generic [ref=f29e306]: Set date and time
+                  - switch "Set date and time" [ref=f29e310] [cursor=pointer]
+            - generic [ref=f29e431]:
+              - generic [ref=f29e435]:
+                - generic [ref=f29e436]:
+                  - switch "Boost" [disabled]
+                - generic [ref=f29e441]: Boost
+              - generic [ref=f29e445]:
+                - generic [ref=f29e446]:
+                  - button "Cancel" [ref=f29e447] [cursor=pointer]
+                  - button "Finish later" [ref=f29e452] [cursor=pointer]
+                - button "Publish" [disabled] [active] [ref=f29e457]
+          - generic [ref=f29e466]:
+            - heading "Instagram Feed preview" [level=3] [ref=f29e810]
+            - article [ref=f29e880]:
+              - generic [ref=f29e887]:
+                - generic [ref=f29e889]: nabaaazim1153
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - button "Like"
+                          - button "Comment"
+                          - button "Share"
+                      - generic:
+                        - button "Save"
+                - generic [ref=f29e920]:
+                  - text: nabaaazim1153
+                  - generic [ref=f29e922]:
+                    - generic [ref=f29e923]: "«أنتم عنه معرضون»: هكذا وصف الله موقفنا من"
+                    - generic [ref=f29e924]:
+                      - text: القرآن قبل أن يصف القرآن نفسه....
+                      - button "more" [ref=f29e925]
+        - generic [ref=f29e994]:
+          - progressbar [ref=f29e995]
+          - generic [ref=f29e999]:
+            - heading "Publishing your post" [level=4] [ref=f29e1000]
+            - generic [ref=f29e1001]: This may take a moment...
+    - button "Meta AI business assistant" [ref=f29e573] [cursor=pointer]
+  - generic [ref=f29e583]:
+    - generic [ref=f29e585]:
+      - button "Meta Business Suite" [ref=f29e586] [cursor=pointer]
+      - button "Switch account" [ref=f29e597] [cursor=pointer]:
+        - generic [ref=f29e600]:
+          - img "Instagram" [ref=f29e605]
+          - img "Facebook" [ref=f29e610]
+    - navigation "Links" [ref=f29e615]:
+      - list [ref=f29e617]:
+        - generic [ref=f29e618]:
+          - listitem [ref=f29e622]:
+            - generic [ref=f29e624]:
+              - link "Home" [ref=f29e625] [cursor=pointer]:
+                - /url: https://business.facebook.com/latest/home?business_id=1270023193471211&asset_id=111845231307052
+              - generic: Home
+          - listitem [ref=f29e630]:
+            - generic [ref=f29e632]:
+              - link "Notifications" [ref=f29e633] [cursor=pointer]
+              - generic: Notifications
+          - listitem [ref=f29e639]:
+            - generic [ref=f29e641]:
+              - link "Ads Manager" [ref=f29e642] [cursor=pointer]
+              - generic: Ads Manager
+          - listitem [ref=f29e647]:
+            - generic [ref=f29e649]:
+              - link "Inbox" [ref=f29e650] [cursor=pointer]:
+                - /url: https://business.facebook.com/latest/inbox?business_id=1270023193471211&asset_id=111845231307052
+              - generic: Inbox
+          - listitem [ref=f29e656]:
+            - generic [ref=f29e658]:
+              - link "Content" [ref=f29e659] [cursor=pointer]:
+                - /url: https://business.facebook.com/latest/posts?business_id=1270023193471211&asset_id=111845231307052
+              - generic: Content
+          - listitem [ref=f29e664]:
+            - generic [ref=f29e666]:
+              - link "Creator Marketing" [ref=f29e667] [cursor=pointer]:
+                - /url: https://business.facebook.com/creator_marketing_hub/overview/?business_id=1270023193471211&asset_id=111845231307052
+              - generic: Creator Marketing
+          - listitem [ref=f29e672]:
+            - generic [ref=f29e674]:
+              - link "Planner" [ref=f29e675] [cursor=pointer]:
+                - /url: https://business.facebook.com/latest/content_calendar?business_id=1270023193471211&asset_id=111845231307052
+              - generic: Planner
+          - listitem [ref=f29e681]:
+            - generic [ref=f29e683]:
+              - link "Ads" [ref=f29e684] [cursor=pointer]:
+                - /url: https://business.facebook.com/latest/ad_center/ads_summary?business_id=1270023193471211&asset_id=111845231307052
+              - generic: Ads
+          - listitem [ref=f29e690]:
+            - generic [ref=f29e692]:
+              - link "Insights" [ref=f29e693] [cursor=pointer]:
+                - /url: https://business.facebook.com/latest/insights?business_id=1270023193471211&asset_id=111845231307052
+              - generic: Insights
+          - listitem [ref=f29e698]:
+            - generic [ref=f29e700]:
+              - link "Monetization" [ref=f29e701] [cursor=pointer]:
+                - /url: https://business.facebook.com/latest/monetization?business_id=1270023193471211&asset_id=111845231307052
+              - generic: Monetization
+          - listitem [ref=f29e706]:
+            - generic [ref=f29e708]:
+              - link "All tools" [ref=f29e709] [cursor=pointer]
+              - generic: All tools
+          - button "Edit sidebar navigation" [ref=f29e713] [cursor=pointer]:
+            - generic [ref=f29e714]: Edit
+    - generic [ref=f29e720]:
+      - listitem [ref=f29e723]:
+        - generic [ref=f29e725]:
+          - link "Search" [ref=f29e726] [cursor=pointer]
+          - generic: Search
+      - navigation "Links" [ref=f29e728]:
+        - list [ref=f29e730]:
+          - listitem [ref=f29e734]:
+            - generic [ref=f29e736]:
+              - link "Settings" [ref=f29e737] [cursor=pointer]:
+                - /url: https://business.facebook.com/latest/settings/business_overview?business_id=1270023193471211&asset_id=111845231307052&settings_default_landing=1
+              - generic: Settings
+      - listitem [ref=f29e745]:
+        - generic [ref=f29e747]:
+          - link "Help" [ref=f29e748] [cursor=pointer]
+          - generic: Help

@@ -1,0 +1,66 @@
+- generic [ref=f385e2]:
+  - generic:
+    - iframe
+  - generic:
+    - iframe
+  - generic:
+    - iframe
+  - generic:
+    - iframe
+  - generic [ref=f385e3]:
+    - generic [ref=f385e9]:
+      - generic [ref=f385e10]:
+        - link [ref=f385e12] [cursor=pointer]:
+          - /url: /?no_redirect=true
+          - img "Meta logo" [ref=f385e14]
+        - tablist [ref=f385e23]:
+          - link "My Apps" [ref=f385e24] [cursor=pointer]:
+            - /url: /apps/
+          - link "Required actions" [ref=f385e28] [cursor=pointer]:
+            - /url: /required-actions/
+          - tab "Docs" [ref=f385e32] [cursor=pointer]
+          - tab "Tools" [ref=f385e38] [cursor=pointer]
+          - tab "Support" [ref=f385e44] [cursor=pointer]
+      - generic [ref=f385e50]:
+        - generic [ref=f385e51]:
+          - generic [ref=f385e52]: Search input
+          - textbox "Search input" [ref=f385e68]:
+            - /placeholder: Search...
+        - link [ref=f385e71] [cursor=pointer]:
+          - /url: "#"
+        - link "Facebook" [ref=f385e76] [cursor=pointer]:
+          - /url: "#"
+          - img "Facebook" [ref=f385e81]
+    - generic [ref=f385e83]:
+      - generic [ref=f385e84]:
+        - heading "Create a Configuration" [level=1] [ref=f385e86]
+        - link "Cancel" [ref=f385e87] [cursor=pointer]:
+          - /url: /apps/2730059094093970/business-login/configurations/
+      - generic [ref=f385e95]:
+        - list [ref=f385e102]:
+          - listitem [ref=f385e103]:
+            - button "Name pending status" [ref=f385e104] [cursor=pointer]:
+              - generic [ref=f385e105]: Name
+          - listitem [ref=f385e113]:
+            - button "Login variation pending status" [disabled] [ref=f385e114]:
+              - generic [ref=f385e115]: Login variation
+          - listitem [ref=f385e123]:
+            - button "Products pending status" [disabled] [ref=f385e124]:
+              - generic [ref=f385e125]: Products
+          - listitem [ref=f385e133]:
+            - button "Access token pending status" [disabled] [ref=f385e134]:
+              - generic [ref=f385e135]: Access token
+          - listitem [ref=f385e143]:
+            - button "Assets pending status" [disabled] [ref=f385e144]:
+              - generic [ref=f385e145]: Assets
+          - listitem [ref=f385e153]:
+            - button "Permissions pending status" [disabled] [ref=f385e154]:
+              - generic [ref=f385e155]: Permissions
+        - generic [ref=f385e165]:
+          - generic [ref=f385e168]:
+            - heading "Add a name" [level=3] [ref=f385e169]
+            - generic [ref=f385e170]: You can change this later.
+          - generic [ref=f385e181]:
+            - textbox [ref=f385e184]
+            - generic [ref=f385e185]: 0/30
+          - button "Next" [disabled] [ref=f385e189]

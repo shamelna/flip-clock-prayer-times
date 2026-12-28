@@ -1,0 +1,153 @@
+- generic [ref=f138e1]:
+  - generic [ref=f138e8]:
+    - generic [ref=f138e10]:
+      - link [ref=f138e13] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f138e27]:
+        - link [ref=f138e29] [cursor=pointer]:
+          - /url: /accounts/login/?next=%2Fnabaaazim1153%2F&source=desktop_nav
+          - text: Log In
+        - link [ref=f138e31] [cursor=pointer]:
+          - /url: /accounts/emailsignup/
+          - text: Sign Up
+    - main [ref=f138e32]:
+      - generic [ref=f138e34]:
+        - generic [ref=f138e35]:
+          - link [ref=f138e39] [cursor=pointer]:
+            - /url: /nabaaazim1153/
+          - heading [level=2] [ref=f138e47]:
+            - generic [ref=f138e48]: nabaaazim1153
+          - list [ref=f138e50]:
+            - listitem [ref=f138e51]:
+              - link [ref=f138e53] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=f138e54]:
+                  - generic [ref=f138e55]: "40"
+                  - text: followers
+            - listitem [ref=f138e56]:
+              - link [ref=f138e58] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=f138e59]:
+                  - generic [ref=f138e60]: "0"
+                  - text: following
+          - generic [ref=f138e62]:
+            - generic [ref=f138e63]: النبأ العظيم
+            - button [ref=f138e66] [cursor=pointer]: "يُجيب عن شكوكك، ويُوقظ وعيك: تدبُّرٌ وشبهةٌ وجوابٌ كلَّ يوم ﴿قُلْ هُوَ نَبَأٌ عَظِيمٌ﴾"
+        - tablist [ref=f138e68]:
+          - link [ref=f138e70] [cursor=pointer]:
+            - /url: /nabaaazim1153/
+          - link [ref=f138e83] [cursor=pointer]:
+            - /url: "#"
+        - generic [ref=f138e89]:
+          - generic [ref=f138e92]:
+            - generic [ref=f138e93]:
+              - link [ref=f138e95] [cursor=pointer]:
+                - /url: /nabaaazim1153/p/DhfITkehM3Y/
+              - link [ref=f138e101] [cursor=pointer]:
+                - /url: /nabaaazim1153/p/CpBA8XEI7Fk/
+              - link [ref=f138e107] [cursor=pointer]:
+                - /url: /nabaaazim1153/p/Cou_Y7GIjiS/
+            - generic [ref=f138e112]:
+              - link [ref=f138e114] [cursor=pointer]:
+                - /url: /nabaaazim1153/p/Coc90C3Ij8x/
+              - link [ref=f138e120] [cursor=pointer]:
+                - /url: /nabaaazim1153/p/CoK8QEFIx0F/
+              - link [ref=f138e126] [cursor=pointer]:
+                - /url: /nabaaazim1153/p/Cn46rooIIBg/
+            - generic [ref=f138e131]:
+              - link [ref=f138e133] [cursor=pointer]:
+                - /url: /nabaaazim1153/p/Cnm5HuloIqJ/
+              - link [ref=f138e139] [cursor=pointer]:
+                - /url: /nabaaazim1153/p/CnU3jlgo6Hz/
+              - link [ref=f138e145] [cursor=pointer]:
+                - /url: /nabaaazim1153/p/CnARMf7o6wu/
+            - generic [ref=f138e150]:
+              - link [ref=f138e152] [cursor=pointer]:
+                - /url: /nabaaazim1153/p/CmuPoN6oNuw/
+              - link [ref=f138e158] [cursor=pointer]:
+                - /url: /nabaaazim1153/p/Cmey3Jgo7Mq/
+              - link [ref=f138e164] [cursor=pointer]:
+                - /url: /nabaaazim1153/p/CmcOEOSItm2/
+          - button [ref=f138e169] [cursor=pointer]:
+            - generic [ref=f138e170]: Show more posts from nabaaazim1153
+    - contentinfo [ref=f138e172]:
+      - generic [ref=f138e173]:
+        - generic [ref=f138e175]:
+          - link [ref=f138e177] [cursor=pointer]:
+            - /url: https://about.meta.com/
+            - generic [ref=f138e178]: Meta
+          - link [ref=f138e180] [cursor=pointer]:
+            - /url: https://about.instagram.com/
+            - generic [ref=f138e181]: About
+          - link [ref=f138e183] [cursor=pointer]:
+            - /url: https://about.instagram.com/blog/
+            - generic [ref=f138e184]: Blog
+          - link [ref=f138e186] [cursor=pointer]:
+            - /url: https://about.instagram.com/about-us/careers
+            - generic [ref=f138e187]: Jobs
+          - link [ref=f138e189] [cursor=pointer]:
+            - /url: https://help.instagram.com/
+            - generic [ref=f138e190]: Help
+          - link [ref=f138e192] [cursor=pointer]:
+            - /url: https://developers.facebook.com/docs/instagram
+            - generic [ref=f138e193]: API
+          - link [ref=f138e195] [cursor=pointer]:
+            - /url: /legal/privacy/
+            - generic [ref=f138e196]: Privacy
+          - link [ref=f138e198] [cursor=pointer]:
+            - /url: /legal/terms/
+            - generic [ref=f138e199]: Terms
+          - link [ref=f138e201] [cursor=pointer]:
+            - /url: /explore/locations/
+            - generic [ref=f138e202]: Locations
+          - link [ref=f138e204] [cursor=pointer]:
+            - /url: /popular/
+            - generic [ref=f138e205]: Popular
+          - link [ref=f138e207] [cursor=pointer]:
+            - /url: /web/lite/
+            - generic [ref=f138e208]: Instagram Lite
+          - link [ref=f138e210] [cursor=pointer]:
+            - /url: https://www.meta.ai/?utm_source=foa_web_footer
+            - generic [ref=f138e211]: Meta AI
+          - link [ref=f138e213] [cursor=pointer]:
+            - /url: https://muse.ai/
+            - generic [ref=f138e214]: Muse
+          - link [ref=f138e216] [cursor=pointer]:
+            - /url: https://www.threads.com/
+            - generic [ref=f138e217]: Threads
+          - link [ref=f138e219] [cursor=pointer]:
+            - /url: https://www.facebook.com/help/instagram/261704639352628
+            - generic [ref=f138e220]: Contact Uploading & Non-Users
+          - link [ref=f138e222] [cursor=pointer]:
+            - /url: /accounts/meta_verified/?entrypoint=web_footer
+            - generic [ref=f138e223]: Meta Verified
+        - generic [ref=f138e224]:
+          - generic [ref=f138e225] [cursor=pointer]:
+            - generic [ref=f138e226]: English
+            - combobox [ref=f138e232]
+          - generic [ref=f138e233]: © 2026 Instagram from Meta
+  - dialog "Continue as ahmed.redwan.10" [ref=f138e246]:
+    - generic [ref=f138e247]:
+      - button [ref=f138e249] [cursor=pointer]:
+        - img "Close" [ref=f138e251]
+      - generic [ref=f138e255]:
+        - generic [ref=f138e256]:
+          - link [ref=f138e258] [cursor=pointer]:
+            - img "ahmed.redwan.10's profile picture" [ref=f138e259]
+          - generic [ref=f138e261]:
+            - generic [ref=f138e262]: Continue as ahmed.redwan.10
+            - generic [ref=f138e264]:
+              - text: You logged into Instagram before as
+              - strong [ref=f138e265]: ahmed.redwan.10
+              - text: .
+            - generic [ref=f138e267]:
+              - text: By continuing, you agree to Instagram's
+              - link "Terms of Use" [ref=f138e268] [cursor=pointer]:
+                - /url: https://help.instagram.com/581066165581870/?locale=en_US
+              - text: and
+              - link "Privacy Policy" [ref=f138e269] [cursor=pointer]:
+                - /url: https://privacycenter.instagram.com/policy/
+              - text: .
+        - generic [ref=f138e270]:
+          - button "Continue as ahmed.redwan.10" [ref=f138e273] [cursor=pointer]
+          - button "Sign up" [ref=f138e276] [cursor=pointer]

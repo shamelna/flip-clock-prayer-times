@@ -1,0 +1,187 @@
+- generic [ref=f6e12]:
+  - generic [ref=f6e20]:
+    - generic [ref=f6e24]:
+      - button "Edit cover photo" [ref=f6e42] [cursor=pointer]
+      - generic [ref=f6e53]:
+        - generic [ref=f6e54]:
+          - generic [ref=f6e56]:
+            - link "Facebook" [ref=f6e60] [cursor=pointer]:
+              - /url: "#"
+              - img "Facebook" [ref=f6e65]
+            - link "Instagram" [ref=f6e69] [cursor=pointer]:
+              - /url: "#"
+              - img "Instagram" [ref=f6e74]
+          - generic [ref=f6e77]:
+            - heading "النبأ العظيم" [level=1] [ref=f6e79]
+            - generic [ref=f6e81]:
+              - link "Edit Facebook Page" [ref=f6e82] [cursor=pointer]:
+                - /url: "#"
+              - text: "|"
+              - link "Edit Instagram Profile" [ref=f6e83] [cursor=pointer]:
+                - /url: "#"
+        - button "Facebook followers Facebook 46K Instagram followers Instagram 40" [ref=f6e86] [cursor=pointer]:
+          - generic [ref=f6e89]:
+            - generic [ref=f6e91]:
+              - generic [ref=f6e92]: Facebook followers
+              - generic [ref=f6e93]:
+                - img "Facebook" [ref=f6e94]
+                - generic [ref=f6e95]: 46K
+            - generic [ref=f6e98]:
+              - generic [ref=f6e99]: Instagram followers
+              - generic [ref=f6e100]:
+                - img "Instagram" [ref=f6e101]
+                - generic [ref=f6e102]: "40"
+    - generic [ref=f6e114]:
+      - link "Create post" [ref=f6e116] [cursor=pointer]:
+        - /url: /latest/composer/?asset_id=111845231307052&context_ref=HOME&nav_ref=internal_nav&ref=biz_web_home_create_post
+      - link "Create ad" [ref=f6e123] [cursor=pointer]:
+        - /url: /latest/ads_creation/?asset_id=111845231307052&entry_point=bizweb_home_header&is_ads_drafts_expanded=false&nav_ref=internal_nav
+      - button "Create reel" [ref=f6e130] [cursor=pointer]
+      - button "Create story" [ref=f6e137] [cursor=pointer]
+      - button "More" [ref=f6e143] [cursor=pointer]
+    - generic [ref=f6e159]:
+      - generic [ref=f6e174]:
+        - heading "To-do list" [level=1] [ref=f6e176]
+        - generic [ref=f6e177]: Check unread messages, comments and other things that may require your attention.
+      - list [ref=f6e193]:
+        - listitem [ref=f6e197]:
+          - button [expanded] [ref=f6e198] [cursor=pointer]:
+            - listitem [ref=f6e202]:
+              - generic [ref=f6e204]:
+                - heading "Messages" [level=3] [ref=f6e205]
+                - link "See all" [ref=f6e207]:
+                  - /url: https://business.facebook.com/latest/inbox/all?business_id=1270023193471211&asset_id=111845231307052&folder=TODO
+          - region [ref=f6e212]:
+            - generic [ref=f6e215]:
+              - generic:
+                - group
+        - generic [ref=f6e218]:
+          - separator [ref=f6e220]
+          - listitem [ref=f6e221]:
+            - button "Comments 10" [ref=f6e222] [cursor=pointer]:
+              - listitem [ref=f6e226]:
+                - generic [ref=f6e228]:
+                  - heading "Comments" [level=3] [ref=f6e229]
+                  - generic [ref=f6e231]:
+                    - generic [ref=f6e232]: "10"
+                    - status [ref=f6e234]: 10 new updates
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - generic:
+                - progressbar
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - generic:
+                - progressbar
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - generic:
+                - progressbar
+      - generic [ref=f6e250]:
+        - progressbar [ref=f6e252]
+        - generic [ref=f6e254]:
+          - progressbar [ref=f6e255]
+          - generic [ref=f6e257]:
+            - generic [ref=f6e258]:
+              - progressbar [ref=f6e260]
+              - progressbar [ref=f6e262]
+              - generic [ref=f6e263]:
+                - progressbar
+                - progressbar
+                - progressbar
+              - generic [ref=f6e264]:
+                - progressbar
+            - generic [ref=f6e265]:
+              - generic [ref=f6e266]:
+                - progressbar
+                - generic:
+                  - progressbar
+              - generic [ref=f6e267]:
+                - progressbar
+                - progressbar
+      - progressbar [ref=f6e270]:
+        - generic "Loading..." [ref=f6e271]
+  - generic [ref=f6e289]:
+    - generic [ref=f6e291]:
+      - button "Meta Business Suite" [ref=f6e292] [cursor=pointer]
+      - combobox "Instagram Facebook النبأ العظيم, nabaaazim1153" [ref=f6e306] [cursor=pointer]:
+        - generic [ref=f6e315]:
+          - generic [ref=f6e317]:
+            - img "Instagram" [ref=f6e322]
+            - img "Facebook" [ref=f6e327]
+          - generic [ref=f6e328]: النبأ العظيم, nabaaazim1153
+    - navigation "Links" [ref=f6e336]:
+      - list [ref=f6e338]:
+        - generic [ref=f6e339]:
+          - listitem [ref=f6e343]:
+            - generic [ref=f6e345]:
+              - link "Home" [ref=f6e346] [cursor=pointer]:
+                - /url: https://business.facebook.com/latest/home?business_id=1270023193471211&asset_id=111845231307052
+              - generic: Home
+          - listitem [ref=f6e351]:
+            - generic [ref=f6e353]:
+              - link "Notifications" [ref=f6e354] [cursor=pointer]
+              - generic: Notifications
+          - listitem [ref=f6e359]:
+            - generic [ref=f6e361]:
+              - link "Inbox" [ref=f6e362] [cursor=pointer]:
+                - /url: https://business.facebook.com/latest/inbox?business_id=1270023193471211&asset_id=111845231307052
+              - generic: Inbox
+          - listitem [ref=f6e368]:
+            - generic [ref=f6e370]:
+              - link "Content" [ref=f6e371] [cursor=pointer]:
+                - /url: https://business.facebook.com/latest/posts?business_id=1270023193471211&asset_id=111845231307052
+              - generic: Content
+          - listitem [ref=f6e376]:
+            - generic [ref=f6e378]:
+              - link "Creator Marketing" [ref=f6e379] [cursor=pointer]:
+                - /url: https://business.facebook.com/creator_marketing_hub/overview/?business_id=1270023193471211&asset_id=111845231307052
+              - generic: Creator Marketing
+          - listitem [ref=f6e384]:
+            - generic [ref=f6e386]:
+              - link "Planner" [ref=f6e387] [cursor=pointer]:
+                - /url: https://business.facebook.com/latest/content_calendar?business_id=1270023193471211&asset_id=111845231307052
+              - generic: Planner
+          - listitem [ref=f6e393]:
+            - generic [ref=f6e395]:
+              - link "Ads" [ref=f6e396] [cursor=pointer]:
+                - /url: https://business.facebook.com/latest/ad_center/ads_summary?business_id=1270023193471211&asset_id=111845231307052
+              - generic: Ads
+          - listitem [ref=f6e402]:
+            - generic [ref=f6e404]:
+              - link "Insights" [ref=f6e405] [cursor=pointer]:
+                - /url: https://business.facebook.com/latest/insights?business_id=1270023193471211&asset_id=111845231307052
+              - generic: Insights
+          - listitem [ref=f6e410]:
+            - generic [ref=f6e412]:
+              - link "Monetization" [ref=f6e413] [cursor=pointer]:
+                - /url: https://business.facebook.com/latest/monetization?business_id=1270023193471211&asset_id=111845231307052
+              - generic: Monetization
+          - listitem [ref=f6e418]:
+            - generic [ref=f6e420]:
+              - link "All tools" [ref=f6e421] [cursor=pointer]
+              - generic: All tools
+          - button "Edit sidebar navigation" [ref=f6e425] [cursor=pointer]:
+            - generic [ref=f6e426]: Edit
+    - generic [ref=f6e432]:
+      - listitem [ref=f6e435]:
+        - generic [ref=f6e437]:
+          - link "Search" [ref=f6e438] [cursor=pointer]
+          - generic: Search
+      - navigation "Links" [ref=f6e440]:
+        - list [ref=f6e442]:
+          - listitem [ref=f6e446]:
+            - generic [ref=f6e448]:
+              - link "Settings" [ref=f6e449] [cursor=pointer]:
+                - /url: https://business.facebook.com/latest/settings/business_overview?business_id=1270023193471211&asset_id=111845231307052&settings_default_landing=1
+              - generic: Settings
+      - listitem [ref=f6e457]:
+        - generic [ref=f6e459]:
+          - link "Help" [ref=f6e460] [cursor=pointer]
+          - generic: Help

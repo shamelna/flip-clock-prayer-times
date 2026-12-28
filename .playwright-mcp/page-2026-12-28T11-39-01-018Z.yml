@@ -1,0 +1,301 @@
+- generic [ref=f240e66]:
+  - generic [ref=f240e69]:
+    - generic [ref=f240e70]:
+      - link [ref=f240e72] [cursor=pointer]:
+        - /url: /?no_redirect=true
+        - img "Meta logo" [ref=f240e74]
+      - tablist [ref=f240e83]:
+        - link "My Apps" [ref=f240e84] [cursor=pointer]:
+          - /url: /apps/
+        - link "Required actions" [ref=f240e88] [cursor=pointer]:
+          - /url: /required-actions/
+        - tab "Docs" [ref=f240e92] [cursor=pointer]
+        - tab "Tools" [ref=f240e98] [cursor=pointer]
+        - tab "Support" [ref=f240e104] [cursor=pointer]
+    - generic [ref=f240e110]:
+      - generic [ref=f240e111]:
+        - generic [ref=f240e112]: Search input
+        - textbox "Search input" [ref=f240e128]:
+          - /placeholder: Search...
+      - link [ref=f240e131] [cursor=pointer]:
+        - /url: "#"
+      - link "Facebook" [ref=f240e136] [cursor=pointer]:
+        - /url: "#"
+        - img "Facebook" [ref=f240e141]
+  - generic [ref=f240e142]:
+    - generic [ref=f240e144]:
+      - generic [ref=f240e147]:
+        - generic [ref=f240e150]:
+          - generic [ref=f240e151]: Searchable selector for all apps
+          - combobox "Searchable selector for all apps Nabaa Classic Login" [ref=f240e161] [cursor=pointer]:
+            - generic [ref=f240e162]: Nabaa Classic Login
+        - navigation [ref=f240e175]:
+          - list [ref=f240e176]:
+            - listitem [ref=f240e177]:
+              - link "Dashboard" [ref=f240e179] [cursor=pointer]:
+                - /url: https://developers.facebook.com/apps/1787247626148051/dashboard/
+              - generic:
+                - listitem:
+                  - generic: Dashboard
+            - listitem [ref=f240e185]:
+              - link "Required actions" [ref=f240e187] [cursor=pointer]:
+                - /url: https://developers.facebook.com/apps/1787247626148051/required-actions/
+              - generic:
+                - listitem:
+                  - generic:
+                    - generic:
+                      - generic: Required actions
+                      - generic:
+                        - generic:
+                          - generic: "0"
+                          - status: 0 required actions
+            - listitem [ref=f240e193]:
+              - link "Use cases" [ref=f240e195] [cursor=pointer]:
+                - /url: https://developers.facebook.com/apps/1787247626148051/use_cases/
+              - generic:
+                - listitem:
+                  - generic: Use cases
+            - listitem [ref=f240e201]:
+              - generic [ref=f240e202]:
+                - button "Review" [ref=f240e204] [cursor=pointer]
+                - generic:
+                  - listitem:
+                    - generic:
+                      - generic: Review
+                      - button "Toggle group" [ref=f240e210] [cursor=pointer]
+              - list [ref=f240e218]:
+                - generic [ref=f240e219]:
+                  - link "Testing" [ref=f240e221] [cursor=pointer]:
+                    - /url: https://developers.facebook.com/apps/1787247626148051/test/
+                  - generic:
+                    - listitem:
+                      - generic: Testing
+                - generic [ref=f240e226]:
+                  - link "Verification" [ref=f240e228] [cursor=pointer]:
+                    - /url: https://developers.facebook.com/apps/1787247626148051/verification/
+                  - generic:
+                    - listitem:
+                      - generic: Verification
+                - generic [ref=f240e233]:
+                  - link "App Review" [ref=f240e235] [cursor=pointer]:
+                    - /url: https://developers.facebook.com/apps/1787247626148051/app-review/submissions/
+                  - generic:
+                    - listitem:
+                      - generic: App Review
+            - listitem [ref=f240e240]:
+              - link "Publish" [ref=f240e242] [cursor=pointer]:
+                - /url: https://developers.facebook.com/apps/1787247626148051/go_live/
+              - generic:
+                - listitem:
+                  - generic:
+                    - generic:
+                      - generic: Publish
+                      - generic:
+                        - generic:
+                          - generic: Unpublished
+                          - status: App Publish Status
+      - generic [ref=f240e248]:
+        - navigation [ref=f240e249]:
+          - list [ref=f240e250]:
+            - listitem [ref=f240e251]:
+              - generic [ref=f240e252]:
+                - button "App settings" [expanded] [ref=f240e254] [cursor=pointer]
+                - generic:
+                  - listitem:
+                    - generic:
+                      - generic: App settings
+                      - button "Toggle group" [ref=f240e260] [cursor=pointer]
+              - list [ref=f240e268]:
+                - generic [ref=f240e269]:
+                  - link "Basic" [ref=f240e271] [cursor=pointer]:
+                    - /url: https://developers.facebook.com/apps/1787247626148051/settings/basic/
+                  - generic:
+                    - listitem:
+                      - generic: Basic
+                - generic [ref=f240e276]:
+                  - link "Advanced" [ref=f240e278] [cursor=pointer]:
+                    - /url: https://developers.facebook.com/apps/1787247626148051/settings/advanced/
+                  - generic:
+                    - listitem:
+                      - generic: Advanced
+            - listitem [ref=f240e283]:
+              - generic [ref=f240e284]:
+                - button "App roles" [ref=f240e286] [cursor=pointer]
+                - generic:
+                  - listitem:
+                    - generic:
+                      - generic: App roles
+                      - button "Toggle group" [ref=f240e292] [cursor=pointer]
+              - list [ref=f240e300]:
+                - generic [ref=f240e301]:
+                  - link "Roles" [ref=f240e303] [cursor=pointer]:
+                    - /url: https://developers.facebook.com/apps/1787247626148051/roles/roles/
+                  - generic:
+                    - listitem:
+                      - generic: Roles
+                - generic [ref=f240e308]:
+                  - link "Test users" [ref=f240e310] [cursor=pointer]:
+                    - /url: https://developers.facebook.com/apps/1787247626148051/roles/test-users/
+                  - generic:
+                    - listitem:
+                      - generic: Test users
+            - listitem [ref=f240e315]:
+              - link "Alert Inbox" [ref=f240e317] [cursor=pointer]:
+                - /url: /apps/1787247626148051/alerts/
+              - generic:
+                - listitem:
+                  - generic: Alert Inbox
+        - separator [ref=f240e323]
+        - generic [ref=f240e324]:
+          - link "Activity Log" [ref=f240e325] [cursor=pointer]:
+            - /url: /apps/1787247626148051/activity-log/
+          - button "Help" [ref=f240e332] [cursor=pointer]
+          - button "Open/close side nav" [ref=f240e340] [cursor=pointer]
+    - generic [ref=f240e350]:
+      - generic [ref=f240e351]:
+        - generic [ref=f240e357]:
+          - generic [ref=f240e361]:
+            - heading "Currently ineligible for submission" [level=4] [ref=f240e372]
+            - generic [ref=f240e375]:
+              - generic [ref=f240e376]: "Your submission is missing data in the following fields:"
+              - list [ref=f240e378]:
+                - listitem [ref=f240e379]: App icon (1024 x 1024)
+                - listitem [ref=f240e380]: Privacy policy URL
+                - listitem [ref=f240e381]: User data deletion
+                - listitem [ref=f240e382]: Category
+          - generic [ref=f240e383]:
+            - generic [ref=f240e387]:
+              - generic [ref=f240e388]: App ID
+              - textbox "App ID" [disabled] [ref=f240e402]: "1787247626148051"
+            - generic [ref=f240e404]:
+              - heading "App secret" [level=4] [ref=f240e405]
+              - generic [ref=f240e406]:
+                - generic [ref=f240e407]:
+                  - generic [ref=f240e408]: App secret
+                  - textbox "App secret" [disabled] [ref=f240e422]: ●●●●●●●●
+                - button "Show" [ref=f240e423] [cursor=pointer]
+            - generic [ref=f240e428]:
+              - heading "Display name" [level=4] [ref=f240e430]
+              - generic [ref=f240e432]:
+                - generic [ref=f240e433]: Display name
+                - textbox "Display name" [ref=f240e447]: Nabaa Classic Login
+            - generic [ref=f240e449]:
+              - heading "Namespace" [level=4] [ref=f240e450]
+              - generic [ref=f240e452]:
+                - generic [ref=f240e453]: Namespace
+                - textbox "Namespace" [ref=f240e467]
+            - generic [ref=f240e472]:
+              - generic [ref=f240e473]: App domains
+              - combobox "App domains" [ref=f240e488]
+            - generic [ref=f240e489]:
+              - heading "Contact email" [level=4] [ref=f240e491]
+              - generic [ref=f240e500]:
+                - generic [ref=f240e501]: Contact email
+                - textbox "Contact email" [ref=f240e515]:
+                  - /placeholder: Used for important communication about your app
+                  - text: eng.a.redwan@gmail.com
+            - generic [ref=f240e516]:
+              - heading "Privacy policy URL" [level=4] [ref=f240e517]
+              - generic [ref=f240e519]:
+                - generic [ref=f240e520]: Privacy policy URL
+                - textbox "Privacy policy URL" [ref=f240e534]:
+                  - /placeholder: Privacy policy for Login dialog and app details
+                  - text: https://dawah-project.com/
+            - generic [ref=f240e536]:
+              - heading "Terms of Service URL" [level=4] [ref=f240e537]
+              - generic [ref=f240e539]:
+                - generic [ref=f240e540]: Terms of Service URL
+                - textbox "Terms of Service URL" [ref=f240e554]:
+                  - /placeholder: Terms of Service for Login dialog and app details
+            - generic [ref=f240e557]:
+              - generic [ref=f240e559]:
+                - generic [ref=f240e560]: User data deletion
+                - combobox "User data deletion Data deletion instructions URL" [ref=f240e574] [cursor=pointer]:
+                  - generic [ref=f240e575]: Data deletion instructions URL
+              - generic [ref=f240e586]:
+                - generic [ref=f240e587]: User data deletion
+                - textbox "User data deletion" [ref=f240e601]:
+                  - /placeholder: You can also provide a link
+            - generic [ref=f240e604]:
+              - generic [ref=f240e605]:
+                - heading "App icon" [level=4] [ref=f240e606]
+                - generic [ref=f240e607]: JPG, GIF, or PNG, up to 5 MB. You'll be able to crop it to a square before uploading.
+              - generic [ref=f240e610]:
+                - generic [ref=f240e611]: App icon
+                - generic [ref=f240e621] [cursor=pointer]:
+                  - generic [ref=f240e622]: Drag and drop your file
+                  - generic [ref=f240e623]:
+                    - text: Or
+                    - button "choose file on your device" [ref=f240e624]
+            - generic [ref=f240e629]:
+              - generic [ref=f240e630]: Category
+              - combobox "Category Utility & productivity" [active] [ref=f240e982] [cursor=pointer]:
+                - generic [ref=f240e645]: Utility & productivity
+                - listbox "Category" [ref=f240e853]:
+                  - heading "Choose a category" [level=4] [ref=f240e857]
+                  - separator [ref=f240e858]
+                  - option "Business and pages" [ref=f240e859]
+                  - option "Community & government" [ref=f240e868]
+                  - option "Education" [ref=f240e877]
+                  - option "Entertainment" [ref=f240e886]
+                  - option "Games" [ref=f240e895]
+                  - option "Lifestyle" [ref=f240e904]
+                  - option "Messaging" [ref=f240e913]
+                  - option "Messenger bots for business" [ref=f240e922]
+                  - option "News" [ref=f240e931]
+                  - option "Quizzes and horoscopes" [ref=f240e940]
+                  - option "Shopping" [ref=f240e949]
+                  - option "Social networks & dating" [ref=f240e958]
+                  - option "Utility & productivity" [selected] [ref=f240e967]
+        - generic [ref=f240e653]:
+          - heading "Data Protection Officer contact information" [level=2] [ref=f240e656]
+          - generic [ref=f240e658]:
+            - generic [ref=f240e659]:
+              - generic [ref=f240e660]: The General Data Protection Regulation (GDPR) requires certain companies doing business in the European Union to designate a Data Protection Officer who people can contact for information about how their data is being processed.
+              - generic [ref=f240e662]:
+                - text: This contact information will be available to people on Facebook along with other information about your app or website.
+                - link "Learn More." [ref=f240e663] [cursor=pointer]:
+                  - /url: https://www.facebook.com/business/gdpr/
+            - generic [ref=f240e664]:
+              - generic [ref=f240e665]:
+                - generic [ref=f240e667]:
+                  - generic [ref=f240e669]:
+                    - heading "Name" [level=4] [ref=f240e670]
+                    - generic [ref=f240e671]: ∙
+                    - generic [ref=f240e672]: Optional
+                  - generic [ref=f240e673]:
+                    - generic [ref=f240e674]: Name∙Optional
+                    - textbox "Name∙Optional" [ref=f240e688]
+                - generic [ref=f240e690]:
+                  - heading "Email" [level=4] [ref=f240e691]
+                  - generic [ref=f240e693]:
+                    - generic [ref=f240e694]: Email
+                    - textbox "Email" [ref=f240e708]
+              - heading "Address" [level=3] [ref=f240e710]
+              - generic [ref=f240e711]:
+                - generic [ref=f240e712]:
+                  - heading "Street Address" [level=4] [ref=f240e713]
+                  - generic [ref=f240e715]:
+                    - generic [ref=f240e716]: Street Address
+                    - textbox "Street Address" [ref=f240e730]
+                - generic [ref=f240e733]:
+                  - generic [ref=f240e734]: Apt/Suite/Other∙Optional
+                  - textbox "Apt/Suite/Other∙Optional" [ref=f240e748]
+                - generic [ref=f240e751]:
+                  - generic [ref=f240e752]: City/District
+                  - textbox "City/District" [ref=f240e766]
+                - generic [ref=f240e767]:
+                  - generic [ref=f240e771]:
+                    - generic [ref=f240e772]: State/Province/Region
+                    - textbox "State/Province/Region" [ref=f240e786]
+                  - generic [ref=f240e790]:
+                    - generic [ref=f240e791]: ZIP/Postal Code
+                    - textbox "ZIP/Postal Code" [ref=f240e805]
+                  - generic [ref=f240e809]:
+                    - generic [ref=f240e810]: Country
+                    - combobox "Country United States of America" [ref=f240e820] [cursor=pointer]:
+                      - generic [ref=f240e821]: United States of America
+        - button "Add platform" [ref=f240e833] [cursor=pointer]
+      - generic [ref=f240e841]:
+        - button "Discard" [ref=f240e842] [cursor=pointer]
+        - button "Save changes" [ref=f240e847] [cursor=pointer]

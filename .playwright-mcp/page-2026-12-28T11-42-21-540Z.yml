@@ -1,0 +1,110 @@
+- generic [ref=f280e10]:
+  - generic [ref=f280e13]:
+    - generic [ref=f280e14]:
+      - generic:
+        - progressbar
+      - generic [ref=f280e15]:
+        - progressbar
+        - progressbar
+        - progressbar
+        - progressbar
+        - progressbar
+    - generic [ref=f280e16]:
+      - progressbar
+      - progressbar
+      - progressbar
+  - generic [ref=f280e17]:
+    - generic [ref=f280e19]:
+      - progressbar [ref=f280e20]
+      - progressbar [ref=f280e44]
+    - generic [ref=f280e61]:
+      - generic [ref=f280e62]:
+        - group [ref=f280e63]:
+          - generic [ref=f280e64]:
+            - generic [ref=f280e66]:
+              - heading "Client OAuth settings" [level=3] [ref=f280e70]
+              - generic [ref=f280e74]:
+                - generic [ref=f280e76]:
+                  - switch "Client OAuth login" [checked] [ref=f280e78] [cursor=pointer]
+                  - generic [ref=f280e82]:
+                    - generic [ref=f280e83]: Client OAuth login
+                    - generic [ref=f280e89]: Enables the standard OAuth client token flow. Secure your application and prevent abuse by locking down which token redirect URIs are allowed with the options below. Disable globally if not used.
+                - generic [ref=f280e93]:
+                  - switch "Web OAuth login" [checked] [ref=f280e95] [cursor=pointer]
+                  - generic [ref=f280e99]:
+                    - generic [ref=f280e100]: Web OAuth login
+                    - generic [ref=f280e106]: Enables web-based Client OAuth Login.
+                - generic [ref=f280e108]:
+                  - generic [ref=f280e109]:
+                    - switch "Enforce HTTPS" [checked] [disabled]
+                  - generic [ref=f280e113]:
+                    - generic [ref=f280e114]: Enforce HTTPS
+                    - generic [ref=f280e120]: Enforce the use of HTTPS for redirect URIs and the JavaScript SDK. Strongly recommended.
+                - generic [ref=f280e122]:
+                  - switch "Force Web OAuth reauthentication" [ref=f280e124] [cursor=pointer]
+                  - generic [ref=f280e128]:
+                    - generic [ref=f280e129]: Force Web OAuth reauthentication
+                    - generic [ref=f280e135]: When on, prompts people to enter their Facebook password in order to log in on the web.
+                - generic [ref=f280e137]:
+                  - switch "Embedded browser OAuth login" [ref=f280e139] [cursor=pointer]
+                  - generic [ref=f280e143]:
+                    - generic [ref=f280e144]: Embedded browser OAuth login
+                    - generic [ref=f280e150]: Enable webview Redirect URIs for Client OAuth Login.
+                - generic [ref=f280e152]:
+                  - generic [ref=f280e153]:
+                    - switch "Use Strict Mode for redirect URIs" [checked] [disabled]
+                  - generic [ref=f280e157]:
+                    - generic [ref=f280e158]: Use Strict Mode for redirect URIs
+                    - generic [ref=f280e164]: Only allow redirects that exactly match the Valid OAuth Redirect URIs. Strongly recommended.
+                - generic [ref=f280e165]:
+                  - generic [ref=f280e166]:
+                    - generic [aria-hidden] [ref=f280e168]: Valid OAuth Redirect URIs
+                    - generic [ref=f280e177]: A manually specified redirect_uri used with Login on the web must exactly match one of the URIs listed here. This list is also used by the JavaScript SDK for in-app browsers that suppress popups.
+                  - generic [ref=f280e179]:
+                    - generic [ref=f280e182]:
+                      - generic [ref=f280e183]: Valid OAuth Redirect URIs
+                      - generic [ref=f280e186]: A manually specified redirect_uri used with Login on the web must exactly match one of the URIs listed here. This list is also used by the JavaScript SDK for in-app browsers that suppress popups.
+                    - combobox "Valid OAuth Redirect URIs" [ref=f280e202]
+                  - button "Copy to clipboard" [ref=f280e205] [cursor=pointer]
+                - generic [ref=f280e211]:
+                  - switch "Login from devices" [ref=f280e213] [cursor=pointer]
+                  - generic [ref=f280e217]:
+                    - generic [ref=f280e218]: Login from devices
+                    - generic [ref=f280e224]: Enables the OAuth client login flow for devices like a smart TV
+                - generic [ref=f280e226]:
+                  - switch "Login with the JavaScript SDK" [ref=f280e228] [cursor=pointer]
+                  - generic [ref=f280e232]:
+                    - generic [ref=f280e233]: Login with the JavaScript SDK
+                    - generic [ref=f280e239]: Enables Login and signed-in functionality with the JavaScript SDK.
+                - generic [ref=f280e240]:
+                  - generic [ref=f280e241]:
+                    - generic [aria-hidden] [ref=f280e243]: Allowed Domains for the JavaScript SDK
+                    - generic [ref=f280e252]: Login and signed-in functionality of the JavaScript SDK will only be available on these domains.
+                  - generic [ref=f280e254]:
+                    - generic [ref=f280e257]:
+                      - generic [ref=f280e258]: Allowed Domains for the JavaScript SDK
+                      - generic [ref=f280e261]: Login and signed-in functionality of the JavaScript SDK will only be available on these domains.
+                    - combobox "Allowed Domains for the JavaScript SDK" [ref=f280e277]
+            - generic [ref=f280e279]:
+              - heading "Deauthorize" [level=3] [ref=f280e283]
+              - generic [ref=f280e289]:
+                - generic [ref=f280e290]: Deauthorize callback URL
+                - textbox "Deauthorize callback URL" [ref=f280e304]:
+                  - /placeholder: What should we ping when a user deauthorizes your app?
+            - generic [ref=f280e306]:
+              - heading "Data Deletion Requests" [level=3] [ref=f280e310]
+              - generic [ref=f280e316]:
+                - generic [ref=f280e317]: Data Deletion Request URL
+                - textbox "Data Deletion Request URL" [ref=f280e331]:
+                  - /placeholder: What should we ping when someone requests you delete their data?
+        - generic [ref=f280e332]:
+          - button "Discard" [ref=f280e333] [cursor=pointer]
+          - button "Save Changes" [ref=f280e338] [cursor=pointer]
+      - generic [ref=f280e344]:
+        - heading "Redirect URI Validator" [level=3] [ref=f280e348]
+        - generic [ref=f280e353]:
+          - generic [ref=f280e355]:
+            - generic [ref=f280e356]: Redirect URI to check
+            - textbox "Redirect URI to check" [ref=f280e370]:
+              - /placeholder: https://example.com/oauth.php
+          - button "Check URI" [ref=f280e372] [cursor=pointer]

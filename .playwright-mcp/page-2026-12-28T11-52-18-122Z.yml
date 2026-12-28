@@ -1,0 +1,81 @@
+- generic [ref=f372e10]:
+  - generic [ref=f372e13]:
+    - generic [ref=f372e14]:
+      - link [ref=f372e16] [cursor=pointer]:
+        - /url: /?no_redirect=true
+        - img "Meta logo" [ref=f372e18]
+      - tablist [ref=f372e27]:
+        - link "My Apps" [ref=f372e28] [cursor=pointer]:
+          - /url: /apps/
+        - link "Required actions" [ref=f372e32] [cursor=pointer]:
+          - /url: /required-actions/
+        - tab "Docs" [ref=f372e36] [cursor=pointer]
+        - tab "Tools" [ref=f372e42] [cursor=pointer]
+        - tab "Support" [ref=f372e48] [cursor=pointer]
+    - generic [ref=f372e54]:
+      - generic [ref=f372e55]:
+        - generic [ref=f372e56]: Search input
+        - textbox "Search input" [ref=f372e72]:
+          - /placeholder: Search...
+      - link [ref=f372e75] [cursor=pointer]:
+        - /url: "#"
+      - link "Loading... Facebook" [ref=f372e80] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=f372e82]:
+          - progressbar
+          - img "Facebook" [ref=f372e85]
+  - generic [ref=f372e87]:
+    - generic [ref=f372e88]:
+      - progressbar
+      - generic [ref=f372e89]:
+        - progressbar
+        - progressbar
+    - generic [ref=f372e90]:
+      - generic [ref=f372e94]:
+        - progressbar [ref=f372e95]
+        - generic [ref=f372e97]:
+          - progressbar
+          - progressbar [ref=f372e98]
+        - generic [ref=f372e100]:
+          - progressbar
+          - progressbar [ref=f372e101]
+        - generic [ref=f372e103]:
+          - progressbar
+          - progressbar [ref=f372e104]
+        - generic [ref=f372e106]:
+          - progressbar
+          - progressbar [ref=f372e107]
+        - generic [ref=f372e109]:
+          - progressbar [ref=f372e110]
+          - progressbar [ref=f372e112]
+      - generic [ref=f372e119]:
+        - generic [ref=f372e123]:
+          - generic [ref=f372e124]:
+            - progressbar
+            - progressbar [ref=f372e125]
+          - progressbar [ref=f372e129]
+        - generic [ref=f372e134]:
+          - generic [ref=f372e135]:
+            - progressbar
+            - progressbar [ref=f372e136]
+          - progressbar [ref=f372e140]
+        - generic [ref=f372e145]:
+          - generic [ref=f372e146]:
+            - progressbar
+            - progressbar [ref=f372e147]
+          - progressbar [ref=f372e151]
+        - generic [ref=f372e156]:
+          - generic [ref=f372e157]:
+            - progressbar
+            - progressbar [ref=f372e158]
+          - progressbar [ref=f372e162]
+        - generic [ref=f372e167]:
+          - generic [ref=f372e168]:
+            - progressbar
+            - progressbar [ref=f372e169]
+          - progressbar [ref=f372e173]
+        - generic [ref=f372e178]:
+          - generic [ref=f372e179]:
+            - progressbar
+            - progressbar [ref=f372e180]
+          - progressbar [ref=f372e184]

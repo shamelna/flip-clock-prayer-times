@@ -1,0 +1,128 @@
+- generic [ref=f61e10]:
+  - generic [ref=f61e13]:
+    - generic [ref=f61e14]:
+      - link [ref=f61e16] [cursor=pointer]:
+        - /url: /?no_redirect=true
+        - img "Meta logo" [ref=f61e18]
+      - tablist [ref=f61e27]:
+        - link "My Apps" [ref=f61e28] [cursor=pointer]:
+          - /url: /apps/
+        - link "Required actions" [ref=f61e32] [cursor=pointer]:
+          - /url: /required-actions/
+        - tab "Docs" [ref=f61e36] [cursor=pointer]
+        - tab "Tools" [ref=f61e42] [cursor=pointer]
+        - tab "Support" [ref=f61e48] [cursor=pointer]
+    - generic [ref=f61e54]:
+      - generic [ref=f61e55]:
+        - generic [ref=f61e56]: Search input
+        - textbox "Search input" [ref=f61e72]:
+          - /placeholder: Search...
+      - link [ref=f61e75] [cursor=pointer]:
+        - /url: "#"
+      - link "Facebook" [ref=f61e186] [cursor=pointer]:
+        - /url: "#"
+        - img "Facebook" [ref=f61e85]
+  - generic [ref=f61e367]:
+    - heading "Create an app" [level=1] [ref=f61e369]
+    - generic [ref=f61e371]:
+      - list [ref=f61e383]:
+        - listitem [ref=f61e384]:
+          - button "App details completed status" [ref=f61e517] [cursor=pointer]:
+            - generic [ref=f61e386]: App details
+        - listitem [ref=f61e394]:
+          - button "Use cases pending status" [ref=f61e395] [cursor=pointer]:
+            - generic [ref=f61e396]: Use cases
+        - listitem [ref=f61e404]:
+          - button "Business pending status" [disabled] [ref=f61e405]:
+            - generic [ref=f61e406]: Business
+        - listitem [ref=f61e414]:
+          - button "Requirements pending status" [disabled] [ref=f61e415]:
+            - generic [ref=f61e416]: Requirements
+        - listitem [ref=f61e424]:
+          - button "Overview pending status" [disabled] [ref=f61e425]:
+            - generic [ref=f61e426]: Overview
+      - generic [ref=f61e538]:
+        - generic [ref=f61e541]:
+          - heading "Add use cases" [level=2] [ref=f61e543]
+          - generic [ref=f61e545]:
+            - generic [ref=f61e546]:
+              - heading "Filter by" [level=3] [ref=f61e548]
+              - grid [ref=f61e550]:
+                - row [ref=f61e551]:
+                  - gridcell "Featured (6)" [active] [selected] [ref=f61e552] [cursor=pointer]:
+                    - generic [ref=f61e554]:
+                      - radio "Featured (6)" [checked] [ref=f61e559]
+                      - generic [ref=f61e562]: Featured (6)
+                - row [ref=f61e565]:
+                  - gridcell "All (20)" [ref=f61e566] [cursor=pointer]:
+                    - generic [ref=f61e568]:
+                      - radio "All (20)" [ref=f61e573]
+                      - generic [ref=f61e574]: All (20)
+                - row [ref=f61e577]:
+                  - gridcell "Ads and monetization (7)" [ref=f61e578] [cursor=pointer]:
+                    - generic [ref=f61e580]:
+                      - radio "Ads and monetization (7)" [ref=f61e585]
+                      - generic [ref=f61e586]: Ads and monetization (7)
+                - row [ref=f61e589]:
+                  - gridcell "Content management (5)" [ref=f61e590] [cursor=pointer]:
+                    - generic [ref=f61e592]:
+                      - radio "Content management (5)" [ref=f61e597]
+                      - generic [ref=f61e598]: Content management (5)
+                - row [ref=f61e601]:
+                  - gridcell "Business messaging (3)" [ref=f61e602] [cursor=pointer]:
+                    - generic [ref=f61e604]:
+                      - radio "Business messaging (3)" [ref=f61e609]
+                      - generic [ref=f61e610]: Business messaging (3)
+                - row [ref=f61e613]:
+                  - gridcell "Others (5)" [ref=f61e614] [cursor=pointer]:
+                    - generic [ref=f61e616]:
+                      - radio "Others (5)" [ref=f61e621]
+                      - generic [ref=f61e622]: Others (5)
+            - generic [ref=f61e627]:
+              - button [ref=f61e834] [cursor=pointer]:
+                - generic [ref=f61e842]:
+                  - heading "Create & manage ads with Marketing API" [level=3] [ref=f61e846]
+                  - generic [ref=f61e847]:
+                    - text: Create, manage and optimize ad campaigns across Meta technologies. Programmatically extend, stop or update ad campaigns and more.
+                    - link "About the Marketing API" [ref=f61e848]:
+                      - /url: https://www.facebook.com/docs/development/create-an-app/marketing-api-use-cases/
+              - button [ref=f61e850] [cursor=pointer]:
+                - generic [ref=f61e858]:
+                  - heading "Create & manage app ads with Meta Ads Manager" [level=3] [ref=f61e862]
+                  - generic [ref=f61e863]:
+                    - text: Promote your mobile app and drive installs. Create and manage campaigns that encourage users to download and install your app. Does not include access to Marketing API.
+                    - link "About app install ads" [ref=f61e864]:
+                      - /url: https://www.facebook.com/docs/development/create-an-app/app_install_ads_use_case/
+              - button [ref=f61e866] [cursor=pointer]:
+                - generic [ref=f61e874]:
+                  - heading "Access the Threads API" [level=3] [ref=f61e878]
+                  - generic [ref=f61e879]:
+                    - text: Use the Threads API and choose to authenticate users, retrieve user information, post threads, reply to threads, manage reply settings and/or gather insights for a Threads profile you own or manage on behalf of others.
+                    - link "About the Threads API" [ref=f61e880]:
+                      - /url: https://www.facebook.com/docs/development/create-an-app/threads-use-case/
+              - button [ref=f61e882] [cursor=pointer]:
+                - generic [ref=f61e890]:
+                  - heading "Launch an Instant Game on Facebook and Messenger" [level=3] [ref=f61e894]
+                  - generic [ref=f61e895]:
+                    - text: Launch an Instant Game that players can find and play directly in their Feed or messages/conversations, on both desktop and mobile devices.
+                    - link "About launching an Instant Game on Facebook and Messenger" [ref=f61e896]:
+                      - /url: https://developers.facebook.com/documentation/games
+              - button [ref=f61e693] [cursor=pointer]:
+                - generic [ref=f61e701]:
+                  - heading "Authenticate and request data from users with Facebook Login" [level=3] [ref=f61e705]
+                  - generic [ref=f61e706]:
+                    - text: Our most common use case. A secure, fast way for users to log into your app or game and for the app to ask for permissions to access their data to personalize their experience.
+                    - link "About Facebook Login" [ref=f61e707]:
+                      - /url: https://www.facebook.com/docs/development/create-an-app/facebook-login-use-case/
+              - button [ref=f61e898] [cursor=pointer]:
+                - generic [ref=f61e906]:
+                  - heading "Connect with customers through WhatsApp" [level=3] [ref=f61e910]
+                  - generic [ref=f61e911]:
+                    - text: Start a WhatsApp conversation, send notifications, create ads that click-to-WhatsApp and provide support. Business portfolio required.
+                    - link "About WhatsApp Business Platform" [ref=f61e912]:
+                      - /url: https://www.facebook.com/docs/development/create-an-app/whatsapp-use-case/
+        - generic [ref=f61e724]:
+          - button "Cancel" [ref=f61e727] [cursor=pointer]
+          - generic [ref=f61e732]:
+            - button "Previous" [ref=f61e733] [cursor=pointer]
+            - button "Next" [disabled] [ref=f61e738]

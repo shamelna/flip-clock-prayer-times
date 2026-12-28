@@ -1,0 +1,14 @@
+- generic [ref=f257e1]:
+  - link [ref=f257e3] [cursor=pointer]:
+    - /url: //www.facebook.com/
+    - img "Facebook" [ref=f257e4]
+  - generic [ref=f257e5]:
+    - heading "Sorry, something went wrong." [level=1] [ref=f257e6]
+    - paragraph [ref=f257e7]: We're working on getting this fixed as soon as we can.
+    - paragraph [ref=f257e8]:
+      - link "Go Back" [ref=f257e9] [cursor=pointer]:
+        - /url: //www.facebook.com/
+    - generic [ref=f257e10]:
+      - text: Meta © 2026 ·
+      - link "Help" [ref=f257e11] [cursor=pointer]:
+        - /url: //www.facebook.com/help/?ref=href060

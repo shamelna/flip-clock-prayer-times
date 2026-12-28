@@ -1,0 +1,121 @@
+- generic [ref=f63e10]:
+  - generic [ref=f63e13]:
+    - generic [ref=f63e14]:
+      - link [ref=f63e16] [cursor=pointer]:
+        - /url: /?no_redirect=true
+        - img "Meta logo" [ref=f63e18]
+      - tablist [ref=f63e27]:
+        - link "My Apps" [ref=f63e28] [cursor=pointer]:
+          - /url: /apps/
+        - link "Required actions" [ref=f63e32] [cursor=pointer]:
+          - /url: /required-actions/
+        - tab "Docs" [ref=f63e36] [cursor=pointer]
+        - tab "Tools" [ref=f63e42] [cursor=pointer]
+        - tab "Support" [ref=f63e48] [cursor=pointer]
+    - generic [ref=f63e54]:
+      - generic [ref=f63e55]:
+        - generic [ref=f63e56]: Search input
+        - textbox "Search input" [ref=f63e72]:
+          - /placeholder: Search...
+      - link [ref=f63e75] [cursor=pointer]:
+        - /url: "#"
+      - link "Facebook" [ref=f63e80] [cursor=pointer]:
+        - /url: "#"
+        - img "Facebook" [ref=f63e85]
+  - generic [ref=f63e366]:
+    - heading "Create an app" [level=1] [ref=f63e368]
+    - generic [ref=f63e370]:
+      - list [ref=f63e382]:
+        - listitem [ref=f63e383]:
+          - button "App details completed status" [ref=f63e516] [cursor=pointer]:
+            - generic [ref=f63e385]: App details
+        - listitem [ref=f63e393]:
+          - button "Use cases pending status" [ref=f63e394] [cursor=pointer]:
+            - generic [ref=f63e395]: Use cases
+        - listitem [ref=f63e403]:
+          - button "Business pending status" [disabled] [ref=f63e404]:
+            - generic [ref=f63e405]: Business
+        - listitem [ref=f63e413]:
+          - button "Requirements pending status" [disabled] [ref=f63e414]:
+            - generic [ref=f63e415]: Requirements
+        - listitem [ref=f63e423]:
+          - button "Overview pending status" [disabled] [ref=f63e424]:
+            - generic [ref=f63e425]: Overview
+      - generic [ref=f63e524]:
+        - generic [ref=f63e527]:
+          - heading "Add use cases" [level=2] [ref=f63e529]
+          - generic [ref=f63e531]:
+            - generic [ref=f63e532]:
+              - heading "Filter by" [level=3] [ref=f63e534]
+              - grid [ref=f63e536]:
+                - row [ref=f63e537]:
+                  - gridcell "Featured (6)" [ref=f63e538] [cursor=pointer]:
+                    - generic [ref=f63e540]:
+                      - radio "Featured (6)" [ref=f63e545]
+                      - generic [ref=f63e548]: Featured (6)
+                - row [ref=f63e551]:
+                  - gridcell "All (20)" [ref=f63e552] [cursor=pointer]:
+                    - generic [ref=f63e554]:
+                      - radio "All (20)" [ref=f63e559]
+                      - generic [ref=f63e560]: All (20)
+                - row [ref=f63e563]:
+                  - gridcell "Ads and monetization (7)" [ref=f63e564] [cursor=pointer]:
+                    - generic [ref=f63e566]:
+                      - radio "Ads and monetization (7)" [ref=f63e571]
+                      - generic [ref=f63e572]: Ads and monetization (7)
+                - row [ref=f63e575]:
+                  - gridcell "Content management (5)" [selected] [ref=f63e576] [cursor=pointer]:
+                    - generic [ref=f63e578]:
+                      - radio "Content management (5)" [checked] [active] [ref=f63e583]
+                      - generic [ref=f63e584]: Content management (5)
+                - row [ref=f63e587]:
+                  - gridcell "Business messaging (3)" [ref=f63e588] [cursor=pointer]:
+                    - generic [ref=f63e590]:
+                      - radio "Business messaging (3)" [ref=f63e595]
+                      - generic [ref=f63e596]: Business messaging (3)
+                - row [ref=f63e599]:
+                  - gridcell "Others (5)" [ref=f63e600] [cursor=pointer]:
+                    - generic [ref=f63e602]:
+                      - radio "Others (5)" [ref=f63e607]
+                      - generic [ref=f63e608]: Others (5)
+            - generic [ref=f63e613]:
+              - button [ref=f63e647] [cursor=pointer]:
+                - generic [ref=f63e655]:
+                  - heading "Access the Threads API" [level=3] [ref=f63e659]
+                  - generic [ref=f63e660]:
+                    - text: Use the Threads API and choose to authenticate users, retrieve user information, post threads, reply to threads, manage reply settings and/or gather insights for a Threads profile you own or manage on behalf of others.
+                    - link "About the Threads API" [ref=f63e661]:
+                      - /url: https://www.facebook.com/docs/development/create-an-app/threads-use-case/
+              - button [ref=f63e730] [cursor=pointer]:
+                - generic [ref=f63e738]:
+                  - heading "Manage messaging & content on Instagram" [level=3] [ref=f63e742]
+                  - generic [ref=f63e743]:
+                    - text: Publish posts, share stories, respond to comments, answer direct messages and more with the Instagram API.
+                    - link "About the Instagram API" [ref=f63e744]:
+                      - /url: https://www.facebook.com/docs/development/create-an-app/instagram-use-case/
+              - button [ref=f63e746] [cursor=pointer]:
+                - generic [ref=f63e754]:
+                  - heading "Access the Live Video API" [level=3] [ref=f63e758]
+                  - generic [ref=f63e759]:
+                    - text: Use the Live Video API for streaming live videos on Facebook.
+                    - link "About the Live Video API" [ref=f63e760]:
+                      - /url: https://www.facebook.com/docs/live-video-api/
+              - button [ref=f63e762] [cursor=pointer]:
+                - generic [ref=f63e770]:
+                  - heading "Embed Facebook, Instagram and Threads content in other websites" [level=3] [ref=f63e774]
+                  - generic [ref=f63e775]:
+                    - text: Use the oEmbed API to embed Facebook, Instagram, and Threads content, such as photos and videos, in other websites.
+                    - link "About the oEmbed use case" [ref=f63e776]:
+                      - /url: https://www.facebook.com/docs/development/create-an-app/oembed-use-case/
+              - button [ref=f63e778] [cursor=pointer]:
+                - generic [ref=f63e786]:
+                  - heading "Manage everything on your Page" [level=3] [ref=f63e790]
+                  - generic [ref=f63e791]:
+                    - text: Publish content and videos, moderate posts and comments from followers on your Page and get insights on engagement.
+                    - link "About the Pages API" [ref=f63e792]:
+                      - /url: https://www.facebook.com/docs/pages-api/
+        - generic [ref=f63e710]:
+          - button "Cancel" [ref=f63e713] [cursor=pointer]
+          - generic [ref=f63e718]:
+            - button "Previous" [ref=f63e719] [cursor=pointer]
+            - button "Next" [disabled] [ref=f63e724]

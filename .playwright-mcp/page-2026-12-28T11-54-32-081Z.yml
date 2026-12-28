@@ -1,0 +1,63 @@
+- generic [ref=f406e2]:
+  - generic:
+    - iframe
+  - generic:
+    - iframe
+  - generic:
+    - iframe
+  - generic:
+    - iframe
+  - generic [ref=f406e3]:
+    - generic [ref=f406e9]:
+      - generic [ref=f406e10]:
+        - link [ref=f406e12] [cursor=pointer]:
+          - /url: /?no_redirect=true
+          - img "Meta logo" [ref=f406e14]
+        - tablist [ref=f406e23]:
+          - link "My Apps" [ref=f406e24] [cursor=pointer]:
+            - /url: /apps/
+          - link "Required actions" [ref=f406e28] [cursor=pointer]:
+            - /url: /required-actions/
+          - tab "Docs" [ref=f406e32] [cursor=pointer]
+          - tab "Tools" [ref=f406e38] [cursor=pointer]
+          - tab "Support" [ref=f406e44] [cursor=pointer]
+      - generic [ref=f406e50]:
+        - generic [ref=f406e51]:
+          - generic [ref=f406e52]: Search input
+          - textbox "Search input" [ref=f406e68]:
+            - /placeholder: Search...
+        - link [ref=f406e71] [cursor=pointer]:
+          - /url: "#"
+        - link "Facebook" [ref=f406e76] [cursor=pointer]:
+          - /url: "#"
+          - img "Facebook" [ref=f406e81]
+    - generic [ref=f406e83]:
+      - generic [ref=f406e84]:
+        - heading "Edit Configuration" [level=1] [ref=f406e86]
+        - link "Cancel" [ref=f406e87] [cursor=pointer]:
+          - /url: /apps/2730059094093970/business-login/configurations/
+      - generic [ref=f406e95]:
+        - list [ref=f406e102]:
+          - listitem [ref=f406e103]:
+            - button "Name incomplete status" [ref=f406e104] [cursor=pointer]:
+              - generic [ref=f406e105]: Name
+          - listitem [ref=f406e113]:
+            - button "Login variation incomplete status" [ref=f406e114] [cursor=pointer]:
+              - generic [ref=f406e115]: Login variation
+          - listitem [ref=f406e123]:
+            - button "Access token incomplete status" [ref=f406e124] [cursor=pointer]:
+              - generic [ref=f406e125]: Access token
+          - listitem [ref=f406e133]:
+            - button "Assets skipped status" [disabled] [ref=f406e134]:
+              - generic [ref=f406e135]: Assets
+          - listitem [ref=f406e142]:
+            - button "Permissions incomplete status" [ref=f406e143] [cursor=pointer]:
+              - generic [ref=f406e144]: Permissions
+        - generic [ref=f406e154]:
+          - generic [ref=f406e157]:
+            - heading "Add a name" [level=3] [ref=f406e158]
+            - generic [ref=f406e159]: You can change this later.
+          - generic [ref=f406e170]:
+            - textbox [ref=f406e173]: Nabaa publisher v4
+            - generic [ref=f406e174]: 18/30
+          - button "Next" [ref=f406e178] [cursor=pointer]

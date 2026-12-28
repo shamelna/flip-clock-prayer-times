@@ -1,0 +1,88 @@
+- generic [ref=f197e2]:
+  - generic:
+    - iframe
+  - generic:
+    - iframe
+  - generic:
+    - iframe
+  - generic:
+    - iframe
+  - generic [ref=f197e3]:
+    - generic [ref=f197e9]:
+      - generic [ref=f197e10]:
+        - link [ref=f197e12] [cursor=pointer]:
+          - /url: /?no_redirect=true
+          - img "Meta logo" [ref=f197e14]
+        - tablist [ref=f197e23]:
+          - link "My Apps" [ref=f197e24] [cursor=pointer]:
+            - /url: /apps/
+          - link "Required actions" [ref=f197e28] [cursor=pointer]:
+            - /url: /required-actions/
+          - tab "Docs" [ref=f197e32] [cursor=pointer]
+          - tab "Tools" [ref=f197e38] [cursor=pointer]
+          - tab "Support" [ref=f197e44] [cursor=pointer]
+      - generic [ref=f197e50]:
+        - generic [ref=f197e51]:
+          - generic [ref=f197e52]: Search input
+          - textbox "Search input" [ref=f197e68]:
+            - /placeholder: Search...
+            - text: Nabaa page publisher
+        - link [ref=f197e71] [cursor=pointer]:
+          - /url: "#"
+        - link "Facebook" [ref=f197e76] [cursor=pointer]:
+          - /url: "#"
+          - img "Facebook" [ref=f197e81]
+    - generic [ref=f197e83]:
+      - generic [ref=f197e84]:
+        - heading "Create a Configuration" [level=1] [ref=f197e86]
+        - link "Cancel" [ref=f197e87] [cursor=pointer]:
+          - /url: /apps/2730059094093970/business-login/configurations/
+      - generic [ref=f197e95]:
+        - list [ref=f197e102]:
+          - listitem [ref=f197e103]:
+            - button "Name completed status" [ref=f197e194] [cursor=pointer]:
+              - generic [ref=f197e105]: Name
+          - listitem [ref=f197e113]:
+            - button "Login variation completed status" [ref=f197e264] [cursor=pointer]:
+              - generic [ref=f197e115]: Login variation
+          - listitem [ref=f197e123]:
+            - button "Products completed status" [ref=f197e319] [cursor=pointer]:
+              - generic [ref=f197e125]: Products
+          - listitem [ref=f197e133]:
+            - button "Access token incomplete status" [ref=f197e393] [cursor=pointer]:
+              - generic [ref=f197e135]: Access token
+          - listitem [ref=f197e143]:
+            - button "Assets skipped status" [disabled] [ref=f197e398]:
+              - generic [ref=f197e145]: Assets
+          - listitem [ref=f197e153]:
+            - button "Permissions pending status" [ref=f197e154] [cursor=pointer]:
+              - generic [ref=f197e155]: Permissions
+        - generic [ref=f197e325]:
+          - generic [ref=f197e329]:
+            - generic [ref=f197e331]:
+              - generic [ref=f197e334]:
+                - generic [ref=f197e335]: Choose access token
+                - generic [ref=f197e338]:
+                  - text: Select the type of token that is required for this configuration. This can't be changed later.
+                  - link "Learn about access tokens." [ref=f197e339] [cursor=pointer]:
+                    - /url: https://developers.facebook.com/docs/facebook-login/facebook-login-for-business/#supported-access-tokens
+              - radiogroup "Choose access token" [ref=f197e343]:
+                - generic [ref=f197e346] [cursor=pointer]:
+                  - radio "User access token" [checked] [active] [ref=f197e351]
+                  - generic [ref=f197e352]:
+                    - generic [ref=f197e353]: User access token
+                    - generic [ref=f197e355]: Your users will be required to log in using a personal Facebook account.
+                - generic [ref=f197e359]:
+                  - generic [ref=f197e363]:
+                    - radio "System-user access token" [disabled]
+                  - generic [ref=f197e364]:
+                    - generic [ref=f197e365]: System-user access token
+                    - generic [ref=f197e367]: Your users will be required to log in using a business portfolio. This is only required if this configuration needs continuous access to business assets (e.g. Facebook Pages, ad accounts or Instagram accounts).
+            - alert [ref=f197e371]:
+              - generic [ref=f197e378]:
+                - text: This option isn't available because your app isn't associated with a business portfolio.
+                - link "How to add apps to a business portfolio." [ref=f197e380] [cursor=pointer]:
+                  - /url: https://www.facebook.com/business/help/2199735813629697
+          - generic [ref=f197e382]:
+            - button "Previous" [ref=f197e383] [cursor=pointer]
+            - button "Next" [ref=f197e388] [cursor=pointer]

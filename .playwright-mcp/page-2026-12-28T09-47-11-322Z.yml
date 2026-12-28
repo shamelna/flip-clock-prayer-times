@@ -1,0 +1,531 @@
+- generic [ref=f8e4]:
+  - generic [ref=f8e9]:
+    - generic [ref=f8e12]:
+      - link [ref=f8e17] [cursor=pointer]:
+        - /url: /
+        - img "Instagram" [ref=f8e22]
+      - generic [ref=f8e24]:
+        - generic [ref=f8e26]:
+          - link [ref=f8e31] [cursor=pointer]:
+            - /url: /
+            - img "Home" [ref=f8e36]
+          - link [ref=f8e41] [cursor=pointer]:
+            - /url: /reels/
+            - img "Reels" [ref=f8e46]
+          - link [ref=f8e55] [cursor=pointer]:
+            - /url: /direct/inbox/
+            - generic [ref=f8e58]:
+              - img "Messages" [ref=f8e60]
+              - generic "Direct messaging - 3 new notifications link" [ref=f8e63]: "3"
+          - link [ref=f8e69] [cursor=pointer]:
+            - /url: /explore/
+            - img "Search" [ref=f8e74]
+          - link [ref=f8e81] [cursor=pointer]:
+            - /url: "#"
+            - img "Notifications" [ref=f8e86]
+          - link [ref=f8e94] [cursor=pointer]:
+            - /url: /ahmed.redwan.10/
+            - link [ref=f8e99]:
+              - img "ahmed.redwan.10's profile picture" [ref=f8e100]
+        - group "Create new" [ref=f8e103]:
+          - link [ref=f8e106] [cursor=pointer]:
+            - /url: "#"
+            - img "Post" [ref=f8e111]
+      - button "More" [ref=f8e118] [cursor=pointer]:
+        - img "Settings" [ref=f8e123]
+    - generic [ref=f8e125]:
+      - main [ref=f8e126]:
+        - generic [ref=f8e127]:
+          - generic [ref=f8e129]:
+            - generic [ref=f8e134]:
+              - list [ref=f8e136]:
+                - listitem [ref=f8e137]
+                - listitem [ref=f8e138]:
+                  - button "Story by ahmad_omar85, not seen" [ref=f8e139] [cursor=pointer]:
+                    - link [ref=f8e144]:
+                      - img "ahmad_omar85's profile picture" [ref=f8e145]
+                    - generic [ref=f8e146]: ahmad_omar85
+                - listitem [ref=f8e149]:
+                  - button "Story by ahmed.lwasiefy.1, not seen" [ref=f8e150] [cursor=pointer]:
+                    - link [ref=f8e155]:
+                      - img "ahmed.lwasiefy.1's profile picture" [ref=f8e156]
+                    - generic [ref=f8e157]: ahmed.lwasiefy.1
+                - listitem [ref=f8e160]:
+                  - button "Story by alsayed_ah, not seen" [ref=f8e161] [cursor=pointer]:
+                    - link [ref=f8e166]:
+                      - img "alsayed_ah's profile picture" [ref=f8e167]
+                    - generic [ref=f8e168]: alsayed_ah
+                - listitem [ref=f8e171]:
+                  - button "Story by asem_ehab, not seen" [ref=f8e172] [cursor=pointer]:
+                    - link [ref=f8e177]:
+                      - img "asem_ehab's profile picture" [ref=f8e178]
+                    - generic [ref=f8e179]: asem_ehab
+                - listitem [ref=f8e182]:
+                  - button "Story by smile2jannah1, not seen" [ref=f8e183] [cursor=pointer]:
+                    - link [ref=f8e188]:
+                      - img "smile2jannah1's profile picture" [ref=f8e189]
+                    - generic [ref=f8e190]: smile2jannah1
+                - listitem [ref=f8e193]:
+                  - button "Story by khaledelserty, not seen" [ref=f8e194] [cursor=pointer]:
+                    - link [ref=f8e199]:
+                      - img "khaledelserty's profile picture" [ref=f8e200]
+                    - generic [ref=f8e201]: khaledelserty
+                - listitem [ref=f8e204]:
+                  - button "Story by iamthenassman, not seen" [ref=f8e205] [cursor=pointer]:
+                    - link [ref=f8e210]:
+                      - img "iamthenassman's profile picture" [ref=f8e211]
+                    - generic [ref=f8e212]: iamthenassman
+                - listitem [ref=f8e215]:
+                  - button "Story by thedeenshowtv, not seen" [ref=f8e216] [cursor=pointer]:
+                    - link [ref=f8e221]:
+                      - img "thedeenshowtv's profile picture" [ref=f8e222]
+                    - generic [ref=f8e223]: thedeenshowtv
+                - listitem [ref=f8e226]:
+                  - button "Story by getup_australia, not seen" [ref=f8e227] [cursor=pointer]:
+                    - link [ref=f8e232]:
+                      - img "getup_australia's profile picture" [ref=f8e233]
+                    - generic [ref=f8e234]: getup_australia
+                - listitem [ref=f8e237]:
+                  - button "Story by salhachimi, not seen" [ref=f8e238] [cursor=pointer]:
+                    - link [ref=f8e243]:
+                      - img "salhachimi's profile picture" [ref=f8e244]
+                    - generic [ref=f8e245]: salhachimi
+                - listitem [ref=f8e248]:
+                  - button "Story by dilly.hussain88, not seen" [ref=f8e249] [cursor=pointer]:
+                    - link [ref=f8e254]:
+                      - img "dilly.hussain88's profile picture" [ref=f8e255]
+                    - generic [ref=f8e256]: dilly.hussain88
+                - listitem [ref=f8e259]:
+                  - button "Story by imamomarsuleiman, not seen" [ref=f8e260] [cursor=pointer]:
+                    - link [ref=f8e265]:
+                      - img "imamomarsuleiman's profile picture" [ref=f8e266]
+                    - generic [ref=f8e267]: imamomarsuleiman
+              - button "Next" [ref=f8e270] [cursor=pointer]
+            - generic [ref=f8e273]:
+              - generic [ref=f8e275]:
+                - article [ref=f8e276]:
+                  - generic [ref=f8e277]:
+                    - generic [ref=f8e279]:
+                      - button [disabled] [ref=f8e284]:
+                        - link [disabled] [ref=f8e286] [cursor=pointer]:
+                          - img "chaserwar's profile picture" [ref=f8e287]
+                      - generic [ref=f8e292]:
+                        - link "chaserwar" [ref=f8e300] [cursor=pointer]:
+                          - /url: /chaserwar/
+                        - generic [ref=f8e304]:
+                          - generic [ref=f8e305]: •
+                          - link [ref=f8e308] [cursor=pointer]:
+                            - /url: /p/DhfE-gbuFiB/
+                            - time [ref=f8e310]: 1h
+                      - button [ref=f8e313] [cursor=pointer]:
+                        - img "More options" [ref=f8e316]
+                    - img "Photo by The Chaser on December 28, 2026. May be an image of standing and text." [ref=f8e329]
+                    - generic [ref=f8e333]:
+                      - generic [ref=f8e334]:
+                        - generic [ref=f8e335]:
+                          - generic [ref=f8e336]:
+                            - button [ref=f8e339] [cursor=pointer]:
+                              - img "Like" [ref=f8e342]
+                            - button "815" [ref=f8e344] [cursor=pointer]
+                          - generic [ref=f8e345]:
+                            - button [ref=f8e347] [cursor=pointer]:
+                              - img "Comment" [ref=f8e349]
+                            - button "15" [ref=f8e351] [cursor=pointer]
+                          - button "Share post by chaserwar" [ref=f8e353] [cursor=pointer]:
+                            - img "Share" [ref=f8e354]
+                        - button [ref=f8e359] [cursor=pointer]:
+                          - button [ref=f8e360]:
+                            - img "Save" [ref=f8e362]
+                      - generic [ref=f8e364]:
+                        - link "chaserwar" [ref=f8e369] [cursor=pointer]:
+                          - /url: /chaserwar/
+                        - generic [ref=f8e373]: “The threat of reporting on the files has been pre-emptively eliminated.”
+                - article [ref=f8e375]:
+                  - generic [ref=f8e376]:
+                    - generic [ref=f8e378]:
+                      - generic [ref=f8e380]:
+                        - link [ref=f8e381]:
+                          - img "thedeencenter's profile picture" [ref=f8e382]
+                        - link [ref=f8e385]:
+                          - img "thedeenshowtv's profile picture" [ref=f8e386]
+                      - generic [ref=f8e391]:
+                        - generic [ref=f8e394]:
+                          - generic [ref=f8e395]:
+                            - link "thedeenshowtv" [ref=f8e399] [cursor=pointer]:
+                              - /url: /thedeenshowtv/
+                            - img "Verified" [ref=f8e404]
+                          - text: and
+                          - link "thedeencenter" [ref=f8e410] [cursor=pointer]:
+                            - /url: /thedeencenter/
+                        - generic [ref=f8e414]:
+                          - generic [ref=f8e415]: •
+                          - link [ref=f8e418] [cursor=pointer]:
+                            - /url: /p/DhT_vMRvzsV/
+                            - time [ref=f8e420]: 4d
+                      - button [ref=f8e423] [cursor=pointer]:
+                        - img "More options" [ref=f8e426]
+                    - generic [ref=f8e437] [cursor=pointer]:
+                      - button [ref=f8e438]:
+                        - img "Photo shared by Eddie Deen on December 23, 2026 tagging @bassem, and @thedeencenter. May be an image of office and text." [ref=f8e440]
+                      - button [ref=f8e443]:
+                        - img "Tags" [ref=f8e445]
+                      - generic:
+                        - link "bassem":
+                          - /url: /bassem/
+                      - generic:
+                        - link "thedeencenter":
+                          - /url: /thedeencenter/
+                    - generic [ref=f8e449]:
+                      - generic [ref=f8e450]:
+                        - generic [ref=f8e451]:
+                          - generic [ref=f8e452]:
+                            - button [ref=f8e455] [cursor=pointer]:
+                              - img "Like" [ref=f8e458]
+                            - button "901" [ref=f8e460] [cursor=pointer]
+                          - generic [ref=f8e461]:
+                            - button [ref=f8e463] [cursor=pointer]:
+                              - img "Comment" [ref=f8e465]
+                            - button "17" [ref=f8e467] [cursor=pointer]
+                          - generic [ref=f8e468]:
+                            - button "Share post by thedeenshowtv" [ref=f8e469] [cursor=pointer]:
+                              - img "Share" [ref=f8e470]
+                            - button "13" [ref=f8e473] [cursor=pointer]
+                        - button [ref=f8e476] [cursor=pointer]:
+                          - button [ref=f8e477]:
+                            - img "Save" [ref=f8e479]
+                      - generic [ref=f8e481]:
+                        - link "thedeenshowtv Verified" [ref=f8e486] [cursor=pointer]:
+                          - /url: /thedeenshowtv/
+                          - generic [ref=f8e488]:
+                            - generic [ref=f8e489]: thedeenshowtv
+                            - img "Verified" [ref=f8e491]
+                        - generic [ref=f8e495]:
+                          - text: Great time with Bassem Youssef at The Deen Center
+                          - link "@thedeencenter" [ref=f8e496] [cursor=pointer]:
+                            - /url: /thedeencenter/
+                          - text: with
+                          - link "@thedeenshowtv" [ref=f8e497] [cursor=pointer]:
+                            - /url: /thedeenshowtv/
+                - article [ref=f8e498]:
+                  - generic [ref=f8e499]:
+                    - generic [ref=f8e501]:
+                      - button [disabled] [ref=f8e506]:
+                        - link [disabled] [ref=f8e508] [cursor=pointer]:
+                          - img "claudeai's profile picture" [ref=f8e509]
+                      - generic [ref=f8e513]:
+                        - generic [ref=f8e516]:
+                          - link "claudeai" [ref=f8e522] [cursor=pointer]:
+                            - /url: /claudeai/?enable_persistent_cta=true&entry_point=feed&e=ec87e74d-678d-4eb3-b8ce-7ba84a8a3b95&a_mpk=4043496715326592591_57458869031&c[0]=AI%40AQIB-4E9R4SWPD8eAD74R4-81qHhr6H2-eaqyZLagZcKDZG2bmtbW9wkf_jGUQ5ets_IUtXZgqyLEbaHVg630uSF&__tn__=[%7B%22type%22%3A10%7D%2C%7B%22type%22%3A230%7D%2C%7B%22type%22%3A301%7D]&a_tt=AI%40AQIB-4E9R4SWPD8eAD74R4-81qHhr6H2-eaqyZLagZcKDZG2bmtbW9wkf_jGUQ5ets_IUtXZgqyLEbaHVg630uSF
+                          - img "Verified" [ref=f8e527]
+                        - generic [ref=f8e529]: Ad
+                      - button [ref=f8e536] [cursor=pointer]:
+                        - img "More options" [ref=f8e539]
+                    - generic [ref=f8e544]:
+                      - link [ref=f8e551] [cursor=pointer]:
+                        - /url: https://www.facebook.com/ads/ig_redirect/?d=Ad8M6tYaZvH_w6mbmwnkyyuMh3rpdZew7wEO9nn48my_vRTBnrq6LkC8oV4iu-8z-CEwH2PX7AAPkifowYvvpCCjL6pVGPSoJxYQieU0Tn49F3ApSaZR1mdnWyY2yMq6o4eHpLIiiGjuIPlsNeMaZ7te8lPZVjSVY7iUrZYAZIhUFAV0HLiUXOlT8Pg8c1rGkkyFEGZS9MTnsm5W59CeAEzcCevEPcNcFlRJMpCY8qM_NO8ddpcrj50ZL-z36NPhzmoD6TRNxNs0xPQaW6yV3sN5HGCsXC1fneORAXFcZjrEpaYsm7Hi6w4QEkfE13MdhOe_PQTDmGWx00sCKpxF1W_XAixswP0r6SxFYph7KeM1MGQ6AuoqxF0m4PLg_7R_lAt4Ifm_fi0LmmJS9_vMOQGYJ8GzKPsf9bfXHQwjrYLg9CetAm-kjXf1ta8-NcdAEU5aMLJPJRF9DR_ljFSvdX2HSaaTrAaAx7wRjRRl_s_1dvYtzGqOHdPXNV_m4L9jLLXdzrMdXLu_BD-C1FCpM3ujgVzgTgT-aylXB3OH3eHUsfCaJQbMBOrfGfHxNYM0o7w4MaknfoyOWCbFN9MKxw9h6jkEuecgtmRUKE24hTx3aCcxOjZs_H0bF_jmfuLhl11AOY54SIrG0aConaJDcc-IfICeUs2Evam7W9agaa1X3fv8RBqK7cURu-nm0nc_ZONtnWrFelLM_JyJ6qR9LIjn_AAaBbQEdsZVGL51-Iu0JVzk03cXvVLXdPB6TrRcW17muyzmNFHI6Jj7a6xQSsup8v6xkdyNMpw_8yXC-X_F6kX-HahEPfmdJux-JuzYJZgnaSWySkCCkNgnx8ZF-xJq&a=1&hash=Ad-5QUPiwHSby4dLe94&c[0]=AI%40AQIB-4E9R4SWPD8eAD74R4-81qHhr6H2-eaqyZLagZcKDZG2bmtbW9wkf_jGUQ5ets_IUtXZgqyLEbaHVg630uSF&__tn__=E-R
+                        - img "Photo by Claude by Anthropic on December 02, 2026." [ref=f8e554]
+                      - link "Sign up Right chevron" [ref=f8e559] [cursor=pointer]:
+                        - /url: https://www.facebook.com/ads/ig_redirect/?d=Ad8M6tYaZvH_w6mbmwnkyyuMh3rpdZew7wEO9nn48my_vRTBnrq6LkC8oV4iu-8z-CEwH2PX7AAPkifowYvvpCCjL6pVGPSoJxYQieU0Tn49F3ApSaZR1mdnWyY2yMq6o4eHpLIiiGjuIPlsNeMaZ7te8lPZVjSVY7iUrZYAZIhUFAV0HLiUXOlT8Pg8c1rGkkyFEGZS9MTnsm5W59CeAEzcCevEPcNcFlRJMpCY8qM_NO8ddpcrj50ZL-z36NPhzmoD6TRNxNs0xPQaW6yV3sN5HGCsXC1fneORAXFcZjrEpaYsm7Hi6w4QEkfE13MdhOe_PQTDmGWx00sCKpxF1W_XAixswP0r6SxFYph7KeM1MGQ6AuoqxF0m4PLg_7R_lAt4Ifm_fi0LmmJS9_vMOQGYJ8GzKPsf9bfXHQwjrYLg9CetAm-kjXf1ta8-NcdAEU5aMLJPJRF9DR_ljFSvdX2HSaaTrAaAx7wRjRRl_s_1dvYtzGqOHdPXNV_m4L9jLLXdzrMdXLu_BD-C1FCpM3ujgVzgTgT-aylXB3OH3eHUsfCaJQbMBOrfGfHxNYM0o7w4MaknfoyOWCbFN9MKxw9h6jkEuecgtmRUKE24hTx3aCcxOjZs_H0bF_jmfuLhl11AOY54SIrG0aConaJDcc-IfICeUs2Evam7W9agaa1X3fv8RBqK7cURu-nm0nc_ZONtnWrFelLM_JyJ6qR9LIjn_AAaBbQEdsZVGL51-Iu0JVzk03cXvVLXdPB6TrRcW17muyzmNFHI6Jj7a6xQSsup8v6xkdyNMpw_8yXC-X_F6kX-HahEPfmdJux-JuzYJZgnaSWySkCCkNgnx8ZF-xJq&a=1&hash=Ad-5QUPiwHSby4dLe94&c[0]=AI%40AQIB-4E9R4SWPD8eAD74R4-81qHhr6H2-eaqyZLagZcKDZG2bmtbW9wkf_jGUQ5ets_IUtXZgqyLEbaHVg630uSF&__tn__=*J-R
+                        - generic [ref=f8e561]:
+                          - generic [ref=f8e562]: Sign up
+                          - img "Right chevron" [ref=f8e565]
+                    - generic [ref=f8e569]:
+                      - generic [ref=f8e570]:
+                        - generic [ref=f8e571]:
+                          - generic [ref=f8e572]:
+                            - button [ref=f8e575] [cursor=pointer]:
+                              - img "Like" [ref=f8e578]
+                            - button "19" [ref=f8e580] [cursor=pointer]
+                          - generic [ref=f8e581]:
+                            - button [ref=f8e583] [cursor=pointer]:
+                              - img "Comment" [ref=f8e585]
+                            - button "1" [ref=f8e587] [cursor=pointer]
+                          - button "Share post by claudeai" [ref=f8e589] [cursor=pointer]:
+                            - img "Share" [ref=f8e590]
+                        - button [ref=f8e595] [cursor=pointer]:
+                          - button [ref=f8e596]:
+                            - img "Save" [ref=f8e598]
+                      - generic [ref=f8e600]:
+                        - link "claudeai Verified" [ref=f8e605] [cursor=pointer]:
+                          - /url: /claudeai/?enable_persistent_cta=true&entry_point=feed&e=026bbcf6-a453-4f2e-9df9-3f7c9062b5ef&a_mpk=4043496715326592591_57458869031&c[0]=AI%40AQIB-4E9R4SWPD8eAD74R4-81qHhr6H2-eaqyZLagZcKDZG2bmtbW9wkf_jGUQ5ets_IUtXZgqyLEbaHVg630uSF&__tn__=[%7B%22type%22%3A301%7D]&a_tt=AI%40AQIB-4E9R4SWPD8eAD74R4-81qHhr6H2-eaqyZLagZcKDZG2bmtbW9wkf_jGUQ5ets_IUtXZgqyLEbaHVg630uSF
+                          - generic [ref=f8e607]:
+                            - generic [ref=f8e608]: claudeai
+                            - img "Verified" [ref=f8e610]
+                        - generic [ref=f8e612]: Claude helps draft, check, and finish reports, replies, and plans, while your team decides what goes out.
+                - article [ref=f8e614]:
+                  - generic [ref=f8e615]:
+                    - generic [ref=f8e617]:
+                      - button [ref=f8e622] [cursor=pointer]:
+                        - link [ref=f8e624]:
+                          - img "halal_bites_australia's profile picture" [ref=f8e625]
+                      - generic [ref=f8e630]:
+                        - link "halal_bites_australia" [ref=f8e638] [cursor=pointer]:
+                          - /url: /halal_bites_australia/
+                        - generic [ref=f8e642]:
+                          - generic [ref=f8e643]: •
+                          - link [ref=f8e646] [cursor=pointer]:
+                            - /url: /p/DhDHKgeRp8V/
+                            - time [ref=f8e648]: 1w
+                      - button [ref=f8e651] [cursor=pointer]:
+                        - img "More options" [ref=f8e654]
+                    - img "Photo by Halal_Bites_Australia | content creator | UGC on December 17, 2026. May be an image of drink and text." [ref=f8e667]
+                    - generic [ref=f8e671]:
+                      - generic [ref=f8e672]:
+                        - generic [ref=f8e673]:
+                          - generic [ref=f8e674]:
+                            - button [ref=f8e677] [cursor=pointer]:
+                              - img "Like" [ref=f8e680]
+                            - button "237" [ref=f8e682] [cursor=pointer]
+                          - generic [ref=f8e683]:
+                            - button [ref=f8e685] [cursor=pointer]:
+                              - img "Comment" [ref=f8e687]
+                            - button "18" [ref=f8e689] [cursor=pointer]
+                          - generic [ref=f8e690]:
+                            - button "Share post by halal_bites_australia" [ref=f8e691] [cursor=pointer]:
+                              - img "Share" [ref=f8e692]
+                            - button "232" [ref=f8e695] [cursor=pointer]
+                        - button [ref=f8e698] [cursor=pointer]:
+                          - button [ref=f8e699]:
+                            - img "Save" [ref=f8e701]
+                      - generic [ref=f8e703]:
+                        - link "halal_bites_australia" [ref=f8e708] [cursor=pointer]:
+                          - /url: /halal_bites_australia/
+                        - generic [ref=f8e712]:
+                          - generic [ref=f8e713]: ✅️Ice Break
+                          - generic [ref=f8e714]:
+                            - text: ...
+                            - button "more" [ref=f8e715] [cursor=pointer]
+              - progressbar [ref=f8e718]:
+                - img "Loading..." [ref=f8e719]
+          - generic [ref=f8e733]:
+            - generic [ref=f8e739]:
+              - button [disabled] [ref=f8e742]:
+                - link [disabled] [ref=f8e744] [cursor=pointer]:
+                  - /url: /ahmed.redwan.10/
+                  - img "ahmed.redwan.10's profile picture" [ref=f8e745]
+              - generic [ref=f8e748]:
+                - link "ahmed.redwan.10" [ref=f8e750] [cursor=pointer]:
+                  - /url: /ahmed.redwan.10/
+                - generic [ref=f8e751]: Ahmed Redwan
+              - button "Switch" [ref=f8e757] [cursor=pointer]
+            - generic [ref=f8e760]:
+              - generic [ref=f8e761]:
+                - generic [ref=f8e762]: Suggested for you
+                - link "See all" [ref=f8e764] [cursor=pointer]:
+                  - /url: /explore/people/
+              - generic [ref=f8e769]:
+                - generic [ref=f8e773]:
+                  - link [ref=f8e780] [cursor=pointer]:
+                    - /url: /tomwhite850/
+                    - img "tomwhite850's profile picture" [ref=f8e781]
+                  - generic [ref=f8e784]:
+                    - link "Essam Abdelkader" [ref=f8e789] [cursor=pointer]:
+                      - /url: /tomwhite850/
+                    - generic [ref=f8e795]:
+                      - button [ref=f8e797] [cursor=pointer]:
+                        - link [ref=f8e798]
+                      - generic [ref=f8e799]: Followed by abdofawzy83
+                  - button "Follow" [ref=f8e802] [cursor=pointer]
+                - generic [ref=f8e808]:
+                  - link [ref=f8e815] [cursor=pointer]:
+                    - /url: /nafesaradwan/
+                    - img "nafesaradwan's profile picture" [ref=f8e816]
+                  - generic [ref=f8e819]:
+                    - link "Nafesa Radwan" [ref=f8e824] [cursor=pointer]:
+                      - /url: /nafesaradwan/
+                    - generic [ref=f8e830]:
+                      - generic [ref=f8e831]:
+                        - button [ref=f8e832] [cursor=pointer]:
+                          - link [ref=f8e833]
+                        - button [ref=f8e834] [cursor=pointer]:
+                          - link [ref=f8e835]
+                      - generic [ref=f8e836]: Followed by ossama.elhoseny + 4 more
+                  - button "Follow" [ref=f8e839] [cursor=pointer]
+                - generic [ref=f8e845]:
+                  - link [ref=f8e852] [cursor=pointer]:
+                    - /url: /radwan8706/
+                    - img "radwan8706's profile picture" [ref=f8e853]
+                  - generic [ref=f8e856]:
+                    - link "Ahmed Radwan" [ref=f8e861] [cursor=pointer]:
+                      - /url: /radwan8706/
+                    - generic [ref=f8e867]:
+                      - generic [ref=f8e868]:
+                        - button [ref=f8e869] [cursor=pointer]:
+                          - link [ref=f8e870]
+                        - button [ref=f8e871] [cursor=pointer]:
+                          - link [ref=f8e872]
+                      - generic [ref=f8e873]: Followed by ossama.elhoseny + 4 more
+                  - button "Follow" [ref=f8e876] [cursor=pointer]
+                - generic [ref=f8e882]:
+                  - link [ref=f8e889] [cursor=pointer]:
+                    - /url: /sherifmansour74/
+                    - img "sherifmansour74's profile picture" [ref=f8e890]
+                  - generic [ref=f8e893]:
+                    - link "Sherif Mansour" [ref=f8e898] [cursor=pointer]:
+                      - /url: /sherifmansour74/
+                    - generic [ref=f8e904]:
+                      - generic [ref=f8e905]:
+                        - button [ref=f8e906] [cursor=pointer]:
+                          - link [ref=f8e907]
+                        - button [ref=f8e908] [cursor=pointer]:
+                          - link [ref=f8e909]
+                      - generic [ref=f8e910]: Followed by ahmadelhag + 1 more
+                  - button "Follow" [ref=f8e913] [cursor=pointer]
+                - generic [ref=f8e919]:
+                  - link [ref=f8e926] [cursor=pointer]:
+                    - /url: /mohamed.radwan990/
+                    - img "mohamed.radwan990's profile picture" [ref=f8e927]
+                  - generic [ref=f8e930]:
+                    - link "Mohamed Radwan" [ref=f8e935] [cursor=pointer]:
+                      - /url: /mohamed.radwan990/
+                    - generic [ref=f8e941]:
+                      - generic [ref=f8e942]:
+                        - button [ref=f8e943] [cursor=pointer]:
+                          - link [ref=f8e944]
+                        - button [ref=f8e945] [cursor=pointer]:
+                          - link [ref=f8e946]
+                      - generic [ref=f8e947]: Followed by ossama.elhoseny + 5 more
+                  - button "Follow" [ref=f8e950] [cursor=pointer]
+            - generic [ref=f8e954]:
+              - navigation [ref=f8e955]:
+                - list [ref=f8e956]:
+                  - listitem [ref=f8e957]:
+                    - link "About" [ref=f8e958] [cursor=pointer]:
+                      - /url: https://about.instagram.com/
+                    - text: ·
+                  - listitem [ref=f8e960]:
+                    - link "Help" [ref=f8e961] [cursor=pointer]:
+                      - /url: https://help.instagram.com/
+                    - text: ·
+                  - listitem [ref=f8e963]:
+                    - link "Press" [ref=f8e964] [cursor=pointer]:
+                      - /url: https://about.instagram.com/blog/
+                    - text: ·
+                  - listitem [ref=f8e966]:
+                    - link "API" [ref=f8e967] [cursor=pointer]:
+                      - /url: https://developers.facebook.com/docs/instagram
+                    - text: ·
+                  - listitem [ref=f8e969]:
+                    - link "Jobs" [ref=f8e970] [cursor=pointer]:
+                      - /url: https://about.instagram.com/about-us/careers
+                    - text: ·
+                  - listitem [ref=f8e972]:
+                    - link "Privacy" [ref=f8e973] [cursor=pointer]:
+                      - /url: /legal/privacy/
+                    - text: ·
+                  - listitem [ref=f8e975]:
+                    - link "Terms" [ref=f8e976] [cursor=pointer]:
+                      - /url: /legal/terms/
+                    - text: ·
+                  - listitem [ref=f8e978]:
+                    - link "Locations" [ref=f8e979] [cursor=pointer]:
+                      - /url: /explore/locations/
+                    - text: ·
+                  - listitem [ref=f8e981]:
+                    - link "Language" [ref=f8e982] [cursor=pointer]:
+                      - /url: /language/preferences/
+              - generic [ref=f8e984]: © 2026 Instagram from Meta
+      - contentinfo [ref=f8e986]:
+        - generic [ref=f8e987]:
+          - generic [ref=f8e989]:
+            - link "Meta" [ref=f8e991] [cursor=pointer]:
+              - /url: https://about.meta.com/
+            - link "About" [ref=f8e994] [cursor=pointer]:
+              - /url: https://about.instagram.com/
+            - link "Blog" [ref=f8e997] [cursor=pointer]:
+              - /url: https://about.instagram.com/blog/
+            - link "Jobs" [ref=f8e1000] [cursor=pointer]:
+              - /url: https://about.instagram.com/about-us/careers
+            - link "Help" [ref=f8e1003] [cursor=pointer]:
+              - /url: https://help.instagram.com/
+            - link "API" [ref=f8e1006] [cursor=pointer]:
+              - /url: https://developers.facebook.com/docs/instagram
+            - link "Privacy" [ref=f8e1009] [cursor=pointer]:
+              - /url: /legal/privacy/
+            - link "Terms" [ref=f8e1012] [cursor=pointer]:
+              - /url: /legal/terms/
+            - link "Locations" [ref=f8e1015] [cursor=pointer]:
+              - /url: /explore/locations/
+            - link "Popular" [ref=f8e1018] [cursor=pointer]:
+              - /url: /popular/
+            - link "Instagram Lite" [ref=f8e1021] [cursor=pointer]:
+              - /url: /web/lite/
+            - link "Meta AI" [ref=f8e1024] [cursor=pointer]:
+              - /url: https://www.meta.ai/?utm_source=foa_web_footer
+            - link "Muse" [ref=f8e1027] [cursor=pointer]:
+              - /url: https://muse.ai/
+            - link "Threads" [ref=f8e1030] [cursor=pointer]:
+              - /url: https://www.threads.com/
+            - link "Contact Uploading & Non-Users" [ref=f8e1033] [cursor=pointer]:
+              - /url: https://www.facebook.com/help/instagram/261704639352628
+          - generic [ref=f8e1035]:
+            - generic [ref=f8e1036] [cursor=pointer]:
+              - generic [ref=f8e1037]:
+                - generic [ref=f8e1038]: English
+                - img "Down chevron icon" [ref=f8e1041]
+              - combobox "Switch Display Language" [ref=f8e1043]:
+                - option "Afrikaans"
+                - option "العربية"
+                - option "Čeština"
+                - option "Dansk"
+                - option "Deutsch"
+                - option "Ελληνικά"
+                - option "English" [selected]
+                - option "English (UK)"
+                - option "Español (España)"
+                - option "Español"
+                - option "فارسی"
+                - option "Suomi"
+                - option "Français"
+                - option "עברית"
+                - option "Bahasa Indonesia"
+                - option "Italiano"
+                - option "日本語"
+                - option "한국어"
+                - option "Bahasa Melayu"
+                - option "Norsk"
+                - option "Nederlands"
+                - option "Polski"
+                - option "Português (Brasil)"
+                - option "Português (Portugal)"
+                - option "Русский"
+                - option "Svenska"
+                - option "ภาษาไทย"
+                - option "Filipino"
+                - option "Türkçe"
+                - option "中文(简体)"
+                - option "中文(台灣)"
+                - option "বাংলা"
+                - option "ગુજરાતી"
+                - option "हिन्दी"
+                - option "Hrvatski"
+                - option "Magyar"
+                - option "ಕನ್ನಡ"
+                - option "മലയാളം"
+                - option "मराठी"
+                - option "नेपाली"
+                - option "ਪੰਜਾਬੀ"
+                - option "සිංහල"
+                - option "Slovenčina"
+                - option "தமிழ்"
+                - option "తెలుగు"
+                - option "اردو"
+                - option "Tiếng Việt"
+                - option "中文(香港)"
+                - option "Български"
+                - option "Français (Canada)"
+                - option "Română"
+                - option "Српски"
+                - option "Українська"
+            - generic [ref=f8e1044]: © 2026 Instagram from Meta
+  - generic [ref=f8e1047]:
+    - button "Messages - 3 new notifications" [ref=f8e1048] [cursor=pointer]:
+      - generic [ref=f8e1049]:
+        - generic [ref=f8e1051]:
+          - img "Messages" [ref=f8e1052]
+          - generic "Direct messaging - 3 new notifications link" [ref=f8e1055]: "3"
+        - generic [ref=f8e1058]: Messages
+    - generic [ref=f8e1060]:
+      - button "Mahmoud Abohashem" [ref=f8e1062] [cursor=pointer]
+      - button "Shamel Radwan" [ref=f8e1066] [cursor=pointer]
+      - button "Mariam Hossam" [ref=f8e1070] [cursor=pointer]

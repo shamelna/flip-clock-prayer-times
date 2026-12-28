@@ -1,0 +1,100 @@
+- generic [ref=f153e2]:
+  - banner "Facebook" [ref=f153e6]:
+    - generic [ref=f153e8]:
+      - heading [level=1] [ref=f153e11]:
+        - link "Go to Facebook home" [ref=f153e12] [cursor=pointer]:
+          - /url: https://www.facebook.com/?ref=logo
+      - navigation "Facebook" [ref=f153e14]:
+        - generic [ref=f153e15]:
+          - link "Ahmed" [ref=f153e18] [cursor=pointer]:
+            - /url: https://www.facebook.com/ahmed.redwan.10
+          - link "Home" [ref=f153e23] [cursor=pointer]:
+            - /url: https://www.facebook.com/?ref=tn_tnmn
+        - button "Account settings" [ref=f153e28] [cursor=pointer]
+  - generic [ref=f153e30]:
+    - main [ref=f153e31]:
+      - generic [ref=f153e33]:
+        - generic [ref=f153e35]:
+          - heading "Switching accounts" [level=2] [ref=f153e36]
+          - heading [level=2] [aria-hidden] [ref=f153e38]: Switching accounts
+        - generic [ref=f153e39]:
+          - generic [ref=f153e40]: Ahmed Redwan
+          - paragraph [ref=f153e46]: You need to switch to Ahmed Redwan to continue.
+        - button "Continue" [ref=f153e51] [cursor=pointer]
+    - generic [ref=f153e54]:
+      - contentinfo "Facebook site links" [ref=f153e56]:
+        - list [ref=f153e57]:
+          - listitem [ref=f153e58]:
+            - link "About" [ref=f153e59] [cursor=pointer]:
+              - /url: https://about.meta.com/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgVicmlkETFMZWd1c2pXVUx3c0tmUEZZc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAEfiuyB5fhGSSZoFPfdWv9USn4Qm_IzEUb2pfT3x8YekccVwCk-lIP5F6NoLpc_aem_frSkXFYCjgGXgvecd-_4aA
+          - listitem [ref=f153e60]:
+            - link "Create ad" [ref=f153e61] [cursor=pointer]:
+              - /url: /ad_campaign/landing.php?placement=pf&campaign_id=466780656697650&nav_source=unknown&extra_1=auto
+          - listitem [ref=f153e62]:
+            - link "Create Page" [ref=f153e63] [cursor=pointer]:
+              - /url: /pages/create/?ref_type=site_footer
+          - listitem [ref=f153e64]:
+            - link "Developers" [ref=f153e65] [cursor=pointer]:
+              - /url: https://developers.facebook.com/?ref=pf
+          - listitem [ref=f153e66]:
+            - link "Careers" [ref=f153e67] [cursor=pointer]:
+              - /url: /careers/?ref=pf
+          - listitem [ref=f153e68]:
+            - link "Privacy Policy" [ref=f153e69] [cursor=pointer]:
+              - /url: /privacy/policy/?entry_point=facebook_page_footer
+          - listitem [ref=f153e70]:
+            - link "Cookies" [ref=f153e71] [cursor=pointer]:
+              - /url: /policies/cookies/
+          - listitem [ref=f153e72]:
+            - link "Ad choices" [ref=f153e73] [cursor=pointer]:
+              - /url: https://www.facebook.com/help/568137493302217
+          - listitem [ref=f153e75]:
+            - link "Terms" [ref=f153e76] [cursor=pointer]:
+              - /url: /policies?ref=pf
+          - listitem [ref=f153e77]:
+            - link "Help" [ref=f153e78] [cursor=pointer]:
+              - /url: /help/?ref=pf
+          - listitem:
+            - link "Settings" [ref=f153e79] [cursor=pointer]:
+              - /url: /settings
+          - listitem:
+            - link "Activity log" [ref=f153e80] [cursor=pointer]:
+              - /url: https://www.facebook.com/ahmed.redwan.10/allactivity?privacy_source=activity_log_top_menu
+      - generic [ref=f153e82]:
+        - text: Meta © 2026
+        - list [ref=f153e84]:
+          - listitem [ref=f153e85]: English (US)
+          - listitem [ref=f153e86]:
+            - link "العربية" [ref=f153e87] [cursor=pointer]:
+              - /url: https://ar-ar.facebook.com/forced_account_switch?next=https%3A%2F%2Fwww.facebook.com%2Fdialog%2Foauth%3Fencrypted_query_string%3DAeIx7ZE4s87oVpTO7d0RwTGQYNIO-wZDyqN-pR_s3s0JHD1PIbOse5HpjVc5gFybON_W3lxppYgiTJsIv5_SYZYbFI5k0oAPcVGzm244xW9Ods0Rxa-5BnzYbqbWPMxFDvABd2U99vv5F9LUOXzTppTX6Z13Os8WeIwOzHM_iAbbmJKA9NOAOtG3Ez-gLrpdHcupKI6EHkhPqJH4Db2iehR4lY2S-Hb9EaXIWjdavB21z1akxl7N0HgLKut7_AuZhn5KyhsGG-EQry2XLIz-T-W7W5gyX6m-JFbiOAcOxMDPTv7pEb_eN3ilWVr8PZoRoYmmMuWkLAlqxa6f14y-iiGEGQbbX92sale65oKVxPTzsuBXQCvJiKaIJuwlOyjcVljY9Vw20gkEPrEyZnJmGg
+          - listitem [ref=f153e88]:
+            - link "中文(简体)" [ref=f153e89] [cursor=pointer]:
+              - /url: https://zh-cn.facebook.com/forced_account_switch?next=https%3A%2F%2Fwww.facebook.com%2Fdialog%2Foauth%3Fencrypted_query_string%3DAeIx7ZE4s87oVpTO7d0RwTGQYNIO-wZDyqN-pR_s3s0JHD1PIbOse5HpjVc5gFybON_W3lxppYgiTJsIv5_SYZYbFI5k0oAPcVGzm244xW9Ods0Rxa-5BnzYbqbWPMxFDvABd2U99vv5F9LUOXzTppTX6Z13Os8WeIwOzHM_iAbbmJKA9NOAOtG3Ez-gLrpdHcupKI6EHkhPqJH4Db2iehR4lY2S-Hb9EaXIWjdavB21z1akxl7N0HgLKut7_AuZhn5KyhsGG-EQry2XLIz-T-W7W5gyX6m-JFbiOAcOxMDPTv7pEb_eN3ilWVr8PZoRoYmmMuWkLAlqxa6f14y-iiGEGQbbX92sale65oKVxPTzsuBXQCvJiKaIJuwlOyjcVljY9Vw20gkEPrEyZnJmGg
+          - listitem [ref=f153e90]:
+            - link "한국어" [ref=f153e91] [cursor=pointer]:
+              - /url: https://ko-kr.facebook.com/forced_account_switch?next=https%3A%2F%2Fwww.facebook.com%2Fdialog%2Foauth%3Fencrypted_query_string%3DAeIx7ZE4s87oVpTO7d0RwTGQYNIO-wZDyqN-pR_s3s0JHD1PIbOse5HpjVc5gFybON_W3lxppYgiTJsIv5_SYZYbFI5k0oAPcVGzm244xW9Ods0Rxa-5BnzYbqbWPMxFDvABd2U99vv5F9LUOXzTppTX6Z13Os8WeIwOzHM_iAbbmJKA9NOAOtG3Ez-gLrpdHcupKI6EHkhPqJH4Db2iehR4lY2S-Hb9EaXIWjdavB21z1akxl7N0HgLKut7_AuZhn5KyhsGG-EQry2XLIz-T-W7W5gyX6m-JFbiOAcOxMDPTv7pEb_eN3ilWVr8PZoRoYmmMuWkLAlqxa6f14y-iiGEGQbbX92sale65oKVxPTzsuBXQCvJiKaIJuwlOyjcVljY9Vw20gkEPrEyZnJmGg
+          - listitem [ref=f153e92]:
+            - link "日本語" [ref=f153e93] [cursor=pointer]:
+              - /url: https://ja-jp.facebook.com/forced_account_switch?next=https%3A%2F%2Fwww.facebook.com%2Fdialog%2Foauth%3Fencrypted_query_string%3DAeIx7ZE4s87oVpTO7d0RwTGQYNIO-wZDyqN-pR_s3s0JHD1PIbOse5HpjVc5gFybON_W3lxppYgiTJsIv5_SYZYbFI5k0oAPcVGzm244xW9Ods0Rxa-5BnzYbqbWPMxFDvABd2U99vv5F9LUOXzTppTX6Z13Os8WeIwOzHM_iAbbmJKA9NOAOtG3Ez-gLrpdHcupKI6EHkhPqJH4Db2iehR4lY2S-Hb9EaXIWjdavB21z1akxl7N0HgLKut7_AuZhn5KyhsGG-EQry2XLIz-T-W7W5gyX6m-JFbiOAcOxMDPTv7pEb_eN3ilWVr8PZoRoYmmMuWkLAlqxa6f14y-iiGEGQbbX92sale65oKVxPTzsuBXQCvJiKaIJuwlOyjcVljY9Vw20gkEPrEyZnJmGg
+          - listitem [ref=f153e94]:
+            - link "Français (France)" [ref=f153e95] [cursor=pointer]:
+              - /url: https://fr-fr.facebook.com/forced_account_switch?next=https%3A%2F%2Fwww.facebook.com%2Fdialog%2Foauth%3Fencrypted_query_string%3DAeIx7ZE4s87oVpTO7d0RwTGQYNIO-wZDyqN-pR_s3s0JHD1PIbOse5HpjVc5gFybON_W3lxppYgiTJsIv5_SYZYbFI5k0oAPcVGzm244xW9Ods0Rxa-5BnzYbqbWPMxFDvABd2U99vv5F9LUOXzTppTX6Z13Os8WeIwOzHM_iAbbmJKA9NOAOtG3Ez-gLrpdHcupKI6EHkhPqJH4Db2iehR4lY2S-Hb9EaXIWjdavB21z1akxl7N0HgLKut7_AuZhn5KyhsGG-EQry2XLIz-T-W7W5gyX6m-JFbiOAcOxMDPTv7pEb_eN3ilWVr8PZoRoYmmMuWkLAlqxa6f14y-iiGEGQbbX92sale65oKVxPTzsuBXQCvJiKaIJuwlOyjcVljY9Vw20gkEPrEyZnJmGg
+          - listitem [ref=f153e96]:
+            - link "Español" [ref=f153e97] [cursor=pointer]:
+              - /url: https://es-la.facebook.com/forced_account_switch?next=https%3A%2F%2Fwww.facebook.com%2Fdialog%2Foauth%3Fencrypted_query_string%3DAeIx7ZE4s87oVpTO7d0RwTGQYNIO-wZDyqN-pR_s3s0JHD1PIbOse5HpjVc5gFybON_W3lxppYgiTJsIv5_SYZYbFI5k0oAPcVGzm244xW9Ods0Rxa-5BnzYbqbWPMxFDvABd2U99vv5F9LUOXzTppTX6Z13Os8WeIwOzHM_iAbbmJKA9NOAOtG3Ez-gLrpdHcupKI6EHkhPqJH4Db2iehR4lY2S-Hb9EaXIWjdavB21z1akxl7N0HgLKut7_AuZhn5KyhsGG-EQry2XLIz-T-W7W5gyX6m-JFbiOAcOxMDPTv7pEb_eN3ilWVr8PZoRoYmmMuWkLAlqxa6f14y-iiGEGQbbX92sale65oKVxPTzsuBXQCvJiKaIJuwlOyjcVljY9Vw20gkEPrEyZnJmGg
+          - listitem [ref=f153e98]:
+            - link "Deutsch" [ref=f153e99] [cursor=pointer]:
+              - /url: https://de-de.facebook.com/forced_account_switch?next=https%3A%2F%2Fwww.facebook.com%2Fdialog%2Foauth%3Fencrypted_query_string%3DAeIx7ZE4s87oVpTO7d0RwTGQYNIO-wZDyqN-pR_s3s0JHD1PIbOse5HpjVc5gFybON_W3lxppYgiTJsIv5_SYZYbFI5k0oAPcVGzm244xW9Ods0Rxa-5BnzYbqbWPMxFDvABd2U99vv5F9LUOXzTppTX6Z13Os8WeIwOzHM_iAbbmJKA9NOAOtG3Ez-gLrpdHcupKI6EHkhPqJH4Db2iehR4lY2S-Hb9EaXIWjdavB21z1akxl7N0HgLKut7_AuZhn5KyhsGG-EQry2XLIz-T-W7W5gyX6m-JFbiOAcOxMDPTv7pEb_eN3ilWVr8PZoRoYmmMuWkLAlqxa6f14y-iiGEGQbbX92sale65oKVxPTzsuBXQCvJiKaIJuwlOyjcVljY9Vw20gkEPrEyZnJmGg
+          - listitem [ref=f153e100]:
+            - link "Italiano" [ref=f153e101] [cursor=pointer]:
+              - /url: https://it-it.facebook.com/forced_account_switch?next=https%3A%2F%2Fwww.facebook.com%2Fdialog%2Foauth%3Fencrypted_query_string%3DAeIx7ZE4s87oVpTO7d0RwTGQYNIO-wZDyqN-pR_s3s0JHD1PIbOse5HpjVc5gFybON_W3lxppYgiTJsIv5_SYZYbFI5k0oAPcVGzm244xW9Ods0Rxa-5BnzYbqbWPMxFDvABd2U99vv5F9LUOXzTppTX6Z13Os8WeIwOzHM_iAbbmJKA9NOAOtG3Ez-gLrpdHcupKI6EHkhPqJH4Db2iehR4lY2S-Hb9EaXIWjdavB21z1akxl7N0HgLKut7_AuZhn5KyhsGG-EQry2XLIz-T-W7W5gyX6m-JFbiOAcOxMDPTv7pEb_eN3ilWVr8PZoRoYmmMuWkLAlqxa6f14y-iiGEGQbbX92sale65oKVxPTzsuBXQCvJiKaIJuwlOyjcVljY9Vw20gkEPrEyZnJmGg
+          - listitem [ref=f153e102]:
+            - link "Português (Brasil)" [ref=f153e103] [cursor=pointer]:
+              - /url: https://pt-br.facebook.com/forced_account_switch?next=https%3A%2F%2Fwww.facebook.com%2Fdialog%2Foauth%3Fencrypted_query_string%3DAeIx7ZE4s87oVpTO7d0RwTGQYNIO-wZDyqN-pR_s3s0JHD1PIbOse5HpjVc5gFybON_W3lxppYgiTJsIv5_SYZYbFI5k0oAPcVGzm244xW9Ods0Rxa-5BnzYbqbWPMxFDvABd2U99vv5F9LUOXzTppTX6Z13Os8WeIwOzHM_iAbbmJKA9NOAOtG3Ez-gLrpdHcupKI6EHkhPqJH4Db2iehR4lY2S-Hb9EaXIWjdavB21z1akxl7N0HgLKut7_AuZhn5KyhsGG-EQry2XLIz-T-W7W5gyX6m-JFbiOAcOxMDPTv7pEb_eN3ilWVr8PZoRoYmmMuWkLAlqxa6f14y-iiGEGQbbX92sale65oKVxPTzsuBXQCvJiKaIJuwlOyjcVljY9Vw20gkEPrEyZnJmGg
+          - listitem [ref=f153e104]:
+            - link "हिन्दी" [ref=f153e105] [cursor=pointer]:
+              - /url: https://hi-in.facebook.com/forced_account_switch?next=https%3A%2F%2Fwww.facebook.com%2Fdialog%2Foauth%3Fencrypted_query_string%3DAeIx7ZE4s87oVpTO7d0RwTGQYNIO-wZDyqN-pR_s3s0JHD1PIbOse5HpjVc5gFybON_W3lxppYgiTJsIv5_SYZYbFI5k0oAPcVGzm244xW9Ods0Rxa-5BnzYbqbWPMxFDvABd2U99vv5F9LUOXzTppTX6Z13Os8WeIwOzHM_iAbbmJKA9NOAOtG3Ez-gLrpdHcupKI6EHkhPqJH4Db2iehR4lY2S-Hb9EaXIWjdavB21z1akxl7N0HgLKut7_AuZhn5KyhsGG-EQry2XLIz-T-W7W5gyX6m-JFbiOAcOxMDPTv7pEb_eN3ilWVr8PZoRoYmmMuWkLAlqxa6f14y-iiGEGQbbX92sale65oKVxPTzsuBXQCvJiKaIJuwlOyjcVljY9Vw20gkEPrEyZnJmGg
+          - listitem [ref=f153e106]:
+            - button "Show more languages" [ref=f153e107] [cursor=pointer]
+  - link "Translations" [ref=f153e112] [cursor=pointer]:
+    - /url: https://www.facebook.com/translations/?ref=trans_nub

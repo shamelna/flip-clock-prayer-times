@@ -1,0 +1,48 @@
+- generic [ref=f375e10]:
+  - generic [ref=f375e13]:
+    - generic [ref=f375e14]:
+      - generic:
+        - progressbar
+      - generic [ref=f375e15]:
+        - progressbar
+        - progressbar
+        - progressbar
+        - progressbar
+        - progressbar
+    - generic [ref=f375e16]:
+      - progressbar
+      - progressbar
+      - progressbar
+  - generic [ref=f375e17]:
+    - generic [ref=f375e19]:
+      - progressbar [ref=f375e20]
+      - progressbar [ref=f375e44]
+    - generic [ref=f375e61]:
+      - generic [ref=f375e63]:
+        - heading "Dashboard" [level=1] [ref=f375e65]
+        - button "Add use cases" [ref=f375e67] [cursor=pointer]
+      - progressbar [ref=f375e74]
+      - generic [ref=f375e80]:
+        - generic [ref=f375e86]:
+          - heading "Application Rate Limit" [level=3] [ref=f375e90]
+          - progressbar [ref=f375e95]
+        - generic [ref=f375e104]:
+          - heading "User Rate Limit" [level=3] [ref=f375e108]
+          - generic [ref=f375e110]:
+            - generic [ref=f375e111]: "-1"
+            - heading "Users throttled" [level=3] [ref=f375e113]
+      - generic [ref=f375e115]:
+        - heading "Use cases on this app" [level=3] [ref=f375e119]
+        - generic [ref=f375e124]:
+          - link [ref=f375e126] [cursor=pointer]:
+            - /url: /apps/1553184719813094/use_cases/customize/?business_id=1224259792637636&use_case_enum=WHATSAPP_BUSINESS_MESSAGING&selected_tab=overview&product_route=whatsapp-business
+            - heading "Connect with customers through WhatsApp" [level=4] [ref=f375e136]
+          - link [ref=f375e140] [cursor=pointer]:
+            - /url: /apps/1553184719813094/use_cases/customize/?business_id=1224259792637636&use_case_enum=FACEBOOK_MESSAGING
+            - heading "Engage with customers on Messenger from Meta" [level=4] [ref=f375e150]
+      - generic [ref=f375e156]:
+        - heading "Become a Tech Provider" [level=4] [ref=f375e167]
+        - generic [ref=f375e170]:
+          - generic [ref=f375e171]: Become a Tech Provider to submit to App Review and request access to user data and data from other businesses.
+          - link "Become a Tech Provider" [ref=f375e173] [cursor=pointer]:
+            - /url: "#"

@@ -1,0 +1,61 @@
+- generic [ref=f61e10]:
+  - generic [ref=f61e13]:
+    - generic [ref=f61e14]:
+      - link [ref=f61e16] [cursor=pointer]:
+        - /url: /?no_redirect=true
+        - img "Meta logo" [ref=f61e18]
+      - tablist [ref=f61e27]:
+        - link "My Apps" [ref=f61e28] [cursor=pointer]:
+          - /url: /apps/
+        - link "Required actions" [ref=f61e32] [cursor=pointer]:
+          - /url: /required-actions/
+        - tab "Docs" [ref=f61e36] [cursor=pointer]
+        - tab "Tools" [ref=f61e42] [cursor=pointer]
+        - tab "Support" [ref=f61e48] [cursor=pointer]
+    - generic [ref=f61e54]:
+      - generic [ref=f61e55]:
+        - generic [ref=f61e56]: Search input
+        - textbox "Search input" [ref=f61e72]:
+          - /placeholder: Search...
+      - link [ref=f61e75] [cursor=pointer]:
+        - /url: "#"
+      - link "Facebook" [ref=f61e186] [cursor=pointer]:
+        - /url: "#"
+        - img "Facebook" [ref=f61e85]
+  - generic [ref=f61e367]:
+    - heading "Create an app" [level=1] [ref=f61e369]
+    - generic [ref=f61e371]:
+      - list [ref=f61e383]:
+        - listitem [ref=f61e384]:
+          - button "App details pending status" [ref=f61e385] [cursor=pointer]:
+            - generic [ref=f61e386]: App details
+        - listitem [ref=f61e394]:
+          - button "Use cases pending status" [disabled] [ref=f61e395]:
+            - generic [ref=f61e396]: Use cases
+        - listitem [ref=f61e404]:
+          - button "Business pending status" [disabled] [ref=f61e405]:
+            - generic [ref=f61e406]: Business
+        - listitem [ref=f61e414]:
+          - button "Requirements pending status" [disabled] [ref=f61e415]:
+            - generic [ref=f61e416]: Requirements
+        - listitem [ref=f61e424]:
+          - button "Overview pending status" [disabled] [ref=f61e425]:
+            - generic [ref=f61e426]: Overview
+      - generic [ref=f61e446]:
+        - generic [ref=f61e449]:
+          - generic [ref=f61e452]:
+            - generic [ref=f61e453]: App name
+            - generic [ref=f61e456]: This is the app name that will show on your My Apps page and associated with your app ID. You can change the name later in Settings.
+          - generic [ref=f61e462]:
+            - textbox "App name" [ref=f61e465]
+            - generic [ref=f61e466]: 0/30
+        - generic [ref=f61e470]:
+          - generic [ref=f61e473]:
+            - generic [ref=f61e474]: App contact email
+            - generic [ref=f61e477]: This is the email address we'll use to contact you about your app. Make sure it is an address you check regularly. We may contact you about policies, app restrictions or recovery if your app is deleted or compromised.
+          - generic [ref=f61e480]:
+            - textbox "App contact email" [disabled] [invalid] [ref=f61e483]
+            - progressbar [ref=f61e486]
+        - generic [ref=f61e490]:
+          - button "Cancel" [ref=f61e492] [cursor=pointer]
+          - button "Next" [disabled] [ref=f61e498]

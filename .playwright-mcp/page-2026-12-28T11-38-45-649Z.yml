@@ -1,0 +1,174 @@
+- generic [ref=f237e839]:
+  - generic [ref=f237e842]:
+    - generic [ref=f237e843]:
+      - link [ref=f237e845] [cursor=pointer]:
+        - /url: /?no_redirect=true
+        - img "Meta logo" [ref=f237e847]
+      - tablist [ref=f237e856]:
+        - link "My Apps" [ref=f237e857] [cursor=pointer]:
+          - /url: /apps/
+        - link "Required actions" [ref=f237e861] [cursor=pointer]:
+          - /url: /required-actions/
+        - tab "Docs" [ref=f237e865] [cursor=pointer]
+        - tab "Tools" [ref=f237e871] [cursor=pointer]
+        - tab "Support" [ref=f237e877] [cursor=pointer]
+    - generic [ref=f237e883]:
+      - generic [ref=f237e884]:
+        - generic [ref=f237e885]: Search input
+        - textbox "Search input" [ref=f237e901]:
+          - /placeholder: Search...
+      - link [ref=f237e904] [cursor=pointer]:
+        - /url: "#"
+      - link "Facebook" [ref=f237e909] [cursor=pointer]:
+        - /url: "#"
+        - img "Facebook" [ref=f237e914]
+  - generic [ref=f237e915]:
+    - generic [ref=f237e917]:
+      - generic [ref=f237e920]:
+        - generic [ref=f237e923]:
+          - generic [ref=f237e924]: Searchable selector for all apps
+          - combobox "Searchable selector for all apps Nabaa Classic Login" [ref=f237e934] [cursor=pointer]:
+            - generic [ref=f237e935]: Nabaa Classic Login
+        - navigation [ref=f237e948]:
+          - list [ref=f237e949]:
+            - listitem [ref=f237e950]:
+              - link "Dashboard" [ref=f237e952] [cursor=pointer]:
+                - /url: https://developers.facebook.com/apps/1787247626148051/dashboard/
+              - generic:
+                - listitem:
+                  - generic: Dashboard
+            - listitem [ref=f237e958]:
+              - link "Required actions" [ref=f237e960] [cursor=pointer]:
+                - /url: https://developers.facebook.com/apps/1787247626148051/required-actions/
+              - generic:
+                - listitem:
+                  - generic:
+                    - generic:
+                      - generic: Required actions
+                      - generic:
+                        - generic:
+                          - generic: "0"
+                          - status: 0 required actions
+            - listitem [ref=f237e966]:
+              - link "Use cases" [ref=f237e968] [cursor=pointer]:
+                - /url: https://developers.facebook.com/apps/1787247626148051/use_cases/
+              - generic:
+                - listitem:
+                  - generic: Use cases
+            - listitem [ref=f237e974]:
+              - generic [ref=f237e975]:
+                - button "Review" [ref=f237e977] [cursor=pointer]
+                - generic:
+                  - listitem:
+                    - generic:
+                      - generic: Review
+                      - button "Toggle group" [ref=f237e983] [cursor=pointer]
+              - list [ref=f237e991]:
+                - generic [ref=f237e992]:
+                  - link "Testing" [ref=f237e994] [cursor=pointer]:
+                    - /url: https://developers.facebook.com/apps/1787247626148051/test/
+                  - generic:
+                    - listitem:
+                      - generic: Testing
+                - generic [ref=f237e999]:
+                  - link "Verification" [ref=f237e1001] [cursor=pointer]:
+                    - /url: https://developers.facebook.com/apps/1787247626148051/verification/
+                  - generic:
+                    - listitem:
+                      - generic: Verification
+                - generic [ref=f237e1006]:
+                  - link "App Review" [ref=f237e1008] [cursor=pointer]:
+                    - /url: https://developers.facebook.com/apps/1787247626148051/app-review/submissions/
+                  - generic:
+                    - listitem:
+                      - generic: App Review
+            - listitem [ref=f237e1013]:
+              - link "Publish" [ref=f237e1015] [cursor=pointer]:
+                - /url: https://developers.facebook.com/apps/1787247626148051/go_live/
+              - generic:
+                - listitem:
+                  - generic:
+                    - generic:
+                      - generic: Publish
+                      - generic:
+                        - generic:
+                          - generic: Unpublished
+                          - status: App Publish Status
+      - generic [ref=f237e1021]:
+        - navigation [ref=f237e1022]:
+          - list [ref=f237e1023]:
+            - listitem [ref=f237e1024]:
+              - generic [ref=f237e1025]:
+                - button "App settings" [ref=f237e1027] [cursor=pointer]
+                - generic:
+                  - listitem:
+                    - generic:
+                      - generic: App settings
+                      - button "Toggle group" [ref=f237e1033] [cursor=pointer]
+              - list [ref=f237e1041]:
+                - generic [ref=f237e1042]:
+                  - link "Basic" [ref=f237e1044] [cursor=pointer]:
+                    - /url: https://developers.facebook.com/apps/1787247626148051/settings/basic/
+                  - generic:
+                    - listitem:
+                      - generic: Basic
+                - generic [ref=f237e1049]:
+                  - link "Advanced" [ref=f237e1051] [cursor=pointer]:
+                    - /url: https://developers.facebook.com/apps/1787247626148051/settings/advanced/
+                  - generic:
+                    - listitem:
+                      - generic: Advanced
+            - listitem [ref=f237e1056]:
+              - generic [ref=f237e1057]:
+                - button "App roles" [ref=f237e1059] [cursor=pointer]
+                - generic:
+                  - listitem:
+                    - generic:
+                      - generic: App roles
+                      - button "Toggle group" [ref=f237e1065] [cursor=pointer]
+              - list [ref=f237e1073]:
+                - generic [ref=f237e1074]:
+                  - link "Roles" [ref=f237e1076] [cursor=pointer]:
+                    - /url: https://developers.facebook.com/apps/1787247626148051/roles/roles/
+                  - generic:
+                    - listitem:
+                      - generic: Roles
+                - generic [ref=f237e1081]:
+                  - link "Test users" [ref=f237e1083] [cursor=pointer]:
+                    - /url: https://developers.facebook.com/apps/1787247626148051/roles/test-users/
+                  - generic:
+                    - listitem:
+                      - generic: Test users
+            - listitem [ref=f237e1088]:
+              - link "Alert Inbox" [ref=f237e1090] [cursor=pointer]:
+                - /url: /apps/1787247626148051/alerts/
+              - generic:
+                - listitem:
+                  - generic: Alert Inbox
+        - separator [ref=f237e1096]
+        - generic [ref=f237e1097]:
+          - link "Activity Log" [ref=f237e1098] [cursor=pointer]:
+            - /url: /apps/1787247626148051/activity-log/
+          - button "Help" [ref=f237e1105] [cursor=pointer]
+          - button "Open/close side nav" [ref=f237e1113] [cursor=pointer]
+    - generic [ref=f237e1123]:
+      - generic [ref=f237e1125]:
+        - heading "Dashboard" [level=1] [ref=f237e1127]
+        - button "Add use cases" [ref=f237e1129] [cursor=pointer]
+      - generic [ref=f237e1138]:
+        - heading "App customization and requirements" [level=2] [ref=f237e1140]
+        - generic [ref=f237e1141]:
+          - link "Customize the Authenticate and request data from users with Facebook Login use case" [ref=f237e1142] [cursor=pointer]:
+            - /url: /apps/1787247626148051/use_cases/customize/?use_case_enum=FB_LOGIN
+          - separator [ref=f237e1152]
+          - link "Review and complete testing requirements" [ref=f237e1153] [cursor=pointer]:
+            - /url: /apps/1787247626148051/test/
+          - separator [ref=f237e1163]
+          - link "Business verification" [ref=f237e1164] [cursor=pointer]:
+            - /url: /apps/1787247626148051/verification/
+          - separator [ref=f237e1174]
+          - link "App Review" [ref=f237e1175] [cursor=pointer]:
+            - /url: /apps/1787247626148051/app-review/submissions/
+          - separator [ref=f237e1185]
+          - link "Check that all requirements are met, then publish your app." [ref=f237e1186] [cursor=pointer]:
+            - /url: /apps/1787247626148051/go_live/

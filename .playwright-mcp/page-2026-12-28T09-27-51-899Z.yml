@@ -1,0 +1,79 @@
+- generic [ref=f63e10]:
+  - generic [ref=f63e13]:
+    - generic [ref=f63e14]:
+      - link [ref=f63e16] [cursor=pointer]:
+        - /url: /?no_redirect=true
+        - img "Meta logo" [ref=f63e18]
+      - tablist [ref=f63e27]:
+        - link "My Apps" [ref=f63e28] [cursor=pointer]:
+          - /url: /apps/
+        - link "Required actions" [ref=f63e32] [cursor=pointer]:
+          - /url: /required-actions/
+        - tab "Docs" [ref=f63e36] [cursor=pointer]
+        - tab "Tools" [ref=f63e42] [cursor=pointer]
+        - tab "Support" [ref=f63e48] [cursor=pointer]
+    - generic [ref=f63e54]:
+      - generic [ref=f63e55]:
+        - generic [ref=f63e56]: Search input
+        - textbox "Search input" [ref=f63e72]:
+          - /placeholder: Search...
+      - link [ref=f63e75] [cursor=pointer]:
+        - /url: "#"
+      - link "Facebook" [ref=f63e80] [cursor=pointer]:
+        - /url: "#"
+        - img "Facebook" [ref=f63e85]
+  - generic [ref=f63e87]:
+    - generic [ref=f63e88]:
+      - progressbar
+      - generic [ref=f63e89]:
+        - progressbar
+        - progressbar
+    - generic [ref=f63e90]:
+      - generic [ref=f63e94]:
+        - progressbar [ref=f63e95]
+        - generic [ref=f63e97]:
+          - progressbar
+          - progressbar [ref=f63e98]
+        - generic [ref=f63e100]:
+          - progressbar
+          - progressbar [ref=f63e101]
+        - generic [ref=f63e103]:
+          - progressbar
+          - progressbar [ref=f63e104]
+        - generic [ref=f63e106]:
+          - progressbar
+          - progressbar [ref=f63e107]
+        - generic [ref=f63e109]:
+          - progressbar [ref=f63e110]
+          - progressbar [ref=f63e112]
+      - generic [ref=f63e119]:
+        - generic [ref=f63e123]:
+          - generic [ref=f63e124]:
+            - progressbar
+            - progressbar [ref=f63e125]
+          - progressbar [ref=f63e129]
+        - generic [ref=f63e134]:
+          - generic [ref=f63e135]:
+            - progressbar
+            - progressbar [ref=f63e136]
+          - progressbar [ref=f63e140]
+        - generic [ref=f63e145]:
+          - generic [ref=f63e146]:
+            - progressbar
+            - progressbar [ref=f63e147]
+          - progressbar [ref=f63e151]
+        - generic [ref=f63e156]:
+          - generic [ref=f63e157]:
+            - progressbar
+            - progressbar [ref=f63e158]
+          - progressbar [ref=f63e162]
+        - generic [ref=f63e167]:
+          - generic [ref=f63e168]:
+            - progressbar
+            - progressbar [ref=f63e169]
+          - progressbar [ref=f63e173]
+        - generic [ref=f63e178]:
+          - generic [ref=f63e179]:
+            - progressbar
+            - progressbar [ref=f63e180]
+          - progressbar [ref=f63e184]

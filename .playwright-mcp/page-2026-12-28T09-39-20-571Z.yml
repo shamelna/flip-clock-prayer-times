@@ -1,0 +1,281 @@
+- generic [active] [ref=f87e1]:
+  - generic:
+    - generic:
+      - generic:
+        - generic [ref=f87e18]:
+          - generic [ref=f87e21]:
+            - link [ref=f87e1044] [cursor=pointer]:
+              - /url: /
+            - generic [ref=f87e33]:
+              - generic [ref=f87e35]:
+                - link [ref=f87e1046] [cursor=pointer]:
+                  - /url: /
+                  - generic [ref=f87e41]: Home
+                - link [ref=f87e1048] [cursor=pointer]:
+                  - /url: /reels/
+                  - generic [ref=f87e51]: Reels
+                - link [ref=f87e1050] [cursor=pointer]:
+                  - /url: /direct/inbox/
+                  - generic [ref=f87e65]:
+                    - generic [ref=f87e66]: "3"
+                    - generic [ref=f87e1010]: Messages
+                - link [ref=f87e1053] [cursor=pointer]:
+                  - /url: /explore/
+                  - generic [ref=f87e79]: Search
+                - link [ref=f87e1055] [cursor=pointer]:
+                  - /url: "#"
+                  - generic [ref=f87e803]: Notifications
+                - link [ref=f87e1057] [cursor=pointer]:
+                  - /url: /ahmed.redwan.10/
+                  - generic [ref=f87e104]:
+                    - link [ref=f87e1058]
+                    - generic [ref=f87e1028]: Profile
+              - group [ref=f87e1060]:
+                - generic [ref=f87e811]: Create new
+                - link [ref=f87e1061] [cursor=pointer]:
+                  - /url: "#"
+                  - generic [ref=f87e116]: Post
+            - button [ref=f87e1063] [cursor=pointer]:
+              - generic [ref=f87e128]: More
+          - main [ref=f87e135]:
+            - generic [ref=f87e136]:
+              - generic [ref=f87e139]:
+                - heading [level=3] [ref=f87e1067]: Settings
+                - generic [ref=f87e142]:
+                  - textbox [ref=f87e1069]:
+                    - /placeholder: Search
+                  - generic [ref=f87e150]:
+                    - heading [level=4] [ref=f87e1070]: Your account
+                    - link [ref=f87e1072] [cursor=pointer]:
+                      - /url: https://accountscenter.instagram.com/?entry_point=app_settings
+                      - generic [ref=f87e179]:
+                        - generic [ref=f87e180]: Accounts Center
+                        - generic [ref=f87e181]: ","
+                        - generic [ref=f87e182]: Password, security, personal details, connected experiences, ad preferences
+                  - generic [ref=f87e183]:
+                    - heading [level=4] [ref=f87e1073]: How you use Instagram
+                    - link [ref=f87e1074] [cursor=pointer]:
+                      - /url: /accounts/edit/
+                      - generic [ref=f87e195]: Edit profile
+                    - link [ref=f87e1075] [cursor=pointer]:
+                      - /url: /accounts/notifications/
+                      - generic [ref=f87e209]: Notifications
+                  - generic [ref=f87e220]:
+                    - heading [level=4] [ref=f87e1076]: Who can see your content
+                    - link [ref=f87e1077] [cursor=pointer]:
+                      - /url: /accounts/settings/v2/account_privacy/
+                      - generic [ref=f87e232]: Account privacy
+                    - link [ref=f87e1078] [cursor=pointer]:
+                      - /url: /accounts/close_friends/
+                      - generic [ref=f87e246]: Close Friends
+                    - link [ref=f87e1079] [cursor=pointer]:
+                      - /url: /accounts/blocked_accounts/
+                      - generic [ref=f87e260]: Blocked
+                    - link [ref=f87e1080] [cursor=pointer]:
+                      - /url: /accounts/hide_story_and_live/
+                      - generic [ref=f87e274]: Hide story and live
+                  - generic [ref=f87e285]:
+                    - heading [level=4] [ref=f87e1081]: How others can interact with you
+                    - link [ref=f87e1082] [cursor=pointer]:
+                      - /url: /accounts/messages_and_story_replies/
+                      - generic [ref=f87e297]: Messages and story replies
+                    - link [ref=f87e1083] [cursor=pointer]:
+                      - /url: /accounts/settings/v2/tags_and_mentions/
+                      - generic [ref=f87e312]: Tags and mentions
+                    - link [ref=f87e1084] [cursor=pointer]:
+                      - /url: /accounts/comments/
+                      - generic [ref=f87e327]: Comments
+                    - link [ref=f87e1085] [cursor=pointer]:
+                      - /url: /accounts/settings/v2/sharing_and_reuse/
+                      - generic [ref=f87e341]: Sharing
+                    - link [ref=f87e1086] [cursor=pointer]:
+                      - /url: /accounts/restricted_accounts/
+                      - generic [ref=f87e355]: Restricted accounts
+                    - link [ref=f87e1087] [cursor=pointer]:
+                      - /url: /accounts/settings/v2/hidden_words/
+                      - generic [ref=f87e371]: Hidden Words
+                  - generic [ref=f87e382]:
+                    - heading [level=4] [ref=f87e1088]: What you see
+                    - link [ref=f87e1089] [cursor=pointer]:
+                      - /url: /accounts/muted_accounts/
+                      - generic [ref=f87e394]: Muted accounts
+                    - link [ref=f87e1090] [cursor=pointer]:
+                      - /url: /accounts/settings/v2/content_preferences/
+                      - generic [ref=f87e408]: Content preferences
+                    - link [ref=f87e1091] [cursor=pointer]:
+                      - /url: /accounts/settings/v2/hidden_feedback/
+                      - generic [ref=f87e422]: Like and share counts
+                    - link [ref=f87e1092] [cursor=pointer]:
+                      - /url: /accounts/subscriptions/
+                      - generic [ref=f87e436]: Creator subscriptions
+                  - generic [ref=f87e447]:
+                    - heading [level=4] [ref=f87e1093]: Your app and media
+                    - link [ref=f87e1094] [cursor=pointer]:
+                      - /url: /accounts/settings/v2/archiving_and_downloading/
+                      - generic [ref=f87e459]: Archiving and downloading
+                    - link [ref=f87e1095] [cursor=pointer]:
+                      - /url: /accounts/accessibility/
+                      - generic [ref=f87e473]: Accessibility
+                    - link [ref=f87e1096] [cursor=pointer]:
+                      - /url: /language/preferences/
+                      - generic [ref=f87e487]: Language
+                    - link [ref=f87e1097] [cursor=pointer]:
+                      - /url: /accounts/website_permissions/
+                      - generic [ref=f87e501]: App website permissions
+                  - generic [ref=f87e513]:
+                    - heading [level=4] [ref=f87e1098]: Family Center
+                    - link [ref=f87e1099] [cursor=pointer]:
+                      - /url: /accounts/supervision/?supervision_entrypoint=main_settings_screen
+                      - generic [ref=f87e525]: Supervision for Teen Accounts
+                  - generic [ref=f87e536]:
+                    - heading [level=4] [ref=f87e1100]: For professionals
+                    - link [ref=f87e1101] [cursor=pointer]:
+                      - /url: /accounts/account_type_and_tools/
+                      - generic [ref=f87e548]: Account type and tools
+                    - link [ref=f87e1102] [cursor=pointer]:
+                      - /url: https://accountscenter.instagram.com/meta_verified/?entrypoint=nme_ig_standard_settings_entrypoint_web
+                      - generic [ref=f87e563]: Meta Verified
+                  - generic [ref=f87e580]:
+                    - heading [level=4] [ref=f87e1103]: More info and support
+                    - link [ref=f87e1104] [cursor=pointer]:
+                      - /url: /settings/help/
+                      - generic [ref=f87e592]: Help
+                    - link [ref=f87e1105] [cursor=pointer]:
+                      - /url: https://privacycenter.instagram.com/?entry_point=instagram_settings_page
+                      - generic [ref=f87e606]: Privacy Center
+                    - link [ref=f87e1106] [cursor=pointer]:
+                      - /url: /settings/help/account_status/
+                      - generic [ref=f87e627]: Account Status
+              - generic [ref=f87e640]:
+                - generic [ref=f87e642]:
+                  - heading [level=2] [ref=f87e1107]: Edit profile
+                  - generic [ref=f87e648]:
+                    - generic [ref=f87e649]:
+                      - button [ref=f87e1108] [cursor=pointer]
+                      - generic [ref=f87e654]:
+                        - generic [ref=f87e655]: ahmed.redwan.10
+                        - generic [ref=f87e656]: Ahmed Redwan
+                    - button [ref=f87e1110] [cursor=pointer]: Change photo
+                  - generic [ref=f87e659]:
+                    - textbox [disabled] [ref=f87e1111]:
+                      - /placeholder: Website
+                    - generic [ref=f87e664]: Editing your links is only available on mobile. Visit the Instagram app and edit your profile to change the websites in your bio.
+                  - generic [ref=f87e666]:
+                    - generic [ref=f87e670]:
+                      - textbox [ref=f87e1112]
+                      - generic: Bio
+                    - generic [ref=f87e678]:
+                      - generic [ref=f87e679]:
+                        - generic [ref=f87e680]: AI-generated profile
+                        - generic [ref=f87e681]:
+                          - text: Add this label if your profile features an AI-generated person.
+                          - link [ref=f87e1113] [cursor=pointer]:
+                            - /url: https://www.meta.com/help/artificial-intelligence/1783222608822690/
+                            - text: Learn more
+                      - switch [ref=f87e1114] [cursor=pointer]
+                    - generic [ref=f87e686]:
+                      - generic [ref=f87e687]: Gender
+                      - button [ref=f87e1115] [cursor=pointer]:
+                        - generic [ref=f87e691]: Prefer not to say
+                      - generic [ref=f87e697]: This won’t be part of your public profile.
+                    - generic [ref=f87e704]:
+                      - generic [ref=f87e705]:
+                        - generic [ref=f87e706]: Show account suggestions on profiles
+                        - generic [ref=f87e707]: Choose whether people can see similar account suggestions on your profile, and whether your account can be suggested on other profiles.
+                      - switch [checked] [ref=f87e1117] [cursor=pointer]
+                    - generic [ref=f87e711]:
+                      - text: Certain profile info, like your name, bio and links, is visible to everyone.
+                      - link [ref=f87e1118] [cursor=pointer]:
+                        - /url: https://help.instagram.com/347751748650214?ref=igweb
+                        - text: See what profile info is visible
+                    - generic [ref=f87e713]:
+                      - button [disabled]:
+                        - generic: Submit
+                - contentinfo [ref=f87e714]:
+                  - generic [ref=f87e715]:
+                    - generic [ref=f87e717]:
+                      - link [ref=f87e1119] [cursor=pointer]:
+                        - /url: https://about.meta.com/
+                        - generic [ref=f87e720]: Meta
+                      - link [ref=f87e1120] [cursor=pointer]:
+                        - /url: https://about.instagram.com/
+                        - generic [ref=f87e723]: About
+                      - link [ref=f87e1121] [cursor=pointer]:
+                        - /url: https://about.instagram.com/blog/
+                        - generic [ref=f87e726]: Blog
+                      - link [ref=f87e1122] [cursor=pointer]:
+                        - /url: https://about.instagram.com/about-us/careers
+                        - generic [ref=f87e729]: Jobs
+                      - link [ref=f87e1123] [cursor=pointer]:
+                        - /url: https://help.instagram.com/
+                        - generic [ref=f87e732]: Help
+                      - link [ref=f87e1124] [cursor=pointer]:
+                        - /url: https://developers.facebook.com/docs/instagram
+                        - generic [ref=f87e735]: API
+                      - link [ref=f87e1125] [cursor=pointer]:
+                        - /url: /legal/privacy/
+                        - generic [ref=f87e738]: Privacy
+                      - link [ref=f87e1126] [cursor=pointer]:
+                        - /url: /legal/terms/
+                        - generic [ref=f87e741]: Terms
+                      - link [ref=f87e1127] [cursor=pointer]:
+                        - /url: /explore/locations/
+                        - generic [ref=f87e744]: Locations
+                      - link [ref=f87e1128] [cursor=pointer]:
+                        - /url: /popular/
+                        - generic [ref=f87e747]: Popular
+                      - link [ref=f87e1129] [cursor=pointer]:
+                        - /url: /web/lite/
+                        - generic [ref=f87e750]: Instagram Lite
+                      - link [ref=f87e1130] [cursor=pointer]:
+                        - /url: https://www.meta.ai/?utm_source=foa_web_footer
+                        - generic [ref=f87e753]: Meta AI
+                      - link [ref=f87e1131] [cursor=pointer]:
+                        - /url: https://muse.ai/
+                        - generic [ref=f87e756]: Muse
+                      - link [ref=f87e1132] [cursor=pointer]:
+                        - /url: https://www.threads.com/
+                        - generic [ref=f87e759]: Threads
+                      - link [ref=f87e1133] [cursor=pointer]:
+                        - /url: https://www.facebook.com/help/instagram/261704639352628
+                        - generic [ref=f87e762]: Contact Uploading & Non-Users
+                    - generic [ref=f87e763]:
+                      - generic [ref=f87e764] [cursor=pointer]:
+                        - generic [ref=f87e765]: English
+                        - combobox [ref=f87e1135]
+                      - generic [ref=f87e772]: © 2026 Instagram from Meta
+        - generic [ref=f87e775]:
+          - button "Messages - 3 new notifications" [ref=f87e776] [cursor=pointer]:
+            - generic [ref=f87e777]:
+              - generic [ref=f87e779]:
+                - img "Messages" [ref=f87e780]
+                - generic "Direct messaging - 3 new notifications link" [ref=f87e783]: "3"
+              - generic [ref=f87e786]: Messages
+          - generic [ref=f87e788]:
+            - button "Mahmoud Abohashem" [ref=f87e790] [cursor=pointer]
+            - button "Shamel Radwan" [ref=f87e794] [cursor=pointer]
+            - button "Mariam Hossam" [ref=f87e798] [cursor=pointer]
+  - dialog [ref=f87e1142]:
+    - generic [ref=f87e1145]:
+      - button "Close" [ref=f87e1148] [cursor=pointer]:
+        - img "Close" [ref=f87e1150]
+      - generic [ref=f87e1184]:
+        - img "Instagram" [ref=f87e1186]
+        - generic [ref=f87e1196]:
+          - generic [ref=f87e1197]:
+            - generic [ref=f87e1200]:
+              - generic: Phone number, username, or email
+              - textbox "Phone number, username, or email" [ref=f87e1201]
+            - generic [ref=f87e1203]:
+              - generic [ref=f87e1204]:
+                - generic: Password
+                - textbox "Password" [ref=f87e1205]: Shamelna@456
+              - button "Show" [ref=f87e1208]
+            - generic [ref=f87e1211]:
+              - checkbox "Checkmark outline icon" [ref=f87e1213] [cursor=pointer]
+              - button "Save login info" [ref=f87e1214] [cursor=pointer]
+            - generic [ref=f87e1216]:
+              - button "Log in" [disabled]
+          - alert [ref=f87e1217]
+          - link "Forgot password?" [ref=f87e1219] [cursor=pointer]:
+            - /url: /accounts/password/reset/

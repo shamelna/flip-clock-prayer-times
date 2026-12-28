@@ -1,0 +1,127 @@
+- generic [ref=f507e1]:
+  - generic [ref=f507e2]:
+    - generic:
+      - iframe
+    - generic:
+      - iframe
+    - generic:
+      - iframe
+    - generic:
+      - iframe
+    - generic [ref=f507e3]:
+      - generic [ref=f507e9]:
+        - generic [ref=f507e10]:
+          - link [ref=f507e12] [cursor=pointer]:
+            - /url: /?no_redirect=true
+            - img "Meta logo" [ref=f507e14]
+          - tablist [ref=f507e23]:
+            - link "My Apps" [ref=f507e24] [cursor=pointer]:
+              - /url: /apps/
+            - link "Required actions" [ref=f507e28] [cursor=pointer]:
+              - /url: /required-actions/
+            - tab "Docs" [ref=f507e32] [cursor=pointer]
+            - tab "Tools" [ref=f507e38] [cursor=pointer]
+            - tab "Support" [ref=f507e44] [cursor=pointer]
+        - generic [ref=f507e50]:
+          - generic [ref=f507e51]:
+            - generic [ref=f507e52]: Search input
+            - textbox "Search input" [ref=f507e68]:
+              - /placeholder: Search...
+          - link [ref=f507e71] [cursor=pointer]:
+            - /url: "#"
+          - link "Facebook" [ref=f507e76] [cursor=pointer]:
+            - /url: "#"
+            - img "Facebook" [ref=f507e81]
+      - generic [ref=f507e83]:
+        - generic [ref=f507e84]:
+          - heading "Edit Configuration" [level=1] [ref=f507e86]
+          - link "Cancel" [ref=f507e87] [cursor=pointer]:
+            - /url: /apps/2730059094093970/business-login/configurations/
+        - generic [ref=f507e95]:
+          - list [ref=f507e102]:
+            - listitem [ref=f507e103]:
+              - button "Name completed status" [ref=f507e183] [cursor=pointer]:
+                - generic [ref=f507e105]: Name
+            - listitem [ref=f507e113]:
+              - button "Login variation completed status" [ref=f507e188] [cursor=pointer]:
+                - generic [ref=f507e115]: Login variation
+            - listitem [ref=f507e123]:
+              - button "Access token completed status" [ref=f507e193] [cursor=pointer]:
+                - generic [ref=f507e125]: Access token
+            - listitem [ref=f507e133]:
+              - button "Assets skipped status" [disabled] [ref=f507e134]:
+                - generic [ref=f507e135]: Assets
+            - listitem [ref=f507e142]:
+              - button "Permissions incomplete status" [ref=f507e143] [cursor=pointer]:
+                - generic [ref=f507e144]: Permissions
+          - generic [ref=f507e199]:
+            - generic [ref=f507e202]:
+              - heading "Choose permissions" [level=3] [ref=f507e203]
+              - generic [ref=f507e204]: Users will be required to give this app every permission you select.
+            - generic [ref=f507e207]:
+              - generic [ref=f507e210]:
+                - heading "Some things you may want to know" [level=4] [ref=f507e221]
+                - generic [ref=f507e222]:
+                  - separator [ref=f507e223]
+                  - generic [ref=f507e225]:
+                    - text: Permissions in standard access will only be requested from people with roles on this app.
+                    - link "Learn about access levels." [ref=f507e226] [cursor=pointer]:
+                      - /url: /docs/graph-api/overview/access-levels/
+                - generic [ref=f507e227]:
+                  - separator [ref=f507e228]
+                  - generic [ref=f507e230]:
+                    - text: You can't select assets because you chose to use a user access token with this configuration.
+                    - link "Learn about user access tokens." [ref=f507e231] [cursor=pointer]:
+                      - /url: https://developers.facebook.com/docs/facebook-login/facebook-login-for-business/#user-access-tokens
+              - generic [ref=f507e234]:
+                - generic [ref=f507e237]:
+                  - generic [ref=f507e238]: Select permissions
+                  - generic [ref=f507e241]:
+                    - text: Certain permissions require other permissions in order to function as intended. If you select one of these permissions, we will automatically select the other permissions for you.
+                    - link "Learn about permission dependencies." [ref=f507e242] [cursor=pointer]:
+                      - /url: https://developers.facebook.com/docs/pages/overview/permissions-features/#permission-dependencies
+                - combobox "Select permissions 8 options selected" [expanded] [ref=f507e400] [cursor=pointer]:
+                  - generic [ref=f507e248]: 8 options selected
+                  - listbox "Select permissions" [ref=f507e258]:
+                    - generic [ref=f507e259]:
+                      - option "business_management" [ref=f507e260]:
+                        - generic [ref=f507e266]:
+                          - generic [ref=f507e267]: business_management
+                          - generic [ref=f507e269]: The business_management permission allows your app to read and write with the Business Manager API.
+                      - option "instagram_basic" [selected] [ref=f507e270]:
+                        - generic [ref=f507e279]:
+                          - generic [ref=f507e280]: instagram_basic
+                          - generic [ref=f507e282]: The instagram_basic permission allows your app to read an Instagram account profile's info and media.
+                      - option "instagram_content_publish" [selected] [ref=f507e283]:
+                        - generic [ref=f507e292]:
+                          - generic [ref=f507e293]: instagram_content_publish
+                          - generic [ref=f507e295]: The instagram_content_publish permission allows your app to create organic feed photo and video posts on behalf of a business user.
+                      - option "instagram_manage_comments" [active] [selected] [ref=f507e296]:
+                        - generic [ref=f507e302]:
+                          - generic [ref=f507e303]: instagram_manage_comments
+                          - generic [ref=f507e305]: The instagram_manage_comments permission allows your app to create, delete and hide comments on behalf of the Instagram account linked to a Page. Your app can also read and respond to public media and comments that a business has been photo tagged or @mentioned in.
+                      - option "pages_manage_engagement" [selected] [ref=f507e306]:
+                        - generic [ref=f507e315]:
+                          - generic [ref=f507e316]: pages_manage_engagement
+                          - generic [ref=f507e318]: The pages_manage_engagement permission allows your app to create, edit and delete comments posted on the Page.
+                      - option "pages_manage_posts" [selected] [ref=f507e319]:
+                        - generic [ref=f507e328]:
+                          - generic [ref=f507e329]: pages_manage_posts
+                          - generic [ref=f507e331]: The pages_manage_posts permission allows your app to create, edit and delete your Page posts.
+                      - option "pages_read_engagement" [selected] [ref=f507e332]:
+                        - generic [ref=f507e341]:
+                          - generic [ref=f507e342]: pages_read_engagement
+                          - generic [ref=f507e344]: The pages_read_engagement permission allows your app to read content (posts, photos, videos, events) posted by the Page, read followers data (including name, PSID), and profile picture, and read metadata and other insights about the Page.
+                      - option "pages_read_user_content" [selected] [ref=f507e345]:
+                        - generic [ref=f507e354]:
+                          - generic [ref=f507e355]: pages_read_user_content
+                          - generic [ref=f507e357]: The pages_read_user_content permission allows your app to read user-generated content on the Page, such as posts, comments and ratings by users or other Pages, and to delete user comments on Page posts.
+                      - option "pages_show_list" [selected] [ref=f507e358]:
+                        - generic [ref=f507e367]:
+                          - generic [ref=f507e368]: pages_show_list
+                          - generic [ref=f507e370]: The pages_show_list permission allows your app to access the list of Pages a person manages.
+            - generic [ref=f507e372]:
+              - button "Previous" [ref=f507e373] [cursor=pointer]
+              - button "Save" [ref=f507e378] [cursor=pointer]
+  - generic "Choose permissions" [ref=f507e384]:
+    - combobox "Select permissions" [expanded] [ref=f507e395]

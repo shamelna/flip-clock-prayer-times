@@ -1,0 +1,215 @@
+- generic [ref=f69e1]:
+  - generic:
+    - generic:
+      - generic:
+        - generic [ref=f69e18]:
+          - generic [ref=f69e21]:
+            - link [ref=f69e704] [cursor=pointer]:
+              - /url: /
+            - generic [ref=f69e33]:
+              - generic [ref=f69e35]:
+                - link [ref=f69e706] [cursor=pointer]:
+                  - /url: /
+                  - generic [ref=f69e41]: Home
+                - link [ref=f69e708] [cursor=pointer]:
+                  - /url: /reels/
+                  - generic [ref=f69e51]: Reels
+                - link [ref=f69e710] [cursor=pointer]:
+                  - /url: /direct/inbox/
+                  - generic [ref=f69e65]:
+                    - generic [ref=f69e66]: "3"
+                    - generic [ref=f69e476]: Messages
+                - link [ref=f69e713] [cursor=pointer]:
+                  - /url: /explore/
+                  - generic [ref=f69e79]: Search
+                - link [ref=f69e715] [cursor=pointer]:
+                  - /url: "#"
+                  - generic [ref=f69e489]: Notifications
+                - link [ref=f69e717] [cursor=pointer]:
+                  - /url: /ahmed.redwan.10/
+                  - generic [ref=f69e104]:
+                    - link [ref=f69e718]
+                    - generic [ref=f69e503]: Profile
+              - group [ref=f69e720]:
+                - generic [ref=f69e508]: Create new
+                - link [ref=f69e721] [cursor=pointer]:
+                  - /url: "#"
+                  - generic [ref=f69e116]: Post
+            - button [ref=f69e723] [cursor=pointer]:
+              - generic [ref=f69e128]: More
+          - generic [ref=f69e134]:
+            - main [ref=f69e135]:
+              - generic [ref=f69e137]:
+                - generic [ref=f69e138]:
+                  - generic [ref=f69e139]:
+                    - link [ref=f69e727] [cursor=pointer]:
+                      - /url: /nabaaazim1153/
+                    - generic [ref=f69e147]:
+                      - generic [ref=f69e148]:
+                        - generic [ref=f69e149]:
+                          - link [ref=f69e729] [cursor=pointer]:
+                            - /url: "#"
+                            - heading [level=2] [ref=f69e730]:
+                              - generic [ref=f69e153]: nabaaazim1153
+                          - button [ref=f69e731] [cursor=pointer]
+                        - generic [ref=f69e160]: النبأ العظيم
+                        - generic [ref=f69e162]:
+                          - generic [ref=f69e164]:
+                            - generic [ref=f69e165]: "135"
+                            - text: posts
+                          - link [ref=f69e733] [cursor=pointer]:
+                            - /url: "#"
+                            - generic [ref=f69e168]:
+                              - generic [ref=f69e734]: "40"
+                              - text: followers
+                          - link [ref=f69e735] [cursor=pointer]:
+                            - /url: "#"
+                            - generic [ref=f69e172]:
+                              - generic [ref=f69e173]: "0"
+                              - text: following
+                      - link [ref=f69e736] [cursor=pointer]:
+                        - /url: /nabaaazim1153/followers/mutualOnly
+                        - generic [ref=f69e178]:
+                          - button [ref=f69e181]:
+                            - link [ref=f69e182]
+                          - generic [ref=f69e183]: Followed by h.mariam.1989
+                  - generic [ref=f69e188]:
+                    - button [ref=f69e737] [cursor=pointer]:
+                      - generic [ref=f69e191]: Follow
+                    - button [ref=f69e738] [cursor=pointer]: Message
+                    - button [ref=f69e739] [cursor=pointer]
+                - tablist [ref=f69e202]:
+                  - link [ref=f69e741] [cursor=pointer]:
+                    - /url: /nabaaazim1153/
+                  - link [ref=f69e743] [cursor=pointer]:
+                    - /url: /nabaaazim1153/tagged/
+                - generic [ref=f69e226]:
+                  - generic [ref=f69e227]:
+                    - link [ref=f69e745] [cursor=pointer]:
+                      - /url: /nabaaazim1153/p/DhfITkehM3Y/
+                    - link [ref=f69e747] [cursor=pointer]:
+                      - /url: /nabaaazim1153/p/CpBA8XEI7Fk/
+                    - link [ref=f69e749] [cursor=pointer]:
+                      - /url: /nabaaazim1153/p/Cou_Y7GIjiS/
+                    - link [ref=f69e751] [cursor=pointer]:
+                      - /url: /nabaaazim1153/p/Coc90C3Ij8x/
+                    - link [ref=f69e753] [cursor=pointer]:
+                      - /url: /nabaaazim1153/p/CoK8QEFIx0F/
+                    - link [ref=f69e755] [cursor=pointer]:
+                      - /url: /nabaaazim1153/p/Cn46rooIIBg/
+                  - generic [ref=f69e264]:
+                    - link [ref=f69e757] [cursor=pointer]:
+                      - /url: /nabaaazim1153/p/Cnm5HuloIqJ/
+                    - link [ref=f69e759] [cursor=pointer]:
+                      - /url: /nabaaazim1153/p/CnU3jlgo6Hz/
+                    - link [ref=f69e761] [cursor=pointer]:
+                      - /url: /nabaaazim1153/p/CnARMf7o6wu/
+                    - link [ref=f69e763] [cursor=pointer]:
+                      - /url: /nabaaazim1153/p/CmuPoN6oNuw/
+                    - link [ref=f69e765] [cursor=pointer]:
+                      - /url: /nabaaazim1153/p/Cmey3Jgo7Mq/
+                    - link [ref=f69e767] [cursor=pointer]:
+                      - /url: /nabaaazim1153/p/CmcOEOSItm2/
+                  - generic [ref=f69e301]:
+                    - link [ref=f69e769] [cursor=pointer]:
+                      - /url: /nabaaazim1153/p/CmKMgE3Igk1/
+                    - link [ref=f69e771] [cursor=pointer]:
+                      - /url: /nabaaazim1153/p/Cl6vu9-o9kN/
+                    - link [ref=f69e773] [cursor=pointer]:
+                      - /url: /nabaaazim1153/p/Cl24il_IIdy/
+                    - link [ref=f69e775] [cursor=pointer]:
+                      - /url: /nabaaazim1153/p/ClmJX5yo6sO/
+                    - link [ref=f69e777] [cursor=pointer]:
+                      - /url: /nabaaazim1153/p/ClWsm2woo_z/
+                    - link [ref=f69e779] [cursor=pointer]:
+                      - /url: /nabaaazim1153/p/ClUHz5xIUc2/
+                  - generic [ref=f69e338]:
+                    - link [ref=f69e781] [cursor=pointer]:
+                      - /url: /nabaaazim1153/p/ClErCfoInlT/
+                    - link [ref=f69e783] [cursor=pointer]:
+                      - /url: /nabaaazim1153/p/ClCGPtYo6Qr/
+                    - link [ref=f69e785] [cursor=pointer]:
+                      - /url: /nabaaazim1153/p/Ck88qPYIoPI/
+                    - link [ref=f69e787] [cursor=pointer]:
+                      - /url: /nabaaazim1153/p/Ck3zEGvIsw9/
+                    - link [ref=f69e789] [cursor=pointer]:
+                      - /url: /nabaaazim1153/p/CkwErt1o6V1/
+                    - link [ref=f69e791] [cursor=pointer]:
+                      - /url: /nabaaazim1153/p/Ckq7F42IwHo/
+            - contentinfo [ref=f69e375]:
+              - generic [ref=f69e376]:
+                - generic [ref=f69e378]:
+                  - link [ref=f69e793] [cursor=pointer]:
+                    - /url: https://about.meta.com/
+                    - generic [ref=f69e381]: Meta
+                  - link [ref=f69e794] [cursor=pointer]:
+                    - /url: https://about.instagram.com/
+                    - generic [ref=f69e384]: About
+                  - link [ref=f69e795] [cursor=pointer]:
+                    - /url: https://about.instagram.com/blog/
+                    - generic [ref=f69e387]: Blog
+                  - link [ref=f69e796] [cursor=pointer]:
+                    - /url: https://about.instagram.com/about-us/careers
+                    - generic [ref=f69e390]: Jobs
+                  - link [ref=f69e797] [cursor=pointer]:
+                    - /url: https://help.instagram.com/
+                    - generic [ref=f69e393]: Help
+                  - link [ref=f69e798] [cursor=pointer]:
+                    - /url: https://developers.facebook.com/docs/instagram
+                    - generic [ref=f69e396]: API
+                  - link [ref=f69e799] [cursor=pointer]:
+                    - /url: /legal/privacy/
+                    - generic [ref=f69e399]: Privacy
+                  - link [ref=f69e800] [cursor=pointer]:
+                    - /url: /legal/terms/
+                    - generic [ref=f69e402]: Terms
+                  - link [ref=f69e801] [cursor=pointer]:
+                    - /url: /explore/locations/
+                    - generic [ref=f69e405]: Locations
+                  - link [ref=f69e802] [cursor=pointer]:
+                    - /url: /popular/
+                    - generic [ref=f69e408]: Popular
+                  - link [ref=f69e803] [cursor=pointer]:
+                    - /url: /web/lite/
+                    - generic [ref=f69e411]: Instagram Lite
+                  - link [ref=f69e804] [cursor=pointer]:
+                    - /url: https://www.meta.ai/?utm_source=foa_web_footer
+                    - generic [ref=f69e414]: Meta AI
+                  - link [ref=f69e805] [cursor=pointer]:
+                    - /url: https://muse.ai/
+                    - generic [ref=f69e417]: Muse
+                  - link [ref=f69e806] [cursor=pointer]:
+                    - /url: https://www.threads.com/
+                    - generic [ref=f69e420]: Threads
+                  - link [ref=f69e807] [cursor=pointer]:
+                    - /url: https://www.facebook.com/help/instagram/261704639352628
+                    - generic [ref=f69e423]: Contact Uploading & Non-Users
+                - generic [ref=f69e424]:
+                  - generic [ref=f69e425] [cursor=pointer]:
+                    - generic [ref=f69e426]: English
+                    - combobox [ref=f69e809]
+                  - generic [ref=f69e433]: © 2026 Instagram from Meta
+        - generic [ref=f69e436]:
+          - button "Messages - 3 new notifications" [ref=f69e437] [cursor=pointer]:
+            - generic [ref=f69e438]:
+              - generic [ref=f69e440]:
+                - img "Messages" [ref=f69e441]
+                - generic "Direct messaging - 3 new notifications link" [ref=f69e444]: "3"
+              - generic [ref=f69e447]: Messages
+          - generic [ref=f69e449]:
+            - button "Mahmoud Abohashem" [ref=f69e451] [cursor=pointer]
+            - button "Shamel Radwan" [ref=f69e455] [cursor=pointer]
+            - button "Mariam Hossam" [ref=f69e459] [cursor=pointer]
+  - dialog [ref=f69e816]:
+    - generic [ref=f69e819]:
+      - generic [ref=f69e820]:
+        - button "Close" [active] [ref=f69e822] [cursor=pointer]:
+          - img "Close" [ref=f69e824]
+        - heading "Switch accounts" [level=2] [ref=f69e827]
+      - generic [ref=f69e831]:
+        - generic [ref=f69e837]:
+          - link [ref=f69e840]:
+            - img "ahmed.redwan.10's profile picture" [ref=f69e841]
+          - generic [ref=f69e842]: ahmed.redwan.10
+          - checkbox "Checkmark filled icon" [checked] [ref=f69e853] [cursor=pointer]
+        - button "Log into an Existing Account" [ref=f69e855] [cursor=pointer]

@@ -1,0 +1,171 @@
+- generic [ref=f262e10]:
+  - generic [ref=f262e13]:
+    - generic [ref=f262e14]:
+      - link [ref=f262e16] [cursor=pointer]:
+        - /url: /?no_redirect=true
+        - img "Meta logo" [ref=f262e18]
+      - tablist [ref=f262e27]:
+        - link "My Apps" [ref=f262e28] [cursor=pointer]:
+          - /url: /apps/
+        - link "Required actions" [ref=f262e32] [cursor=pointer]:
+          - /url: /required-actions/
+        - tab "Docs" [ref=f262e36] [cursor=pointer]
+        - tab "Tools" [ref=f262e42] [cursor=pointer]
+        - tab "Support" [ref=f262e48] [cursor=pointer]
+    - generic [ref=f262e54]:
+      - generic [ref=f262e55]:
+        - generic [ref=f262e56]: Search input
+        - textbox "Search input" [ref=f262e72]:
+          - /placeholder: Search...
+      - link [ref=f262e75] [cursor=pointer]:
+        - /url: "#"
+      - link "Facebook" [ref=f262e80] [cursor=pointer]:
+        - /url: "#"
+        - img "Facebook" [ref=f262e85]
+  - generic [ref=f262e86]:
+    - generic [ref=f262e88]:
+      - generic [ref=f262e91]:
+        - generic [ref=f262e94]:
+          - generic [ref=f262e95]: Searchable selector for all apps
+          - combobox "Searchable selector for all apps Nabaa Azim Publisher" [ref=f262e105] [cursor=pointer]:
+            - generic [ref=f262e106]: Nabaa Azim Publisher
+        - navigation [ref=f262e119]:
+          - list [ref=f262e120]:
+            - listitem [ref=f262e121]:
+              - link "Dashboard" [ref=f262e123] [cursor=pointer]:
+                - /url: https://developers.facebook.com/apps/2730059094093970/dashboard/
+              - generic:
+                - listitem:
+                  - generic: Dashboard
+            - listitem [ref=f262e129]:
+              - link "Required actions" [ref=f262e131] [cursor=pointer]:
+                - /url: https://developers.facebook.com/apps/2730059094093970/required-actions/
+              - generic:
+                - listitem:
+                  - generic:
+                    - generic:
+                      - generic: Required actions
+                      - generic:
+                        - generic:
+                          - generic: "0"
+                          - status: 0 required actions
+            - listitem [ref=f262e137]:
+              - link "Use cases" [ref=f262e139] [cursor=pointer]:
+                - /url: https://developers.facebook.com/apps/2730059094093970/use_cases/
+              - generic:
+                - listitem:
+                  - generic: Use cases
+            - listitem [ref=f262e145]:
+              - generic [ref=f262e146]:
+                - button "Facebook Login for Business" [ref=f262e148] [cursor=pointer]
+                - generic:
+                  - listitem:
+                    - generic:
+                      - generic: Facebook Login for Business
+                      - button "Toggle group" [ref=f262e154] [cursor=pointer]
+              - list [ref=f262e162]:
+                - generic [ref=f262e163]:
+                  - link "Settings" [ref=f262e165] [cursor=pointer]:
+                    - /url: https://developers.facebook.com/apps/2730059094093970/business-login/settings/
+                  - generic:
+                    - listitem:
+                      - generic: Settings
+                - generic [ref=f262e170]:
+                  - link "Quickstart" [ref=f262e172] [cursor=pointer]:
+                    - /url: https://developers.facebook.com/apps/2730059094093970/business-login/quickstart/
+                  - generic:
+                    - listitem:
+                      - generic: Quickstart
+                - generic [ref=f262e177]:
+                  - link "Configurations" [ref=f262e179] [cursor=pointer]:
+                    - /url: https://developers.facebook.com/apps/2730059094093970/business-login/configurations/
+                  - generic:
+                    - listitem:
+                      - generic: Configurations
+                - generic [ref=f262e184]:
+                  - link "Templates" [ref=f262e186] [cursor=pointer]:
+                    - /url: https://developers.facebook.com/apps/2730059094093970/business-login/templates/
+                  - generic:
+                    - listitem:
+                      - generic: Templates
+            - listitem [ref=f262e191]:
+              - link "Testing" [ref=f262e193] [cursor=pointer]:
+                - /url: https://developers.facebook.com/apps/2730059094093970/test/
+              - generic:
+                - listitem:
+                  - generic: Testing
+            - listitem [ref=f262e199]:
+              - link "Publish" [ref=f262e201] [cursor=pointer]:
+                - /url: https://developers.facebook.com/apps/2730059094093970/go_live/
+              - generic:
+                - listitem:
+                  - generic:
+                    - generic:
+                      - generic: Publish
+                      - generic:
+                        - generic:
+                          - generic: Unpublished
+                          - status: App Publish Status
+      - generic [ref=f262e207]:
+        - navigation [ref=f262e208]:
+          - list [ref=f262e209]:
+            - listitem [ref=f262e210]:
+              - generic [ref=f262e211]:
+                - button "App settings" [ref=f262e213] [cursor=pointer]
+                - generic:
+                  - listitem:
+                    - generic:
+                      - generic: App settings
+                      - button "Toggle group" [ref=f262e219] [cursor=pointer]
+              - list [ref=f262e227]:
+                - generic [ref=f262e228]:
+                  - link "Basic" [ref=f262e230] [cursor=pointer]:
+                    - /url: https://developers.facebook.com/apps/2730059094093970/settings/basic/
+                  - generic:
+                    - listitem:
+                      - generic: Basic
+                - generic [ref=f262e235]:
+                  - link "Advanced" [ref=f262e237] [cursor=pointer]:
+                    - /url: https://developers.facebook.com/apps/2730059094093970/settings/advanced/
+                  - generic:
+                    - listitem:
+                      - generic: Advanced
+            - listitem [ref=f262e242]:
+              - generic [ref=f262e243]:
+                - button "App roles" [ref=f262e245] [cursor=pointer]
+                - generic:
+                  - listitem:
+                    - generic:
+                      - generic: App roles
+                      - button "Toggle group" [ref=f262e251] [cursor=pointer]
+              - list [ref=f262e259]:
+                - generic [ref=f262e260]:
+                  - link "Roles" [ref=f262e262] [cursor=pointer]:
+                    - /url: https://developers.facebook.com/apps/2730059094093970/roles/roles/
+                  - generic:
+                    - listitem:
+                      - generic: Roles
+                - generic [ref=f262e267]:
+                  - link "Test users" [ref=f262e269] [cursor=pointer]:
+                    - /url: https://developers.facebook.com/apps/2730059094093970/roles/test-users/
+                  - generic:
+                    - listitem:
+                      - generic: Test users
+            - listitem [ref=f262e274]:
+              - link "Alert Inbox" [ref=f262e276] [cursor=pointer]:
+                - /url: /apps/2730059094093970/alerts/
+              - generic:
+                - listitem:
+                  - generic: Alert Inbox
+        - separator [ref=f262e282]
+        - generic [ref=f262e283]:
+          - link "Activity Log" [ref=f262e284] [cursor=pointer]:
+            - /url: /apps/2730059094093970/activity-log/
+          - button "Help" [ref=f262e291] [cursor=pointer]
+          - button "Open/close side nav" [ref=f262e299] [cursor=pointer]
+    - generic [ref=f262e309]:
+      - progressbar [ref=f262e310]
+      - progressbar [ref=f262e311]
+      - progressbar [ref=f262e312]
+      - progressbar [ref=f262e313]
+      - progressbar [ref=f262e314]

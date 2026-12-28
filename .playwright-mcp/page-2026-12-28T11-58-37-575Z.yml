@@ -1,0 +1,220 @@
+- generic:
+  - generic:
+    - generic:
+      - iframe
+    - generic:
+      - iframe
+    - generic:
+      - iframe
+    - generic:
+      - iframe
+    - generic [ref=f484e1]:
+      - generic [ref=f484e4]:
+        - generic [ref=f484e5]:
+          - link [ref=f484e7] [cursor=pointer]:
+            - /url: /?no_redirect=true
+            - img "Meta logo" [ref=f484e9]
+          - tablist [ref=f484e18]:
+            - link "My Apps" [ref=f484e19] [cursor=pointer]:
+              - /url: /apps/
+            - link "Required actions" [ref=f484e23] [cursor=pointer]:
+              - /url: /required-actions/
+            - tab "Docs" [ref=f484e27] [cursor=pointer]
+            - tab "Tools" [ref=f484e33] [cursor=pointer]
+            - tab "Support" [ref=f484e39] [cursor=pointer]
+        - generic [ref=f484e45]:
+          - generic [ref=f484e46]:
+            - generic [ref=f484e47]: Search input
+            - textbox "Search input" [ref=f484e63]:
+              - /placeholder: Search...
+          - link [ref=f484e66] [cursor=pointer]:
+            - /url: "#"
+          - link "Facebook" [ref=f484e71] [cursor=pointer]:
+            - /url: "#"
+            - img "Facebook" [ref=f484e76]
+      - generic [ref=f484e77]:
+        - generic [ref=f484e79]:
+          - generic [ref=f484e82]:
+            - generic [ref=f484e85]:
+              - generic [ref=f484e86]: Searchable selector for all apps
+              - combobox "Searchable selector for all apps Nabaa Azim Publisher" [ref=f484e96] [cursor=pointer]:
+                - generic [ref=f484e97]: Nabaa Azim Publisher
+            - navigation [ref=f484e110]:
+              - list [ref=f484e111]:
+                - listitem [ref=f484e112]:
+                  - button "Dashboard" [ref=f484e114] [cursor=pointer]
+                  - generic:
+                    - listitem:
+                      - generic: Dashboard
+                - listitem [ref=f484e120]:
+                  - button "Required actions" [ref=f484e122] [cursor=pointer]
+                  - generic:
+                    - listitem:
+                      - generic:
+                        - generic:
+                          - generic: Required actions
+                          - generic:
+                            - generic:
+                              - generic: "0"
+                              - status: 0 required actions
+                - listitem [ref=f484e128]:
+                  - button "Use cases" [ref=f484e130] [cursor=pointer]
+                  - generic:
+                    - listitem:
+                      - generic: Use cases
+                - listitem [ref=f484e136]:
+                  - generic [ref=f484e137]:
+                    - button "Facebook Login for Business" [expanded] [ref=f484e139] [cursor=pointer]
+                    - generic:
+                      - listitem:
+                        - generic:
+                          - generic: Facebook Login for Business
+                          - button "Toggle group" [ref=f484e145] [cursor=pointer]
+                  - list [ref=f484e154]:
+                    - generic [ref=f484e155]:
+                      - button "Settings" [ref=f484e157] [cursor=pointer]
+                      - generic:
+                        - listitem:
+                          - generic: Settings
+                    - generic [ref=f484e162]:
+                      - button "Quickstart" [ref=f484e164] [cursor=pointer]
+                      - generic:
+                        - listitem:
+                          - generic: Quickstart
+                    - generic [ref=f484e169]:
+                      - button "Configurations" [ref=f484e171] [cursor=pointer]
+                      - generic:
+                        - listitem:
+                          - generic: Configurations
+                    - generic [ref=f484e176]:
+                      - button "Templates" [ref=f484e178] [cursor=pointer]
+                      - generic:
+                        - listitem:
+                          - generic: Templates
+                - listitem [ref=f484e183]:
+                  - button "Testing" [ref=f484e185] [cursor=pointer]
+                  - generic:
+                    - listitem:
+                      - generic: Testing
+                - listitem [ref=f484e191]:
+                  - button "Publish" [ref=f484e193] [cursor=pointer]
+                  - generic:
+                    - listitem:
+                      - generic:
+                        - generic:
+                          - generic: Publish
+                          - generic:
+                            - generic:
+                              - generic: Unpublished
+                              - status: App Publish Status
+          - generic [ref=f484e199]:
+            - navigation [ref=f484e200]:
+              - list [ref=f484e201]:
+                - listitem [ref=f484e202]:
+                  - generic [ref=f484e203]:
+                    - button "App settings" [ref=f484e205] [cursor=pointer]
+                    - generic:
+                      - listitem:
+                        - generic:
+                          - generic: App settings
+                          - button "Toggle group" [ref=f484e211] [cursor=pointer]
+                  - list [ref=f484e219]:
+                    - generic [ref=f484e220]:
+                      - button "Basic" [ref=f484e222] [cursor=pointer]
+                      - generic:
+                        - listitem:
+                          - generic: Basic
+                    - generic [ref=f484e227]:
+                      - button "Advanced" [ref=f484e229] [cursor=pointer]
+                      - generic:
+                        - listitem:
+                          - generic: Advanced
+                - listitem [ref=f484e234]:
+                  - generic [ref=f484e235]:
+                    - button "App roles" [ref=f484e237] [cursor=pointer]
+                    - generic:
+                      - listitem:
+                        - generic:
+                          - generic: App roles
+                          - button "Toggle group" [ref=f484e243] [cursor=pointer]
+                  - list [ref=f484e251]:
+                    - generic [ref=f484e252]:
+                      - button "Roles" [ref=f484e254] [cursor=pointer]
+                      - generic:
+                        - listitem:
+                          - generic: Roles
+                    - generic [ref=f484e259]:
+                      - button "Test users" [ref=f484e261] [cursor=pointer]
+                      - generic:
+                        - listitem:
+                          - generic: Test users
+                - listitem [ref=f484e266]:
+                  - button "Alert Inbox" [ref=f484e268] [cursor=pointer]
+                  - generic:
+                    - listitem:
+                      - generic: Alert Inbox
+            - separator [ref=f484e274]
+            - generic [ref=f484e275]:
+              - button "Activity Log" [ref=f484e276] [cursor=pointer]
+              - button "Help" [ref=f484e283] [cursor=pointer]
+              - button "Open/close side nav" [ref=f484e291] [cursor=pointer]
+        - generic [ref=f484e306]:
+          - navigation "Breadcrumb" [ref=f484e309]:
+            - heading "Configurations" [level=1] [ref=f484e311]
+          - generic [ref=f484e312]:
+            - generic [ref=f484e315]:
+              - generic [ref=f484e316]:
+                - text: Create a configuration of the business assets and permissions that are required for this app.
+                - link "Learn about configurations." [ref=f484e317] [cursor=pointer]:
+                  - /url: https://developers.facebook.com/docs/facebook-login/facebook-login-for-business/#create-a-configuration
+              - link "Create configuration" [ref=f484e318] [cursor=pointer]:
+                - /url: /apps/2730059094093970/create-login-configuration/
+            - generic [ref=f484e332]:
+              - generic [ref=f484e335]:
+                - heading "All configurations" [level=3] [ref=f484e336]
+                - generic [ref=f484e337]: View every configuration of this app below.
+              - list [ref=f484e340]:
+                - listitem [ref=f484e341]:
+                  - 'button "Nabaa page publisher Configuration ID: 2410513473031776 Copy Edit" [ref=f484e342] [cursor=pointer]':
+                    - listitem [ref=f484e346]:
+                      - generic [ref=f484e349]:
+                        - heading "Nabaa page publisher" [level=3] [ref=f484e351]
+                        - generic [ref=f484e352]:
+                          - generic [ref=f484e353]: "Configuration ID:"
+                          - generic [ref=f484e355]: "2410513473031776"
+                          - button "Copy" [ref=f484e356]
+                          - link "Edit" [ref=f484e362]:
+                            - /url: /apps/2730059094093970/create-login-configuration/?config_id=2410513473031776
+                - listitem [ref=f484e372]:
+                  - 'button "Nabaa publisher v2 Configuration ID: 2125901614736956 Copy Edit" [ref=f484e373] [cursor=pointer]':
+                    - listitem [ref=f484e377]:
+                      - generic [ref=f484e380]:
+                        - heading "Nabaa publisher v2" [level=3] [ref=f484e382]
+                        - generic [ref=f484e383]:
+                          - generic [ref=f484e384]: "Configuration ID:"
+                          - generic [ref=f484e386]: "2125901614736956"
+                          - button "Copy" [ref=f484e387]
+                          - link "Edit" [ref=f484e393]:
+                            - /url: /apps/2730059094093970/create-login-configuration/?config_id=2125901614736956
+                - listitem [ref=f484e403]:
+                  - 'button "Nabaa publisher v3 Configuration ID: 1747047860401784 Copy Edit" [ref=f484e404] [cursor=pointer]':
+                    - listitem [ref=f484e408]:
+                      - generic [ref=f484e411]:
+                        - heading "Nabaa publisher v3" [level=3] [ref=f484e413]
+                        - generic [ref=f484e414]:
+                          - generic [ref=f484e415]: "Configuration ID:"
+                          - generic [ref=f484e417]: "1747047860401784"
+                          - button "Copy" [ref=f484e418]
+                          - link "Edit" [ref=f484e424]:
+                            - /url: /apps/2730059094093970/create-login-configuration/?config_id=1747047860401784
+                - listitem [ref=f484e434]:
+                  - 'button "Nabaa publisher v4 Configuration ID: 2238019993466353 Copy Edit" [ref=f484e435] [cursor=pointer]':
+                    - listitem [ref=f484e439]:
+                      - generic [ref=f484e442]:
+                        - heading "Nabaa publisher v4" [level=3] [ref=f484e444]
+                        - generic [ref=f484e445]:
+                          - generic [ref=f484e446]: "Configuration ID:"
+                          - generic [ref=f484e448]: "2238019993466353"
+                          - button "Copy" [ref=f484e449]
+                          - link "Edit" [ref=f484e455]:
+                            - /url: /apps/2730059094093970/create-login-configuration/?config_id=2238019993466353

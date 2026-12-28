@@ -1,0 +1,105 @@
+- generic [ref=f385e1]:
+  - generic [ref=f385e2]:
+    - generic:
+      - iframe
+    - generic:
+      - iframe
+    - generic:
+      - iframe
+    - generic:
+      - iframe
+    - generic [ref=f385e3]:
+      - generic [ref=f385e9]:
+        - generic [ref=f385e10]:
+          - link [ref=f385e12] [cursor=pointer]:
+            - /url: /?no_redirect=true
+            - img "Meta logo" [ref=f385e14]
+          - tablist [ref=f385e23]:
+            - link "My Apps" [ref=f385e24] [cursor=pointer]:
+              - /url: /apps/
+            - link "Required actions" [ref=f385e28] [cursor=pointer]:
+              - /url: /required-actions/
+            - tab "Docs" [ref=f385e32] [cursor=pointer]
+            - tab "Tools" [ref=f385e38] [cursor=pointer]
+            - tab "Support" [ref=f385e44] [cursor=pointer]
+        - generic [ref=f385e50]:
+          - generic [ref=f385e51]:
+            - generic [ref=f385e52]: Search input
+            - textbox "Search input" [ref=f385e68]:
+              - /placeholder: Search...
+          - link [ref=f385e71] [cursor=pointer]:
+            - /url: "#"
+          - link "Facebook" [ref=f385e76] [cursor=pointer]:
+            - /url: "#"
+            - img "Facebook" [ref=f385e81]
+      - generic [ref=f385e83]:
+        - generic [ref=f385e84]:
+          - heading "Create a Configuration" [level=1] [ref=f385e86]
+          - link "Cancel" [ref=f385e87] [cursor=pointer]:
+            - /url: /apps/2730059094093970/business-login/configurations/
+        - generic [ref=f385e95]:
+          - list [ref=f385e102]:
+            - listitem [ref=f385e103]:
+              - button "Name completed status" [ref=f385e194] [cursor=pointer]:
+                - generic [ref=f385e105]: Name
+            - listitem [ref=f385e113]:
+              - button "Login variation completed status" [ref=f385e199] [cursor=pointer]:
+                - generic [ref=f385e115]: Login variation
+            - listitem [ref=f385e123]:
+              - button "Products completed status" [ref=f385e204] [cursor=pointer]:
+                - generic [ref=f385e125]: Products
+            - listitem [ref=f385e133]:
+              - button "Access token completed status" [ref=f385e209] [cursor=pointer]:
+                - generic [ref=f385e135]: Access token
+            - listitem [ref=f385e143]:
+              - button "Assets skipped status" [disabled] [ref=f385e214]:
+                - generic [ref=f385e145]: Assets
+            - listitem [ref=f385e153]:
+              - button "Permissions incomplete status" [ref=f385e218] [cursor=pointer]:
+                - generic [ref=f385e155]: Permissions
+          - generic [ref=f385e224]:
+            - generic [ref=f385e227]:
+              - heading "Choose permissions" [level=3] [ref=f385e228]
+              - generic [ref=f385e229]: Users will be required to give this app every permission you select.
+            - generic [ref=f385e232]:
+              - generic [ref=f385e235]:
+                - heading "Some things you may want to know" [level=4] [ref=f385e246]
+                - generic [ref=f385e247]:
+                  - separator [ref=f385e248]
+                  - generic [ref=f385e250]:
+                    - text: Permissions in standard access will only be requested from people with roles on this app.
+                    - link "Learn about access levels." [ref=f385e251] [cursor=pointer]:
+                      - /url: /docs/graph-api/overview/access-levels/
+                - generic [ref=f385e252]:
+                  - separator [ref=f385e253]
+                  - generic [ref=f385e255]:
+                    - text: You can't select assets because you chose to use a user access token with this configuration.
+                    - link "Learn about user access tokens." [ref=f385e256] [cursor=pointer]:
+                      - /url: https://developers.facebook.com/docs/facebook-login/facebook-login-for-business/#user-access-tokens
+              - generic [ref=f385e259]:
+                - generic [ref=f385e262]:
+                  - generic [ref=f385e263]: Select permissions
+                  - generic [ref=f385e266]:
+                    - text: Certain permissions require other permissions in order to function as intended. If you select one of these permissions, we will automatically select the other permissions for you.
+                    - link "Learn about permission dependencies." [ref=f385e267] [cursor=pointer]:
+                      - /url: https://developers.facebook.com/docs/pages/overview/permissions-features/#permission-dependencies
+                - combobox "Select permissions pages_show_list" [ref=f385e272] [cursor=pointer]:
+                  - generic [ref=f385e273]: pages_show_list
+            - generic [ref=f385e284]:
+              - button "Previous" [ref=f385e285] [cursor=pointer]
+              - button "Create" [ref=f385e290] [cursor=pointer]
+  - dialog [ref=f385e297]:
+    - generic [ref=f385e299]:
+      - generic [ref=f385e300]:
+        - heading "Nabaa publisher v4 has been successfully created" [level=3] [ref=f385e303]
+        - button "Close" [ref=f385e306] [cursor=pointer]
+      - generic [ref=f385e316]:
+        - generic [ref=f385e317]:
+          - text: Use the ID below to continue setting up this configuration.
+          - link "Learn about setting up a configuration." [ref=f385e318] [cursor=pointer]:
+            - /url: https://developers.facebook.com/docs/facebook-login/facebook-login-for-business/#invoke-a--login-dialog
+        - generic [ref=f385e319]:
+          - strong [ref=f385e321]: "Configuration ID:"
+          - generic [ref=f385e322]: "2238019993466353"
+          - button "Copy" [ref=f385e323] [cursor=pointer]
+      - button "Got it" [ref=f385e331] [cursor=pointer]
